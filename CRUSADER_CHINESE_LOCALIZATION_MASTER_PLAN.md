@@ -28,11 +28,18 @@
   3. **圖片型介面與 Credits 範圍**：主選單、難度選單、離開確認、Weasel 軍火商按鈕以程式覆蓋中文（同 U8 風格）；底部 HUD 框標題（`WEAPON` / `AMMO` / `INVENTORY` / `HEALTH` / `ENERGY`）與製作人員名單（Credits）維持英文。
   4. **譯名風格**：以台灣老玩家慣用譯名為主，細部於 Phase 4 權威檔 `authority.tsv` 逐條審核定案。
 
-## v1.1 — 2026-12-01（Phase 0 自動化基準完成）
+## v1.1 — 2026-12-01（Phase 0 PASS）
 
 - 依據：[docs/reports/P0-baseline.md](docs/reports/P0-baseline.md)
 - 建立 `scummvm-src` worktree（`crusader-zh-tw-dev` @ `e3556dfa57`），確認 `upstream/master` 無新增 No Regret 提交，僅 1 筆通用 `ultima8` 修正 `a60993f5ee` 待 P2 評估合入。
-- `tools/setup/prepare_gog_data.py` 驗證 Remorse V1.21 與 Regret V1.06 雙作解包與 5000B MD5 皆 PASS；`build_dev.bat` 編譯成功且三作（Remorse / Regret / U8）`--detect` 通過。待使用者實機確認後結案 P0。
+- `tools/setup/prepare_gog_data.py` 驗證 Remorse V1.21 與 Regret V1.06 雙作解包與 5000B MD5 皆 PASS；`build_dev.bat` 編譯成功且三作（Remorse / Regret / U8）`--detect` 與雙作實機啟動、存檔皆 PASS。
+
+## v1.2 — 2026-12-01（Phase 1 PASS）
+
+- 依據：[docs/reports/P1-text-surface-audit.md](docs/reports/P1-text-surface-audit.md)、[crusader-text-surface-inventory.md](docs/research/crusader-text-surface-inventory.md)、[ADR-001](docs/architecture/ADR-001-translation-identity.md)、[ADR-002](docs/architecture/ADR-002-translation-catalog-format.md)
+- **§4 修訂**：實證雙作終端機幾乎全經由 `TEXTFILE::ev 0x20` 單一呼叫點輸出且含隨機密碼 `{num}` 動態串接，故 `computer` 改採共用 context + 全文／`{num}` 句型匹配；`DATALINK` 改採 `datalink` 分段查表。
+- 清查所有無字幕 AVI（Remorse 27 支、Regret 26 支）確認皆無英語對白，不需補製外掛字幕。
+- 確認 Crusader 僅需覆蓋 Font 3、4、6、13 四個字型（Font 12 與 16/17 維持原版）。
 
 ---
 
@@ -135,8 +142,8 @@ Original Usecode / FLICS (*.TXT, *.IFF) / weapons.ini / Engine UI
 | Context | 對象 | 識別方式 | 範例 |
 |---|---|---|---|
 | `movie <FLIC>:<FRAME>` | FMV 過場字幕（`.TXT` / `.IFF`） | 影片檔名（大寫去副檔名）+ 影格編號 | `movie 01A:105` |
-| `computer <CCCC>:<IIII>` | 終端機與 DataLink（`I_readComputer`） | 執行中 `UCProcess` 的 `classId:ip`（同 U8 `bark` 呼叫點機制） | `computer 0A16:0198` |
-| `param <CCCC>:<KEY>` | 動態句型參數（如 `VMAIL` 片段） | 同 U8 `param` 機制 | `param 0xxx:part1` |
+| `computer` | 終端機訊息與 VMAIL（`I_readComputer`） | 共用 context + 英文全文或 `{num}` 動態密碼／擊殺數句型 | `computer` + `"From: Security^...{num}..."` |
+| `datalink` | DataLink 動態任務目標（`DATALINK`） | 依標頭與各條任務目標分段查表 | `datalink` + `"^)Gain keycard..."` |
 | `weapon` | 武器、彈藥、道具名稱（`weapons.ini`） | `WeaponInfo::_name` 原文（拾取橫幅與 Weasel 商店共用） | `weapon` + `"SG-A1"` |
 | `ui` | 引擎介面、Weasel 商店文字、`<MORE>`、主選單／難度／離開按鈕 | `Localization::uiText(英文, font)` | `ui` + `"Are you sure you want to buy this?"` |
 

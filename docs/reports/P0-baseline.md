@@ -1,7 +1,7 @@
 # Phase 0 Report — Baseline Environment, Upstream Audit & Dual-Game Readiness
 
 **日期：** 2026-12-01  
-**狀態：** 自動化基準建置與驗證 **PASS**；待使用者完成雙作實機啟動確認後正式結案 P0。
+**狀態：** **PASS**（自動化基準建置與使用者實機驗證均已通過）。
 
 ---
 
@@ -75,4 +75,8 @@
 3. 開始新遊戲進入第一關：
    - 測試移動、射擊、開啟 DataLink / 終端機。
    - 測試存檔與讀檔，以及 `Esc` → Quit 確認畫面（觀察 `QuitGump` 按鈕位置是否偏移）。
-   - 記錄任何異常畫面、當機或操作違和感，連同產生的 log 作為後續修復依據。
+### 實機驗證紀錄（2026-12-01，使用者回報 + log 核驗）
+- **Crusader: No Remorse**（`private_test\remorse-20261201-1512SS.log`）：啟動、主選單、進地圖 1、鍵盤操作與結束皆正常、零錯誤。
+- **Crusader: No Regret**（`private_test\regret-20261201-155205.log`）：點選 `ADGF_UNSTABLE` 警告頁「Start anyway」後順利進入第一關，畫面、主選單、底部 HUD、敵人鎖定與存檔（slot 1 `234234`）均成功、零當機。log 中 `SurrenderProcess` 迴圈由既有保護機制安全中止。
+- **額外發現與處置**：未指定 `gui_language` 時，ScummVM 偵測系統繁中語系將 `OK`/`Cancel` 轉成中文，但 P0 未掛載 ScummVM 介面中文字型導致按鈕空白；已先於 `private_test\scummvm-p0.ini` 加入 `gui_language=en` 作為 P0 英文基準，並於 Phase 2 正式掛接繁體中文 ScummVM GUI。
+- 修正 `launch-remorse.bat` / `launch-regret.bat` 時間戳格式（`HHMMSS` → `HHmmss`）。

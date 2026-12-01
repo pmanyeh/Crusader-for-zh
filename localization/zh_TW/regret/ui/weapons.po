@@ -12,254 +12,254 @@ msgstr ""
 #. regretweapons.ini [BA-40]
 msgctxt "weapon"
 msgid "BA-40"
-msgstr ""
+msgstr "BA-40 手槍"
 
 #. regretweapons.ini [BA-41]
 msgctxt "weapon"
 msgid "BA-41"
-msgstr ""
+msgstr "BA-41 連發手槍"
 
 #. regretweapons.ini [PA-21]
 msgctxt "weapon"
 msgid "PA-21"
-msgstr ""
+msgstr "PA-21 雷射手槍"
 
 #. regretweapons.ini [EM-4]
 msgctxt "weapon"
 msgid "EM-4"
-msgstr ""
+msgstr "EM-4 電磁步槍"
 
 #. regretweapons.ini [SG-A1]
 msgctxt "weapon"
 msgid "SG-A1"
-msgstr ""
+msgstr "SG-A1 霰彈槍"
 
 #. regretweapons.ini [RP-22]
 msgctxt "weapon"
 msgid "RP-22"
-msgstr ""
+msgstr "RP-22 突擊步槍"
 
 #. regretweapons.ini [RP-32]
 msgctxt "weapon"
 msgid "RP-32"
-msgstr ""
+msgstr "RP-32 重型突擊步槍"
 
 #. regretweapons.ini [AR-7]
 msgctxt "weapon"
 msgid "AR-7"
-msgstr ""
+msgstr "AR-7 火箭發射器"
 
 #. regretweapons.ini [GL-303]
 msgctxt "weapon"
 msgid "GL-303"
-msgstr ""
+msgstr "GL-303 榴彈發射器"
 
 #. regretweapons.ini [PA-31]
 msgctxt "weapon"
 msgid "PA-31"
-msgstr ""
+msgstr "PA-31 雷射步槍"
 
 #. regretweapons.ini [PL-1]
 msgctxt "weapon"
 msgid "PL-1"
-msgstr ""
+msgstr "PL-1 電漿步槍"
 
 #. regretweapons.ini [AC-88]
 msgctxt "weapon"
 msgid "AC-88"
-msgstr ""
+msgstr "AC-88 自動霰彈槍"
 
 #. regretweapons.ini [UV-9]
 msgctxt "weapon"
 msgid "UV-9"
-msgstr ""
+msgstr "UV-9 紫外線步槍"
 
 #. regretweapons.ini [BK-16]
 msgctxt "weapon"
 msgid "BK-16"
-msgstr ""
+msgstr "BK-16 結晶槍"
 
 #. regretweapons.ini [LNR-81]
 msgctxt "weapon"
 msgid "LNR-81"
-msgstr ""
+msgstr "LNR-81 液化槍"
 
 #. regretweapons.ini [XP-5]
 msgctxt "weapon"
 msgid "XP-5"
-msgstr ""
+msgstr "XP-5 微波槍"
 
 #. regretweapons.ini [BA-41 CLIP]
 msgctxt "weapon"
 msgid "BA-41 CLIP"
-msgstr ""
+msgstr "BA-41 彈匣"
 
 #. regretweapons.ini [SG-A1 CLIP]
 msgctxt "weapon"
 msgid "SG-A1 CLIP"
-msgstr ""
+msgstr "SG-A1 霰彈匣"
 
 #. regretweapons.ini [RP-22 CLIP]
 msgctxt "weapon"
 msgid "RP-22 CLIP"
-msgstr ""
+msgstr "RP-22 彈匣"
 
 #. regretweapons.ini [AR-7 CLIP]
 msgctxt "weapon"
 msgid "AR-7 CLIP"
-msgstr ""
+msgstr "AR-7 火箭彈"
 
 #. regretweapons.ini [GL-303 CLIP]
 msgctxt "weapon"
 msgid "GL-303 CLIP"
-msgstr ""
+msgstr "GL-303 榴彈匣"
 
 #. regretweapons.ini [BK-16 CLIP]
 msgctxt "weapon"
 msgid "BK-16 CLIP"
-msgstr ""
+msgstr "BK-16 彈匣"
 
 #. regretweapons.ini [LNR-81 CLIP]
 msgctxt "weapon"
 msgid "LNR-81 CLIP"
-msgstr ""
+msgstr "LNR-81 彈匣"
 
 #. regretweapons.ini [GRENADE]
 msgctxt "weapon"
 msgid "GRENADE"
-msgstr ""
+msgstr "手榴彈"
 
 #. regretweapons.ini [CONCUSSION GRENADE]
 msgctxt "weapon"
 msgid "CONCUSSION GRENADE"
-msgstr ""
+msgstr "震盪手榴彈"
 
 #. regretweapons.ini [NERVE GAS GRENADE]
 msgctxt "weapon"
 msgid "NERVE GAS GRENADE"
-msgstr ""
+msgstr "神經毒氣手榴彈"
 
 #. regretweapons.ini [EMP GRENADE]
 msgctxt "weapon"
 msgid "EMP GRENADE"
-msgstr ""
+msgstr "電磁脈衝手榴彈"
 
 #. regretweapons.ini [SPIDER BOMB]
 msgctxt "weapon"
 msgid "SPIDER BOMB"
-msgstr ""
+msgstr "蜘蛛炸彈"
 
 #. regretweapons.ini [LAND MINE]
 msgctxt "weapon"
 msgid "LAND MINE"
-msgstr ""
+msgstr "地雷"
 
 #. regretweapons.ini [BLAST PAC]
 msgctxt "weapon"
 msgid "BLAST PAC"
-msgstr ""
+msgstr "高爆炸藥包"
 
 #. regretweapons.ini [FUSION PAC]
 msgctxt "weapon"
 msgid "FUSION PAC"
-msgstr ""
+msgstr "核融合炸藥包"
 
 #. regretweapons.ini [MEDICAL KIT]
 msgctxt "weapon"
 msgid "MEDICAL KIT"
-msgstr ""
+msgstr "醫療包"
 
 #. regretweapons.ini [DATA LINK]
 msgctxt "weapon"
 msgid "DATA LINK"
-msgstr ""
+msgstr "資料連結器"
 
 #. regretweapons.ini [INHIBITOR]
 msgctxt "weapon"
 msgid "INHIBITOR"
-msgstr ""
+msgstr "護盾抑制器"
 
 #. regretweapons.ini [IONIC GENERATOR]
 msgctxt "weapon"
 msgid "IONIC GENERATOR"
-msgstr ""
+msgstr "離子護盾產生器"
 
 #. regretweapons.ini [ENERGY CUBE]
 msgctxt "weapon"
 msgid "ENERGY CUBE"
-msgstr ""
+msgstr "能量方塊"
 
 #. regretweapons.ini [PLASMA GENERATOR]
 msgctxt "weapon"
 msgid "PLASMA GENERATOR"
-msgstr ""
+msgstr "電漿護盾產生器"
 
 #. regretweapons.ini [DET PAC]
 msgctxt "weapon"
 msgid "DET PAC"
-msgstr ""
+msgstr "遙控炸藥包"
 
 #. regretweapons.ini [GRAVITON GENERATOR]
 msgctxt "weapon"
 msgid "GRAVITON GENERATOR"
-msgstr ""
+msgstr "重力子護盾產生器"
 
 #. regretweapons.ini [CHEMICAL BATTERY]
 msgctxt "weapon"
 msgid "CHEMICAL BATTERY"
-msgstr ""
+msgstr "化學電池"
 
 #. regretweapons.ini [FUSION BATTERY]
 msgctxt "weapon"
 msgid "FUSION BATTERY"
-msgstr ""
+msgstr "核融合電池"
 
 #. regretweapons.ini [FISSION BATTERY]
 msgctxt "weapon"
 msgid "FISSION BATTERY"
-msgstr ""
+msgstr "核分裂電池"
 
 #. regretweapons.ini [CREDITS]
 msgctxt "weapon"
 msgid "CREDITS"
-msgstr ""
+msgstr "信用點"
 
 #. regretweapons.ini [KEYCARD]
 msgctxt "weapon"
 msgid "KEYCARD"
-msgstr ""
+msgstr "安全門禁卡"
 
 #. regretweapons.ini [DISRUPTER]
 msgctxt "weapon"
 msgid "DISRUPTER"
-msgstr ""
+msgstr "干擾器"
 
 #. regretweapons.ini [SPIDER MINE]
 msgctxt "weapon"
 msgid "SPIDER MINE"
-msgstr ""
+msgstr "蜘蛛地雷"
 
 #. regretweapons.ini [DATA PICK]
 msgctxt "weapon"
 msgid "DATA PICK"
-msgstr ""
+msgstr "資料解碼器"
 
 #. regretweapons.ini [MINE DET]
 msgctxt "weapon"
 msgid "MINE DET"
-msgstr ""
+msgstr "地雷探測器"
 
 #. regretweapons.ini [PORTABLE BETTY]
 msgctxt "weapon"
 msgid "PORTABLE BETTY"
-msgstr ""
+msgstr "跳雷"
 
 #. regretweapons.ini [RADIATION SHIELD]
 msgctxt "weapon"
 msgid "RADIATION SHIELD"
-msgstr ""
+msgstr "防輻射護盾"
 
 #. regretweapons.ini [VIR IMAGER]
 msgctxt "weapon"
 msgid "VIR IMAGER"
-msgstr ""
+msgstr "虛擬影像儀"

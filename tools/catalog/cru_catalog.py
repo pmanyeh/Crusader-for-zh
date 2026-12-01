@@ -185,6 +185,9 @@ def cmd_check(games: list[str], lang: str, strict_terms: bool) -> int:
         r for r in auth_rows
         if r.get("status") in ("approved", "keep") and r.get("english")
     ]
+    # Sort longest English terms first so longer compound terms (e.g. "BA-41 CLIP",
+    # "NO REMORSE") take precedence over shorter substrings ("BA-41", "NO").
+    active_terms.sort(key=lambda r: -len(r["english"]))
     term_patterns = [
         (
             r,
@@ -258,12 +261,29 @@ def cmd_check(games: list[str], lang: str, strict_terms: bool) -> int:
                         )
 
                 # Terminology consistency against approved/keep entries in authority.tsv
+                # Track matched spans so longer compound terms suppress shorter sub-matches.
+                matched_spans: list[tuple[int, int]] = []
                 for row, pat in term_patterns:
                     scope = (row.get("game") or "both").lower()
                     if scope not in ("both", game):
                         continue
-                    if not pat.search(src):
+                    cat = (row.get("category") or "").lower()
+                    # UI button labels only apply to exact ui entries, never as substrings in prose
+                    if cat == "ui":
+                        if ctx != "ui" or src.lower() != row["english"].lower():
+                            continue
+                    elif ctx == "ui" and cat in ("item", "weapon", "ammo") and src.lower() == "credits":
+                        # Main menu "CREDITS" = 製作人員, distinct from currency CREDITS = 信用點
                         continue
+
+                    m = pat.search(src)
+                    if not m:
+                        continue
+                    span = m.span()
+                    if any(s <= span[0] and span[1] <= e for s, e in matched_spans):
+                        continue
+                    matched_spans.append(span)
+
                     expected = row["english"] if row["status"] == "keep" else row.get("translation", "")
                     if expected and expected.lower() not in dst.lower():
                         msg = (

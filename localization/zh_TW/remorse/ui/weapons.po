@@ -12,194 +12,194 @@ msgstr ""
 #. remorseweapons.ini [BA-40]
 msgctxt "weapon"
 msgid "BA-40"
-msgstr ""
+msgstr "BA-40 手槍"
 
 #. remorseweapons.ini [BA-41]
 msgctxt "weapon"
 msgid "BA-41"
-msgstr ""
+msgstr "BA-41 連發手槍"
 
 #. remorseweapons.ini [PA-21]
 msgctxt "weapon"
 msgid "PA-21"
-msgstr ""
+msgstr "PA-21 雷射手槍"
 
 #. remorseweapons.ini [EM-4]
 msgctxt "weapon"
 msgid "EM-4"
-msgstr ""
+msgstr "EM-4 電磁步槍"
 
 #. remorseweapons.ini [SG-A1]
 msgctxt "weapon"
 msgid "SG-A1"
-msgstr ""
+msgstr "SG-A1 霰彈槍"
 
 #. remorseweapons.ini [RP-22]
 msgctxt "weapon"
 msgid "RP-22"
-msgstr ""
+msgstr "RP-22 突擊步槍"
 
 #. remorseweapons.ini [RP-32]
 msgctxt "weapon"
 msgid "RP-32"
-msgstr ""
+msgstr "RP-32 重型突擊步槍"
 
 #. remorseweapons.ini [AR-7]
 msgctxt "weapon"
 msgid "AR-7"
-msgstr ""
+msgstr "AR-7 火箭發射器"
 
 #. remorseweapons.ini [GL-303]
 msgctxt "weapon"
 msgid "GL-303"
-msgstr ""
+msgstr "GL-303 榴彈發射器"
 
 #. remorseweapons.ini [PA-31]
 msgctxt "weapon"
 msgid "PA-31"
-msgstr ""
+msgstr "PA-31 雷射步槍"
 
 #. remorseweapons.ini [PL-1]
 msgctxt "weapon"
 msgid "PL-1"
-msgstr ""
+msgstr "PL-1 電漿步槍"
 
 #. remorseweapons.ini [AC-88]
 msgctxt "weapon"
 msgid "AC-88"
-msgstr ""
+msgstr "AC-88 自動霰彈槍"
 
 #. remorseweapons.ini [UV-9]
 msgctxt "weapon"
 msgid "UV-9"
-msgstr ""
+msgstr "UV-9 紫外線步槍"
 
 #. remorseweapons.ini [BA-41 CLIP]
 msgctxt "weapon"
 msgid "BA-41 CLIP"
-msgstr ""
+msgstr "BA-41 彈匣"
 
 #. remorseweapons.ini [SG-A1 CLIP]
 msgctxt "weapon"
 msgid "SG-A1 CLIP"
-msgstr ""
+msgstr "SG-A1 霰彈匣"
 
 #. remorseweapons.ini [RP-22 CLIP]
 msgctxt "weapon"
 msgid "RP-22 CLIP"
-msgstr ""
+msgstr "RP-22 彈匣"
 
 #. remorseweapons.ini [AR-7 CLIP]
 msgctxt "weapon"
 msgid "AR-7 CLIP"
-msgstr ""
+msgstr "AR-7 火箭彈"
 
 #. remorseweapons.ini [GL-303 CLIP]
 msgctxt "weapon"
 msgid "GL-303 CLIP"
-msgstr ""
+msgstr "GL-303 榴彈匣"
 
 #. remorseweapons.ini [GRENADE]
 msgctxt "weapon"
 msgid "GRENADE"
-msgstr ""
+msgstr "手榴彈"
 
 #. remorseweapons.ini [CONCUSSION GRENADE]
 msgctxt "weapon"
 msgid "CONCUSSION GRENADE"
-msgstr ""
+msgstr "震盪手榴彈"
 
 #. remorseweapons.ini [NERVE GAS GRENADE]
 msgctxt "weapon"
 msgid "NERVE GAS GRENADE"
-msgstr ""
+msgstr "神經毒氣手榴彈"
 
 #. remorseweapons.ini [EMP GRENADE]
 msgctxt "weapon"
 msgid "EMP GRENADE"
-msgstr ""
+msgstr "電磁脈衝手榴彈"
 
 #. remorseweapons.ini [SPIDER BOMB]
 msgctxt "weapon"
 msgid "SPIDER BOMB"
-msgstr ""
+msgstr "蜘蛛炸彈"
 
 #. remorseweapons.ini [LAND MINE]
 msgctxt "weapon"
 msgid "LAND MINE"
-msgstr ""
+msgstr "地雷"
 
 #. remorseweapons.ini [BLAST PAC]
 msgctxt "weapon"
 msgid "BLAST PAC"
-msgstr ""
+msgstr "高爆炸藥包"
 
 #. remorseweapons.ini [FUSION PAC]
 msgctxt "weapon"
 msgid "FUSION PAC"
-msgstr ""
+msgstr "核融合炸藥包"
 
 #. remorseweapons.ini [MEDICAL KIT]
 msgctxt "weapon"
 msgid "MEDICAL KIT"
-msgstr ""
+msgstr "醫療包"
 
 #. remorseweapons.ini [DATA LINK]
 msgctxt "weapon"
 msgid "DATA LINK"
-msgstr ""
+msgstr "資料連結器"
 
 #. remorseweapons.ini [INHIBITOR]
 msgctxt "weapon"
 msgid "INHIBITOR"
-msgstr ""
+msgstr "護盾抑制器"
 
 #. remorseweapons.ini [IONIC GENERATOR]
 msgctxt "weapon"
 msgid "IONIC GENERATOR"
-msgstr ""
+msgstr "離子護盾產生器"
 
 #. remorseweapons.ini [ENERGY CUBE]
 msgctxt "weapon"
 msgid "ENERGY CUBE"
-msgstr ""
+msgstr "能量方塊"
 
 #. remorseweapons.ini [PLASMA GENERATOR]
 msgctxt "weapon"
 msgid "PLASMA GENERATOR"
-msgstr ""
+msgstr "電漿護盾產生器"
 
 #. remorseweapons.ini [DET PAC]
 msgctxt "weapon"
 msgid "DET PAC"
-msgstr ""
+msgstr "遙控炸藥包"
 
 #. remorseweapons.ini [GRAVITON GENERATOR]
 msgctxt "weapon"
 msgid "GRAVITON GENERATOR"
-msgstr ""
+msgstr "重力子護盾產生器"
 
 #. remorseweapons.ini [CHEMICAL BATTERY]
 msgctxt "weapon"
 msgid "CHEMICAL BATTERY"
-msgstr ""
+msgstr "化學電池"
 
 #. remorseweapons.ini [FUSION BATTERY]
 msgctxt "weapon"
 msgid "FUSION BATTERY"
-msgstr ""
+msgstr "核融合電池"
 
 #. remorseweapons.ini [FISSION BATTERY]
 msgctxt "weapon"
 msgid "FISSION BATTERY"
-msgstr ""
+msgstr "核分裂電池"
 
 #. remorseweapons.ini [CREDITS]
 msgctxt "weapon"
 msgid "CREDITS"
-msgstr ""
+msgstr "信用點"
 
 #. remorseweapons.ini [KEYCARD]
 msgctxt "weapon"
 msgid "KEYCARD"
-msgstr ""
+msgstr "安全門禁卡"

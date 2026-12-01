@@ -12,124 +12,124 @@ msgstr ""
 #. ComputerGump: bottom pagination prompt
 msgctxt "ui"
 msgid "<MORE>"
-msgstr ""
+msgstr "<繼續>"
 
 #. CruMenuGump: main menu button
 msgctxt "ui"
 msgid "NEW GAME"
-msgstr ""
+msgstr "開始新遊戲"
 
 #. CruMenuGump: main menu button
 msgctxt "ui"
 msgid "LOAD GAME"
-msgstr ""
+msgstr "讀取進度"
 
 #. CruMenuGump: main menu button
 msgctxt "ui"
 msgid "SAVE GAME"
-msgstr ""
+msgstr "儲存進度"
 
 #. CruMenuGump: main menu button
 msgctxt "ui"
 msgid "OPTIONS"
-msgstr ""
+msgstr "系統設定"
 
 #. CruMenuGump: main menu button
 msgctxt "ui"
 msgid "CREDITS"
-msgstr ""
+msgstr "製作人員"
 
 #. CruMenuGump: main menu button
 msgctxt "ui"
 msgid "QUIT"
-msgstr ""
+msgstr "離開遊戲"
 
-#. DifficultyGump: header banner
+#. DifficultyGump: header banner (shape 73)
 msgctxt "ui"
-msgid "SELECT DIFFICULTY"
-msgstr ""
+msgid "DIFFICULTY LEVEL"
+msgstr "選擇難度"
 
-#. DifficultyGump: difficulty 1 (easiest)
+#. DifficultyGump: difficulty 1 (easiest, shape 74)
 msgctxt "ui"
-msgid "NO SWEAT"
-msgstr ""
+msgid "MAMA'S BOY"
+msgstr "輕鬆上手"
 
-#. DifficultyGump: difficulty 2 (normal)
+#. DifficultyGump: difficulty 2 (normal, shape 75)
 msgctxt "ui"
 msgid "WEEKEND WARRIOR"
-msgstr ""
+msgstr "週末戰士"
 
-#. DifficultyGump: difficulty 3 (hard)
+#. DifficultyGump: difficulty 3 (hard, shape 76)
 msgctxt "ui"
 msgid "LOOSE CANNON"
-msgstr ""
+msgstr "失控狂徒"
 
-#. DifficultyGump: difficulty 4 (Remorse hardest)
+#. DifficultyGump: difficulty 4 (Remorse hardest, shape 77)
 msgctxt "ui"
 msgid "NO REMORSE"
-msgstr ""
+msgstr "無怨無悔"
 
 #. QuitGump: quit confirmation prompt
 msgctxt "ui"
 msgid "QUIT TO DOS?"
-msgstr ""
+msgstr "確定要離開遊戲嗎？"
 
 #. QuitGump / WeaselGump: confirm button
 msgctxt "ui"
 msgid "YES"
-msgstr ""
+msgstr "是"
 
 #. QuitGump / WeaselGump: cancel button
 msgctxt "ui"
 msgid "NO"
-msgstr ""
+msgstr "否"
 
 #. WeaselGump: confirm purchase prompt
 msgctxt "ui"
 msgid "Are you sure you want to buy this?"
-msgstr ""
+msgstr "你確定要購買這些裝備嗎？"
 
 #. WeaselGump: buy more prompt
 msgctxt "ui"
 msgid "Do you want anything else?"
-msgstr ""
+msgstr "還要買別的嗎？"
 
 #. WeaselGump: player credits readout
 msgctxt "ui"
 msgid "Credits:{num}"
-msgstr ""
+msgstr "信用點：{num}"
 
 #. WeaselGump: item cost readout
 msgctxt "ui"
 msgid "Cost:{num}"
-msgstr ""
+msgstr "價格：{num}"
 
 #. WeaselGump: purchased count readout
 msgctxt "ui"
 msgid "Purchased:{num}"
-msgstr ""
+msgstr "已選購：{num}"
 
 #. WeaselGump: owned count readout
 msgctxt "ui"
 msgid "Owned:{num}"
-msgstr ""
+msgstr "已擁有：{num}"
 
 #. WeaselGump: purchase button
 msgctxt "ui"
 msgid "BUY"
-msgstr ""
+msgstr "購買"
 
 #. WeaselGump: switch to ammo list button
 msgctxt "ui"
 msgid "AMMO"
-msgstr ""
+msgstr "彈藥"
 
 #. WeaselGump: switch to weapons list button
 msgctxt "ui"
 msgid "WEAPONS"
-msgstr ""
+msgstr "武器"
 
 #. WeaselGump: leave shop button
 msgctxt "ui"
 msgid "EXIT"
-msgstr ""
+msgstr "離開"

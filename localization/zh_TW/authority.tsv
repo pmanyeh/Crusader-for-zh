@@ -11,179 +11,179 @@
 #   note        Context, lore note, or alternative options
 category	game	english	translation	status	note
 # === Game Titles ===
-title	remorse	Crusader: No Remorse	鐵血十字軍：無怨無悔	proposed	台灣老玩家慣用譯名（官方譯名：十字軍：義無反顧）
-title	regret	Crusader: No Regret	鐵血十字軍：絕不後悔	proposed	系列續作，延用「鐵血十字軍」主標題
+title	remorse	Crusader: No Remorse	鐵血十字軍：無怨無悔	approved	台灣老玩家慣用譯名（官方譯名：十字軍：義無反顧）
+title	regret	Crusader: No Regret	鐵血十字軍：絕不後悔	approved	系列續作，延用「鐵血十字軍」主標題
 # === Factions & Core Roles ===
-faction	both	World Economic Consortium	世界經濟聯盟	proposed	統治地球的巨型企業政權（簡稱 WEC / Consortium）
-faction	both	Consortium	經濟聯盟	proposed	World Economic Consortium 簡稱（語境明確時亦可簡稱「聯盟」）
+faction	both	World Economic Consortium	世界經濟聯盟	approved	統治地球的巨型企業政權（簡稱 WEC / Consortium）
+faction	both	Consortium	經濟聯盟	approved	World Economic Consortium 簡稱（語境明確時亦可簡稱「聯盟」）
 faction	both	WEC	WEC	keep	世界經濟聯盟英文縮寫；首見或文件抬頭可保留 WEC
-faction	both	Resistance	反抗軍	proposed	對抗 WEC 的地下反抗組織
-faction	both	Central	中央司令部	proposed	反抗軍高層指揮中心
-faction	both	Silencer	靜默者	proposed	WEC 精銳突擊隊員／主角身分（備選：沉默者、寂滅者）
-faction	remorse	Tin Man	鐵皮人	proposed	反抗軍對穿著赤紅動力裝甲之主角的戲稱
-faction	both	Cartel	財團	proposed	Remorse 指聯盟財團；Regret 指月球礦業財團
-faction	regret	Lunar Mining Cartel	月球礦業財團	proposed	WEC 旗下月球採礦機構（簡稱 LMC）
+faction	both	Resistance	反抗軍	approved	對抗 WEC 的地下反抗組織
+faction	both	Central	中央司令部	approved	反抗軍高層指揮中心
+faction	both	Silencer	靜默者	approved	WEC 精銳突擊隊員／主角身分（備選：沉默者、寂滅者）
+faction	remorse	Tin Man	鐵皮人	approved	反抗軍對穿著赤紅動力裝甲之主角的戲稱
+faction	both	Cartel	財團	approved	Remorse 指聯盟財團；Regret 指月球礦業財團
+faction	regret	Lunar Mining Cartel	月球礦業財團	approved	WEC 旗下月球採礦機構（簡稱 LMC）
 faction	regret	LMC	LMC	keep	Lunar Mining Cartel 英文縮寫，終端機抬頭常出現
-faction	remorse	Congress	國會	proposed	WEC 掌控下的傀儡國會
-faction	remorse	Senate	參議院	proposed	WEC 參議院
+faction	remorse	Congress	國會	approved	WEC 掌控下的傀儡國會
+faction	remorse	Senate	參議院	approved	WEC 參議院
 # === Key Characters ===
-person	both	General Maxis	麥克西斯將軍	proposed	反抗軍總指揮官（雙作登場）
-person	both	Maxis	麥克西斯	proposed	General Maxis 簡稱
-person	both	Chairman Nathaniel Draygan	納撒尼爾・德雷根主席	proposed	WEC 主席、系列主要反派（雙作登場）
-person	both	Chairman Draygan	德雷根主席	proposed	WEC 主席
-person	both	Draygan	德雷根	proposed	Chairman Draygan 簡稱
-person	both	Colonel Ely	伊萊上校	proposed	反抗軍重要指揮官（雙作登場）
-person	both	Ely	伊萊	proposed	Colonel Ely 簡稱
-person	both	President Gauthier	高堤耶總統	proposed	WEC 總統（Remorse 提及、Regret 登場）
-person	both	Gauthier	高堤耶	proposed	President Gauthier 簡稱
-person	remorse	Weasel	鼬鼠	proposed	Remorse 基地軍火商（WeaselGump）
-person	remorse	Wizard	巫師	proposed	Remorse 基地情報分析與駭客
-person	remorse	Major Vargas	瓦加斯少校	proposed	Remorse 基地指揮官
-person	remorse	Vargas	瓦加斯	proposed	Major Vargas 簡稱
-person	remorse	Reaves	里夫斯	proposed	Remorse 基地戰術與裝備技師
-person	remorse	Doctor Gregor Hoffman	葛瑞格・霍夫曼博士	proposed	WEC 科學家，負責實驗室與新型武器研究
-person	remorse	Dr. Hoffman	霍夫曼博士	proposed	Doctor Gregor Hoffman 簡稱
-person	remorse	Hoffman	霍夫曼	proposed	Dr. Hoffman 簡稱
-person	remorse	Senator Everett Snell	艾弗雷特・史奈爾參議員	proposed	WEC 參議員（Mission 6 目標）
-person	remorse	Senator Snell	史奈爾參議員	proposed	Senator Everett Snell 簡稱
-person	remorse	Snell	史奈爾	proposed	Senator Snell 簡稱
-person	remorse	Professor Willmar	威爾瑪教授	proposed	被 WEC 囚禁的科學家（Mission 8 營救目標）
-person	remorse	Willmar	威爾瑪	proposed	Professor Willmar 簡稱
-person	remorse	Sergeant Brooks	布魯克斯中士	proposed	反抗軍通訊／傳送支援官
-person	remorse	Brooks	布魯克斯	proposed	Sergeant Brooks 簡稱
-person	remorse	PFC. Andrews	安德魯斯一等兵	proposed	反抗軍傳送與護盾支援兵
-person	remorse	Andrews	安德魯斯	proposed	PFC. Andrews 簡稱
-person	remorse	PFC. Cardova	卡多瓦一等兵	proposed	反抗軍傳送與座標支援兵
-person	remorse	Cardova	卡多瓦	proposed	PFC. Cardova 簡稱
-person	remorse	Doyle	道爾	proposed	反抗軍成員
-person	remorse	Enders	安德斯	proposed	反抗軍成員
-person	remorse	Josh	喬許	proposed	反抗軍成員
-person	regret	Colonel Shepherd	雪佛德上校	proposed	Regret 月球反抗軍指揮官
-person	regret	Shepherd	雪佛德	proposed	Colonel Shepherd 簡稱
-person	regret	Director Judith Leach	茱蒂絲・利奇總監	proposed	Regret LMC 月球基地總監
-person	regret	Director Leach	利奇總監	proposed	Director Judith Leach 簡稱
-person	regret	Leach	利奇	proposed	Director Leach 簡稱
-person	regret	Professor Sekada	瀨方教授	proposed	Regret 科學家（備選：塞卡達教授）
-person	regret	Sekada	瀨方	proposed	Professor Sekada 簡稱
-person	regret	Torch	火炬	proposed	Regret 反抗軍成員代號
+person	both	General Maxis	麥克西斯將軍	approved	反抗軍總指揮官（雙作登場）
+person	both	Maxis	麥克西斯	approved	General Maxis 簡稱
+person	both	Chairman Nathaniel Draygan	納撒尼爾・德雷根主席	approved	WEC 主席、系列主要反派（雙作登場）
+person	both	Chairman Draygan	德雷根主席	approved	WEC 主席
+person	both	Draygan	德雷根	approved	Chairman Draygan 簡稱
+person	both	Colonel Ely	伊萊上校	approved	反抗軍重要指揮官（雙作登場）
+person	both	Ely	伊萊	approved	Colonel Ely 簡稱
+person	both	President Gauthier	高堤耶總統	approved	WEC 總統（Remorse 提及、Regret 登場）
+person	both	Gauthier	高堤耶	approved	President Gauthier 簡稱
+person	remorse	Weasel	鼬鼠	approved	Remorse 基地軍火商（WeaselGump）
+person	remorse	Wizard	巫師	approved	Remorse 基地情報分析與駭客
+person	remorse	Major Vargas	瓦加斯少校	approved	Remorse 基地指揮官
+person	remorse	Vargas	瓦加斯	approved	Major Vargas 簡稱
+person	remorse	Reaves	里夫斯	approved	Remorse 基地戰術與裝備技師
+person	remorse	Doctor Gregor Hoffman	葛瑞格・霍夫曼博士	approved	WEC 科學家，負責實驗室與新型武器研究
+person	remorse	Dr. Hoffman	霍夫曼博士	approved	Doctor Gregor Hoffman 簡稱
+person	remorse	Hoffman	霍夫曼	approved	Dr. Hoffman 簡稱
+person	remorse	Senator Everett Snell	艾弗雷特・史奈爾參議員	approved	WEC 參議員（Mission 6 目標）
+person	remorse	Senator Snell	史奈爾參議員	approved	Senator Everett Snell 簡稱
+person	remorse	Snell	史奈爾	approved	Senator Snell 簡稱
+person	remorse	Professor Willmar	威爾瑪教授	approved	被 WEC 囚禁的科學家（Mission 8 營救目標）
+person	remorse	Willmar	威爾瑪	approved	Professor Willmar 簡稱
+person	remorse	Sergeant Brooks	布魯克斯中士	approved	反抗軍通訊／傳送支援官
+person	remorse	Brooks	布魯克斯	approved	Sergeant Brooks 簡稱
+person	remorse	PFC. Andrews	安德魯斯一等兵	approved	反抗軍傳送與護盾支援兵
+person	remorse	Andrews	安德魯斯	approved	PFC. Andrews 簡稱
+person	remorse	PFC. Cardova	卡多瓦一等兵	approved	反抗軍傳送與座標支援兵
+person	remorse	Cardova	卡多瓦	approved	PFC. Cardova 簡稱
+person	remorse	Doyle	道爾	approved	反抗軍成員
+person	remorse	Enders	安德斯	approved	反抗軍成員
+person	remorse	Josh	喬許	approved	反抗軍成員
+person	regret	Colonel Shepherd	雪佛德上校	approved	Regret 月球反抗軍指揮官
+person	regret	Shepherd	雪佛德	approved	Colonel Shepherd 簡稱
+person	regret	Director Judith Leach	茱蒂絲・利奇總監	approved	Regret LMC 月球基地總監
+person	regret	Director Leach	利奇總監	approved	Director Judith Leach 簡稱
+person	regret	Leach	利奇	approved	Director Leach 簡稱
+person	regret	Professor Sekada	瀨方教授	approved	Regret 科學家（備選：塞卡達教授）
+person	regret	Sekada	瀨方	approved	Professor Sekada 簡稱
+person	regret	Torch	火炬	approved	Regret 反抗軍成員代號
 # === Places & Facilities ===
-place	both	Vigilance Platform	警戒號軌道平台	proposed	WEC 軌道衛星武器平台（Remorse 最終關、Regret 提及）
-place	both	Earth	地球	proposed	地球本土
-place	remorse	New York	紐約	proposed	城市名
-place	remorse	Kiev	基輔	proposed	城市名
-place	remorse	Science Wing	科學翼區	proposed	WEC 研究設施科學區域
-place	remorse	Kimball Research Facility	金博爾研究設施	proposed	WEC 研究設施
-place	remorse	OWP Research Facility	OWP 研究設施	proposed	Orbital Weapons Platform 軌道武器研究設施
-place	remorse	Incubation Room	培養室	proposed	實驗室區域
-place	regret	Lunar Base	月球基地	proposed	LMC 月球基地
-place	regret	Lunar Mining Base	月球採礦基地	proposed	LMC 月球採礦基地
-place	regret	Endymion	恩底彌翁號	proposed	Di-Cor 貨船名（Regret 開場船艦）
-place	regret	Di-Cor	迪科爾	proposed	貨運公司名（Di-Cor Freighter）
-place	regret	Rebel Camp	反抗軍營地	proposed	Regret 月球反抗軍據點
-place	regret	Lunar Defence Battery	月球防禦砲台	proposed	Regret 任務目標設施
-place	regret	Central Computer Core	中央電腦核心	proposed	Regret 任務目標設施
+place	both	Vigilance Platform	警戒號軌道平台	approved	WEC 軌道衛星武器平台（Remorse 最終關、Regret 提及）
+place	both	Earth	地球	approved	地球本土
+place	remorse	New York	紐約	approved	城市名
+place	remorse	Kiev	基輔	approved	城市名
+place	remorse	Science Wing	科學翼區	approved	WEC 研究設施科學區域
+place	remorse	Kimball Research Facility	金博爾研究設施	approved	WEC 研究設施
+place	remorse	OWP Research Facility	OWP 研究設施	approved	Orbital Weapons Platform 軌道武器研究設施
+place	remorse	Incubation Room	培養室	approved	實驗室區域
+place	regret	Lunar Base	月球基地	approved	LMC 月球基地
+place	regret	Lunar Mining Base	月球採礦基地	approved	LMC 月球採礦基地
+place	regret	Endymion	恩底彌翁號	approved	Di-Cor 貨船名（Regret 開場船艦）
+place	regret	Di-Cor	迪科爾	approved	貨運公司名（Di-Cor Freighter）
+place	regret	Rebel Camp	反抗軍營地	approved	Regret 月球反抗軍據點
+place	regret	Lunar Defence Battery	月球防禦砲台	approved	Regret 任務目標設施
+place	regret	Central Computer Core	中央電腦核心	approved	Regret 任務目標設施
 # === Enemy & Mech Classes (VMAIL Kill Board & Dialogue) ===
-enemy	both	Guards	警衛	proposed	VMAIL 擊殺榜：基礎警衛
-enemy	both	Soldiers	士兵	proposed	VMAIL 擊殺榜：正規士兵
-enemy	both	Storm troopers	突擊兵	proposed	VMAIL 擊殺榜：重裝突擊兵
-enemy	both	Elite troopers	精銳突擊兵	proposed	VMAIL 擊殺榜：高階精銳兵
-enemy	both	Enforcers	執法者	proposed	VMAIL 擊殺榜：WEC 重甲執法者
-enemy	both	Mechs	機甲	proposed	機械守衛統稱
-enemy	both	Androids	仿生機器人	proposed	VMAIL 擊殺榜：人形機器人
-enemy	both	Thermatrons	熱能機甲	proposed	VMAIL 擊殺榜：火焰／熱能型機甲
-enemy	both	Vetrons	維特隆機甲	proposed	VMAIL 擊殺榜：中型作戰機甲（雙作皆出現）
-enemy	both	Solartrons	太陽能機甲	proposed	VMAIL 擊殺榜：高階重型光束機甲
-enemy	regret	Cametron	監視機甲	proposed	Regret 巡邏監視機械
+enemy	both	Guards	警衛	approved	VMAIL 擊殺榜：基礎警衛
+enemy	both	Soldiers	士兵	approved	VMAIL 擊殺榜：正規士兵
+enemy	both	Storm troopers	突擊兵	approved	VMAIL 擊殺榜：重裝突擊兵
+enemy	both	Elite troopers	精銳突擊兵	approved	VMAIL 擊殺榜：高階精銳兵
+enemy	both	Enforcers	執法者	approved	VMAIL 擊殺榜：WEC 重甲執法者
+enemy	both	Mechs	機甲	approved	機械守衛統稱
+enemy	both	Androids	仿生機器人	approved	VMAIL 擊殺榜：人形機器人
+enemy	both	Thermatrons	熱能機甲	approved	VMAIL 擊殺榜：火焰／熱能型機甲
+enemy	both	Vetrons	維特隆機甲	approved	VMAIL 擊殺榜：中型作戰機甲（雙作皆出現）
+enemy	both	Solartrons	太陽能機甲	approved	VMAIL 擊殺榜：高階重型光束機甲
+enemy	regret	Cametron	監視機甲	approved	Regret 巡邏監視機械
 # === Weapons (16 Firearms & Energy Weapons) ===
-weapon	both	BA-40	BA-40 手槍	proposed	主角初期標準配槍（單發手槍）
-weapon	both	BA-41	BA-41 連發手槍	proposed	二連發自動手槍（原綽號 Peacemaker）
-weapon	both	PA-21	PA-21 雷射手槍	proposed	能量脈衝雷射手槍（原綽號 Arbitrator）
-weapon	both	EM-4	EM-4 電磁步槍	proposed	電磁脈衝步槍，對機甲特效（原綽號 Vortex）
-weapon	both	SG-A1	SG-A1 霰彈槍	proposed	標準戰鬥霰彈槍
-weapon	both	RP-22	RP-22 突擊步槍	proposed	無殼彈二連發突擊步槍（原綽號 Conciliator）
-weapon	both	RP-32	RP-32 重型突擊步槍	proposed	高射速重型連發步槍
-weapon	both	AR-7	AR-7 火箭發射器	proposed	單兵攜帶型高爆火箭筒（原綽號 Rico）
-weapon	both	GL-303	GL-303 榴彈發射器	proposed	連發高爆榴彈發射器
-weapon	both	PA-31	PA-31 雷射步槍	proposed	高能雷射步槍
-weapon	both	PL-1	PL-1 電漿步槍	proposed	高溫電漿步槍
-weapon	both	AC-88	AC-88 自動霰彈槍	proposed	高速連發鎮暴霰彈槍（原綽號 Reaper）
-weapon	both	UV-9	UV-9 紫外線步槍	proposed	實驗型高能紫外線步槍（原綽號 Pulsar）
-weapon	regret	BK-16	BK-16 結晶槍	proposed	Regret 分子抑制結晶武器（原綽號 Crystallizer）
-weapon	regret	LNR-81	LNR-81 液化槍	proposed	Regret 分子催化液化武器（原綽號 Liquefier）
-weapon	regret	XP-5	XP-5 微波槍	proposed	Regret 高能微波投射器（原綽號 Broiler）
+weapon	both	BA-40	BA-40 手槍	approved	主角初期標準配槍（單發手槍）
+weapon	both	BA-41	BA-41 連發手槍	approved	二連發自動手槍（原綽號 Peacemaker）
+weapon	both	PA-21	PA-21 雷射手槍	approved	能量脈衝雷射手槍（原綽號 Arbitrator）
+weapon	both	EM-4	EM-4 電磁步槍	approved	電磁脈衝步槍，對機甲特效（原綽號 Vortex）
+weapon	both	SG-A1	SG-A1 霰彈槍	approved	標準戰鬥霰彈槍
+weapon	both	RP-22	RP-22 突擊步槍	approved	無殼彈二連發突擊步槍（原綽號 Conciliator）
+weapon	both	RP-32	RP-32 重型突擊步槍	approved	高射速重型連發步槍
+weapon	both	AR-7	AR-7 火箭發射器	approved	單兵攜帶型高爆火箭筒（原綽號 Rico）
+weapon	both	GL-303	GL-303 榴彈發射器	approved	連發高爆榴彈發射器
+weapon	both	PA-31	PA-31 雷射步槍	approved	高能雷射步槍
+weapon	both	PL-1	PL-1 電漿步槍	approved	高溫電漿步槍
+weapon	both	AC-88	AC-88 自動霰彈槍	approved	高速連發鎮暴霰彈槍（原綽號 Reaper）
+weapon	both	UV-9	UV-9 紫外線步槍	approved	實驗型高能紫外線步槍（原綽號 Pulsar）
+weapon	regret	BK-16	BK-16 結晶槍	approved	Regret 分子抑制結晶武器（原綽號 Crystallizer）
+weapon	regret	LNR-81	LNR-81 液化槍	approved	Regret 分子催化液化武器（原綽號 Liquefier）
+weapon	regret	XP-5	XP-5 微波槍	approved	Regret 高能微波投射器（原綽號 Broiler）
 # === Ammunition Clips (7) ===
-ammo	both	BA-41 CLIP	BA-41 彈匣	proposed	BA-41 手槍彈匣
-ammo	both	SG-A1 CLIP	SG-A1 霰彈匣	proposed	SG-A1 / AC-88 共用霰彈匣
-ammo	both	RP-22 CLIP	RP-22 彈匣	proposed	RP-22 / RP-32 共用步槍彈匣
-ammo	both	AR-7 CLIP	AR-7 火箭彈	proposed	AR-7 火箭彈匣
-ammo	both	GL-303 CLIP	GL-303 榴彈匣	proposed	GL-303 榴彈匣
-ammo	regret	BK-16 CLIP	BK-16 彈匣	proposed	Regret BK-16 結晶槍彈匣
-ammo	regret	LNR-81 CLIP	LNR-81 彈匣	proposed	Regret LNR-81 液化槍彈匣
+ammo	both	BA-41 CLIP	BA-41 彈匣	approved	BA-41 手槍彈匣
+ammo	both	SG-A1 CLIP	SG-A1 霰彈匣	approved	SG-A1 / AC-88 共用霰彈匣
+ammo	both	RP-22 CLIP	RP-22 彈匣	approved	RP-22 / RP-32 共用步槍彈匣
+ammo	both	AR-7 CLIP	AR-7 火箭彈	approved	AR-7 火箭彈匣
+ammo	both	GL-303 CLIP	GL-303 榴彈匣	approved	GL-303 榴彈匣
+ammo	regret	BK-16 CLIP	BK-16 彈匣	approved	Regret BK-16 結晶槍彈匣
+ammo	regret	LNR-81 CLIP	LNR-81 彈匣	approved	Regret LNR-81 液化槍彈匣
 # === Items, Explosives, Batteries, Generators & Gadgets (28) ===
-item	both	GRENADE	手榴彈	proposed	標準破片手榴彈
-item	both	CONCUSSION GRENADE	震盪手榴彈	proposed	衝擊波手榴彈
-item	both	NERVE GAS GRENADE	神經毒氣手榴彈	proposed	毒氣手榴彈
-item	both	EMP GRENADE	電磁脈衝手榴彈	proposed	對機械與電子系統特效
-item	both	SPIDER BOMB	蜘蛛炸彈	proposed	遙控追蹤蜘蛛炸彈
-item	both	LAND MINE	地雷	proposed	感應式反步兵地雷
-item	both	BLAST PAC	高爆炸藥包	proposed	任務爆破用高爆炸藥包（內文亦拼作 BlastPac）
-item	both	FUSION PAC	核融合炸藥包	proposed	高威力核融合炸藥包（內文亦拼作 FusionPac）
-item	both	DET PAC	遙控炸藥包	proposed	遙控引爆炸藥包（內文亦拼作 DetPac）
-item	both	MEDICAL KIT	醫療包	proposed	恢復生命值
-item	both	DATA LINK	資料連結器	proposed	任務簡報通訊終端（內文 DataLink 可依語境作「資料連結器」或保留 DataLink）
-item	both	INHIBITOR	護盾抑制器	proposed	能量護盾／探測抑制裝置
-item	both	IONIC GENERATOR	離子護盾產生器	proposed	初階能量護盾產生器
-item	both	PLASMA GENERATOR	電漿護盾產生器	proposed	中階能量護盾產生器
-item	both	GRAVITON GENERATOR	重力子護盾產生器	proposed	高階能量護盾產生器
-item	both	ENERGY CUBE	能量方塊	proposed	即時補充裝甲能量
-item	both	CHEMICAL BATTERY	化學電池	proposed	初階裝甲電池
-item	both	FISSION BATTERY	核分裂電池	proposed	中階裝甲電池
-item	both	FUSION BATTERY	核融合電池	proposed	高階裝甲電池
-item	both	CREDITS	信用點	proposed	遊戲內通用貨幣
-item	both	KEYCARD	安全門禁卡	proposed	開鎖用安全磁卡
-item	regret	DISRUPTER	干擾器	proposed	Regret 護盾／系統干擾裝置
-item	regret	SPIDER MINE	蜘蛛地雷	proposed	Regret 追蹤式地雷
-item	regret	DATA PICK	資料解碼器	proposed	Regret 終端機破解工具
-item	regret	MINE DET	地雷探測器	proposed	Regret 探雷裝備
-item	regret	PORTABLE BETTY	跳雷	proposed	Regret 攜帶型彈跳地雷（Bouncing Betty）
-item	regret	RADIATION SHIELD	防輻射護盾	proposed	Regret 輻射防護裝置
-item	regret	VIR IMAGER	虛擬影像儀	proposed	Regret 虛擬成像裝備
+item	both	GRENADE	手榴彈	approved	標準破片手榴彈
+item	both	CONCUSSION GRENADE	震盪手榴彈	approved	衝擊波手榴彈
+item	both	NERVE GAS GRENADE	神經毒氣手榴彈	approved	毒氣手榴彈
+item	both	EMP GRENADE	電磁脈衝手榴彈	approved	對機械與電子系統特效
+item	both	SPIDER BOMB	蜘蛛炸彈	approved	遙控追蹤蜘蛛炸彈
+item	both	LAND MINE	地雷	approved	感應式反步兵地雷
+item	both	BLAST PAC	高爆炸藥包	approved	任務爆破用高爆炸藥包（內文亦拼作 BlastPac）
+item	both	FUSION PAC	核融合炸藥包	approved	高威力核融合炸藥包（內文亦拼作 FusionPac）
+item	both	DET PAC	遙控炸藥包	approved	遙控引爆炸藥包（內文亦拼作 DetPac）
+item	both	MEDICAL KIT	醫療包	approved	恢復生命值
+item	both	DATA LINK	資料連結器	approved	任務簡報通訊終端（內文 DataLink 可依語境作「資料連結器」或保留 DataLink）
+item	both	INHIBITOR	護盾抑制器	approved	能量護盾／探測抑制裝置
+item	both	IONIC GENERATOR	離子護盾產生器	approved	初階能量護盾產生器
+item	both	PLASMA GENERATOR	電漿護盾產生器	approved	中階能量護盾產生器
+item	both	GRAVITON GENERATOR	重力子護盾產生器	approved	高階能量護盾產生器
+item	both	ENERGY CUBE	能量方塊	approved	即時補充裝甲能量
+item	both	CHEMICAL BATTERY	化學電池	approved	初階裝甲電池
+item	both	FISSION BATTERY	核分裂電池	approved	中階裝甲電池
+item	both	FUSION BATTERY	核融合電池	approved	高階裝甲電池
+item	both	CREDITS	信用點	approved	遊戲內通用貨幣
+item	both	KEYCARD	安全門禁卡	approved	開鎖用安全磁卡
+item	regret	DISRUPTER	干擾器	approved	Regret 護盾／系統干擾裝置
+item	regret	SPIDER MINE	蜘蛛地雷	approved	Regret 追蹤式地雷
+item	regret	DATA PICK	資料解碼器	approved	Regret 終端機破解工具
+item	regret	MINE DET	地雷探測器	approved	Regret 探雷裝備
+item	regret	PORTABLE BETTY	跳雷	approved	Regret 攜帶型彈跳地雷（Bouncing Betty）
+item	regret	RADIATION SHIELD	防輻射護盾	approved	Regret 輻射防護裝置
+item	regret	VIR IMAGER	虛擬影像儀	approved	Regret 虛擬成像裝備
 # === Systems & Mission Tech Terms ===
-system	both	DataLink	資料連結器	proposed	任務目標查詢器（備選：直接保留英文 DataLink）
-system	both	BlastPac	高爆炸藥包	proposed	與武器品名 BLAST PAC 統一
-system	both	FusionPac	核融合炸藥包	proposed	與武器品名 FUSION PAC 統一
-system	both	DetPac	遙控炸藥包	proposed	與武器品名 DET PAC 統一
-system	both	telepad	傳送台	proposed	長距離傳送平台（亦作 teleporter）
-system	both	Remote Camera	遠端監視器	proposed	終端機可遙控檢視之監視鏡頭
-system	both	Laser Barrier	雷射光柵	proposed	安全雷射屏障（亦作 Laser Field / Force Field）
-system	both	Thermal Coupler	熱能耦合器	proposed	Remorse 第一關主目標
-system	remorse	Speed-Tele	高速傳送器	proposed	國會大樓內個人傳送系統
-system	remorse	Cypher chip	加密晶片	proposed	Mission 5 藍圖目標
-system	remorse	SATARG	SATARG 衛星瞄準系統	proposed	警戒號平台衛星武器瞄準系統
-system	remorse	Lithium Power Core	鋰能核心	proposed	警戒號平台主動力核心
-system	regret	Plasma Turbine	電漿渦輪機	proposed	Regret 第一關主目標
-system	regret	Tubeway	軌道車系統	proposed	月球基地地下軌道運輸網
-system	regret	Trojan Horse	特洛伊木馬程式	proposed	Regret 任務用植入程式
-system	regret	Ore Separator	礦石分離機	proposed	Regret 月球礦場目標設施
-system	regret	Thresher Cannon	長尾鯊防禦砲	proposed	Regret 防禦砲台
-system	regret	MFH canister	MFH 毒氣罐	proposed	Regret 神經毒氣容器
+system	both	DataLink	資料連結器	approved	任務目標查詢器（備選：直接保留英文 DataLink）
+system	both	BlastPac	高爆炸藥包	approved	與武器品名 BLAST PAC 統一
+system	both	FusionPac	核融合炸藥包	approved	與武器品名 FUSION PAC 統一
+system	both	DetPac	遙控炸藥包	approved	與武器品名 DET PAC 統一
+system	both	telepad	傳送台	approved	長距離傳送平台（亦作 teleporter）
+system	both	Remote Camera	遠端監視器	approved	終端機可遙控檢視之監視鏡頭
+system	both	Laser Barrier	雷射光柵	approved	安全雷射屏障（亦作 Laser Field / Force Field）
+system	both	Thermal Coupler	熱能耦合器	approved	Remorse 第一關主目標
+system	remorse	Speed-Tele	高速傳送器	approved	國會大樓內個人傳送系統
+system	remorse	Cypher chip	加密晶片	approved	Mission 5 藍圖目標
+system	remorse	SATARG	SATARG 衛星瞄準系統	approved	警戒號平台衛星武器瞄準系統
+system	remorse	Lithium Power Core	鋰能核心	approved	警戒號平台主動力核心
+system	regret	Plasma Turbine	電漿渦輪機	approved	Regret 第一關主目標
+system	regret	Tubeway	軌道車系統	approved	月球基地地下軌道運輸網
+system	regret	Trojan Horse	特洛伊木馬程式	approved	Regret 任務用植入程式
+system	regret	Ore Separator	礦石分離機	approved	Regret 月球礦場目標設施
+system	regret	Thresher Cannon	長尾鯊防禦砲	approved	Regret 防禦砲台
+system	regret	MFH canister	MFH 毒氣罐	approved	Regret 神經毒氣容器
 # === UI & Difficulty Names (Phase 5 Bitmap UI Overlays) ===
-ui	both	NEW GAME	開始新遊戲	proposed	主選單按鈕
-ui	both	LOAD GAME	讀取進度	proposed	主選單按鈕
-ui	both	SAVE GAME	儲存進度	proposed	主選單按鈕
-ui	both	OPTIONS	系統設定	proposed	主選單按鈕
-ui	both	CREDITS	製作人員	proposed	主選單按鈕（點入後名單本體維持英文）
-ui	both	QUIT	離開遊戲	proposed	主選單按鈕
-ui	both	SELECT DIFFICULTY	選擇難度	proposed	難度選單標題
-ui	both	NO SWEAT	輕鬆上手	proposed	難度 1（最簡單）
-ui	both	WEEKEND WARRIOR	週末戰士	proposed	難度 2（普通）
-ui	both	LOOSE CANNON	失控狂徒	proposed	難度 3（困難）
-ui	remorse	NO REMORSE	無怨無悔	proposed	Remorse 難度 4（最高難度，呼應副標題）
-ui	regret	NO REGRET	絕不後悔	proposed	Regret 難度 4（最高難度，呼應副標題）
-ui	both	QUIT TO DOS?	確定要離開遊戲嗎？	proposed	離開確認視窗問句
-ui	remorse	BUY	購買	proposed	Weasel 商店按鈕
-ui	remorse	AMMO	彈藥	proposed	Weasel 商店按鈕
-ui	remorse	WEAPONS	武器	proposed	Weasel 商店按鈕
-ui	remorse	EXIT	離開	proposed	Weasel 商店按鈕
-ui	both	YES	是	proposed	確認按鈕
-ui	both	NO	否	proposed	取消按鈕
+ui	both	NEW GAME	開始新遊戲	approved	主選單按鈕
+ui	both	LOAD GAME	讀取進度	approved	主選單按鈕
+ui	both	SAVE GAME	儲存進度	approved	主選單按鈕
+ui	both	OPTIONS	系統設定	approved	主選單按鈕
+ui	both	CREDITS	製作人員	approved	主選單按鈕（點入後名單本體維持英文）
+ui	both	QUIT	離開遊戲	approved	主選單按鈕
+ui	both	DIFFICULTY LEVEL	選擇難度	approved	難度選單標題（GUMPS.FLX shape 73 實測原文）
+ui	both	MAMA'S BOY	輕鬆上手	approved	難度 1（最簡單，GUMPS.FLX shape 74 實測原文）
+ui	both	WEEKEND WARRIOR	週末戰士	approved	難度 2（普通）
+ui	both	LOOSE CANNON	失控狂徒	approved	難度 3（困難）
+ui	remorse	NO REMORSE	無怨無悔	approved	Remorse 難度 4（最高難度，呼應副標題）
+ui	regret	NO REGRET	絕不後悔	approved	Regret 難度 4（最高難度，呼應副標題）
+ui	both	QUIT TO DOS?	確定要離開遊戲嗎？	approved	離開確認視窗問句
+ui	remorse	BUY	購買	approved	Weasel 商店按鈕
+ui	remorse	AMMO	彈藥	approved	Weasel 商店按鈕
+ui	remorse	WEAPONS	武器	approved	Weasel 商店按鈕
+ui	remorse	EXIT	離開	approved	Weasel 商店按鈕
+ui	both	YES	是	approved	確認按鈕
+ui	both	NO	否	approved	取消按鈕

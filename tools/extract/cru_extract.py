@@ -49,12 +49,12 @@ COMMON_UI_ENTRIES: list[tuple[str, str]] = [
     ("OPTIONS", "CruMenuGump: main menu button"),
     ("CREDITS", "CruMenuGump: main menu button"),
     ("QUIT", "CruMenuGump: main menu button"),
-    # DifficultyGump (Phase 5 bitmap UI overlays)
-    ("SELECT DIFFICULTY", "DifficultyGump: header banner"),
-    ("NO SWEAT", "DifficultyGump: difficulty 1 (easiest)"),
-    ("WEEKEND WARRIOR", "DifficultyGump: difficulty 2 (normal)"),
-    ("LOOSE CANNON", "DifficultyGump: difficulty 3 (hard)"),
-    ("NO REMORSE", "DifficultyGump: difficulty 4 (Remorse hardest)"),
+    # DifficultyGump (Phase 5 bitmap UI overlays — verified from GUMPS.FLX shapes 73-77)
+    ("DIFFICULTY LEVEL", "DifficultyGump: header banner (shape 73)"),
+    ("MAMA'S BOY", "DifficultyGump: difficulty 1 (easiest, shape 74)"),
+    ("WEEKEND WARRIOR", "DifficultyGump: difficulty 2 (normal, shape 75)"),
+    ("LOOSE CANNON", "DifficultyGump: difficulty 3 (hard, shape 76)"),
+    ("NO REMORSE", "DifficultyGump: difficulty 4 (Remorse hardest, shape 77)"),
     # QuitGump (Phase 5 bitmap UI overlays)
     ("QUIT TO DOS?", "QuitGump: quit confirmation prompt"),
     ("YES", "QuitGump / WeaselGump: confirm button"),

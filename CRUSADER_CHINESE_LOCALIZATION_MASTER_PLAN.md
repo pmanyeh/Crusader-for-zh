@@ -47,6 +47,12 @@
 - 合入上游 `a60993f5ee`；於 `crusader-zh-tw-dev` 開放 Remorse / Regret 本地化與 HD 文字層，擴充 `TranslationCatalog`（`movie`、`computer`、`datalink`、`weapon`、`{num1}`–`{num99}`），並實作預設採用 `jf-openhuninn-2.1.ttf` 的 Crusader 四字型覆蓋。
 - 5 項自動化驗證（啟用、關閉、缺字型、缺 MO、Ultima VIII 零回歸）全數 PASS。
 
+## v1.4 — 2026-12-01（Phase 3 PASS）
+
+- 依據：[docs/reports/P3-core-poc.md](docs/reports/P3-core-poc.md)
+- 引擎分支 `crusader-zh-tw-dev` @ `c05b828274` 完成四大核心顯示掛點（`MovieGump`、`ComputerGump`、`CruPickupGump`、`WeaselGump`）與實機缺陷修復（無框字型渲染、150% DPI HD 文字層、DataLink 分段迴圈、CRT HD 遮蔽順序、拾取橫幅垂直置中）。
+- `tools/validate/save_text_check.py` 驗證 `remorse.000`、`regret.001`、`regret.002` 全部 11 個 `8UMV` 引擎存檔區段均為 0 CJK；雙作實機 POC 獲使用者驗收通過。
+
 ---
 
 # 0. Project Mission

@@ -1,0 +1,26 @@
+# Original game data (never commit, see Master Plan §0 & §6)
+/Crusader No Remorse/
+/Crusader No Regret/
+
+# Local test data: extracted game copies, saves, fonts, logs, launchers
+/private_test/*
+!/private_test/.gitignore
+
+# ScummVM checkout/worktree: separate git repo (pmanyeh/scummvm)
+/scummvm-src/
+
+# Scratch
+/scratch/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors / OS
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
+
+# Release packages
+/dist/

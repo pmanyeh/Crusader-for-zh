@@ -1,0 +1,3 @@
+# Keep private_test directory tracked, ignore all test game data / saves / logs inside
+*
+!.gitignore

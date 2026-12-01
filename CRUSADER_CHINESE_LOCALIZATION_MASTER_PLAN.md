@@ -41,6 +41,12 @@
 - 清查所有無字幕 AVI（Remorse 27 支、Regret 26 支）確認皆無英語對白，不需補製外掛字幕。
 - 確認 Crusader 僅需覆蓋 Font 3、4、6、13 四個字型（Font 12 與 16/17 維持原版）。
 
+## v1.3 — 2026-12-01（Phase 2 PASS）
+
+- 依據：[docs/reports/P2-localization-cjk-foundation.md](docs/reports/P2-localization-cjk-foundation.md)
+- 合入上游 `a60993f5ee`；於 `crusader-zh-tw-dev` 開放 Remorse / Regret 本地化與 HD 文字層，擴充 `TranslationCatalog`（`movie`、`computer`、`datalink`、`weapon`、`{num1}`–`{num99}`），並實作預設採用 `jf-openhuninn-2.1.ttf` 的 Crusader 四字型覆蓋。
+- 5 項自動化驗證（啟用、關閉、缺字型、缺 MO、Ultima VIII 零回歸）全數 PASS。
+
 ---
 
 # 0. Project Mission

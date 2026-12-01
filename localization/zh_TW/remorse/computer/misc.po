@@ -12,4 +12,4 @@ msgstr ""
 #. MONITNS (0102:01A6)
 msgctxt "computer"
 msgid "There is more than one Value box in range with the same link"
-msgstr ""
+msgstr "範圍內存在多個相同連結的數值方塊"

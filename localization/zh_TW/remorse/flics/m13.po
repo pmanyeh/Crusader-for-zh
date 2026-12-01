@@ -12,179 +12,179 @@ msgstr ""
 #. FLICS/13A.TXT frame 20 (1/6)
 msgctxt "movie 13A:20"
 msgid "Hey, Tin Man.  "
-msgstr ""
+msgstr "嘿，鐵皮人。"
 
 #. FLICS/13A.TXT frame 70 (2/6)
 msgctxt "movie 13A:70"
 msgid "Know of anyone to buy some slightly used electronics?"
-msgstr ""
+msgstr "認識有人想收購「九成新」的電子設備嗎？"
 
 #. FLICS/13A.TXT frame 140 (3/6)
 msgctxt "movie 13A:140"
 msgid "I'm about to turn in my hacker's card, let me tell you.  "
-msgstr ""
+msgstr "老實說，我簡直想繳回駭客執照了。"
 
 #. FLICS/13A.TXT frame 200 (4/6)
 msgctxt "movie 13A:200"
 msgid "I think I got hit by every sniffer the Consortium has.  "
-msgstr ""
+msgstr "經濟聯盟所有的訊號追蹤器大概全盯上我了。"
 
 #. FLICS/13A.TXT frame 260 (5/6)
 msgctxt "movie 13A:260"
 msgid "Fried our communication. I had switched everything out "
-msgstr ""
+msgstr "把我們的通訊全燒毀了。而且我明明才因為"
 
 #. FLICS/13A.TXT frame 320 (6/6)
 msgctxt "movie 13A:320"
 msgid "on account of our spying Sergeant, too..."
-msgstr ""
+msgstr "那個當間諜的中士，把設備全換過一遍……"
 
 #. FLICS/13C.TXT frame 0 (1/7)
 msgctxt "movie 13C:0"
 msgid "No rest for the wicked, Captain.  "
-msgstr ""
+msgstr "真是片刻不得閒啊，上尉。"
 
 #. FLICS/13C.TXT frame 60 (2/7)
 msgctxt "movie 13C:60"
 msgid "I just got word that Colonel Ely is still alive.  "
-msgstr ""
+msgstr "我剛收到消息，伊萊上校還活著。"
 
 #. FLICS/13C.TXT frame 120 (3/7)
 msgctxt "movie 13C:120"
 msgid "He's for termination, but we might be able to get him.  "
-msgstr ""
+msgstr "他即將遭到處決，但我們或許還救得了他。"
 
 #. FLICS/13C.TXT frame 190 (4/7)
 msgctxt "movie 13C:190"
 msgid "I just don't think Cardova is up to it right now."
-msgstr ""
+msgstr "只是我看卡多瓦現在的狀況扛不下來。"
 
 #. FLICS/13C.TXT frame 260 (5/7)
 msgctxt "movie 13C:260"
 msgid "I can't send someone in with you... no manpower.  "
-msgstr ""
+msgstr "我沒辦法派人跟你一起去……人手不夠。"
 
 #. FLICS/13C.TXT frame 320 (6/7)
 msgctxt "movie 13C:320"
 msgid "Make this one count, Captain...  "
-msgstr ""
+msgstr "這趟務必成功，上尉……"
 
 #. FLICS/13C.TXT frame 370 (7/7)
 msgctxt "movie 13C:370"
 msgid "I don't want to lose another good soldier."
-msgstr ""
+msgstr "我可不想再折損一名優秀戰士了。"
 
 #. FLICS/13D.TXT frame 90 (1/16)
 msgctxt "movie 13D:90"
 msgid "What's the status on our traitor, Lieutenant?"
-msgstr ""
+msgstr "我們那位叛徒的情況如何，中尉？"
 
 #. FLICS/13D.TXT frame 150 (2/16)
 msgctxt "movie 13D:150"
 msgid "I trust you realize that the Chairman has a personal "
-msgstr ""
+msgstr "相信你明白，主席個人非常關心"
 
 #. FLICS/13D.TXT frame 210 (3/16)
 msgctxt "movie 13D:210"
 msgid "interest in the fate of this rogue Silencer. "
-msgstr ""
+msgstr "這名叛逃靜默者的最終下場。"
 
 #. FLICS/13D.TXT frame 270 (4/16)
 msgctxt "movie 13D:270"
 msgid "Captain, what a surprise. I seem to have under-estimated "
-msgstr ""
+msgstr "上尉，真是意外。看來我又一次"
 
 #. FLICS/13D.TXT frame 330 (5/16)
 msgctxt "movie 13D:330"
 msgid "you again. Or, more appropriately, I seem to have "
-msgstr ""
+msgstr "低估了你。或者更確切地說，我似乎"
 
 #. FLICS/13D.TXT frame 390 (6/16)
 msgctxt "movie 13D:390"
 msgid "over-estimated my soldiers. But, "
-msgstr ""
+msgstr "高估了我的士兵。不過，"
 
 #. FLICS/13D.TXT frame 450 (7/16)
 msgctxt "movie 13D:450"
 msgid "no matter. I know when to cut my losses and run."
-msgstr ""
+msgstr "無所謂。我懂得何時該認賠收手。"
 
 #. FLICS/13D.TXT frame 510 (8/16)
 msgctxt "movie 13D:510"
 msgid "Of course this necessitates covering my tracks here,"
-msgstr ""
+msgstr "當然，這也代表我得抹除在這裡的痕跡，"
 
 #. FLICS/13D.TXT frame 570 (9/16)
 msgctxt "movie 13D:570"
 msgid "which should also be useful in convincing Central that"
-msgstr ""
+msgstr "順便也能讓中央司令部深信不疑，"
 
 #. FLICS/13D.TXT frame 630 (10/16)
 msgctxt "movie 13D:630"
 msgid "you really were the spy after all."
-msgstr ""
+msgstr "你從頭到尾才是真正的間諜。"
 
 #. FLICS/13D.TXT frame 690 (11/16)
 msgctxt "movie 13D:690"
 msgid "I trust you said your good-byes before you departed."
-msgstr ""
+msgstr "希望你出發前已經好好道別過了。"
 
 #. FLICS/13D.TXT frame 740 (12/16)
 msgctxt "movie 13D:740"
 msgid "There won't be anything left when the Blast PAC goes off."
-msgstr ""
+msgstr "等高爆炸藥包引爆後，這裡什麼都不會剩。"
 
 #. FLICS/13D.TXT frame 800 (13/16)
 msgctxt "movie 13D:800"
 msgid "It is too bad that you chose to side with the Resistance.  "
-msgstr ""
+msgstr "真可惜你選擇站在反抗軍那一邊。"
 
 #. FLICS/13D.TXT frame 860 (14/16)
 msgctxt "movie 13D:860"
 msgid "The Consortium is a far more lucrative investment."
-msgstr ""
+msgstr "經濟聯盟可是筆划算得多的投資。"
 
 #. FLICS/13D.TXT frame 920 (15/16)
 msgctxt "movie 13D:920"
 msgid "So long, Captain."
-msgstr ""
+msgstr "再會了，上尉。"
 
 #. FLICS/13D.TXT frame 980 (16/16)
 msgctxt "movie 13D:980"
 msgid "It was fun while it lasted..."
-msgstr ""
+msgstr "這段時光合作得很愉快……"
 
 #. FLICS/13E.TXT frame 0 (1/5)
 msgctxt "movie 13E:0"
 msgid "Captain!"
-msgstr ""
+msgstr "上尉！"
 
 #. FLICS/13E.TXT frame 60 (2/5)
 msgctxt "movie 13E:60"
 msgid "Get me out of here! Major Vargas is a spy!"
-msgstr ""
+msgstr "快放我出去！瓦加斯少校才是間諜！"
 
 #. FLICS/13E.TXT frame 120 (3/5)
 msgctxt "movie 13E:120"
 msgid "She'll destroy the entire unit if we don't stop her!"
-msgstr ""
+msgstr "不阻止她的話，整個單位都會毀在她手裡！"
 
 #. FLICS/13E.TXT frame 180 (4/5)
 msgctxt "movie 13E:180"
 msgid "If she makes it back, the Resistance has no chance."
-msgstr ""
+msgstr "要是讓她跑回去，反抗軍就完了。"
 
 #. FLICS/13E.TXT frame 250 (5/5)
 msgctxt "movie 13E:250"
 msgid "Come on let's go!!"
-msgstr ""
+msgstr "快點，我們走！！"
 
 #. FLICS/13F.TXT frame 0 (1/2)
 msgctxt "movie 13F:0"
 msgid "One nice thing about being in this particular cell...  "
-msgstr ""
+msgstr "被關在這間牢房裡倒有個好處……"
 
 #. FLICS/13F.TXT frame 60 (2/2)
 msgctxt "movie 13F:60"
 msgid "I figured out the code. I've got a score with Vargas!"
-msgstr ""
+msgstr "我摸出了密碼。我跟瓦加斯還有筆帳要算！"

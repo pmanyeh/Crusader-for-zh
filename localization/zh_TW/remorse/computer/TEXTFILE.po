@@ -12,299 +12,299 @@ msgstr ""
 #. TEXTFILE (0A17:024E)
 msgctxt "computer"
 msgid "Due to recent rebel activity, the T-300 lines have failed. *^Do NOT attempt to access the WEC network at this time.^END OF MESSAGE..."
-msgstr ""
+msgstr "受近期叛軍活動影響，T-300 線路已全面中斷。*^此時切勿嘗試連線至 WEC 網路。^訊息結束..."
 
 #. TEXTFILE (0A17:02EC)
 msgctxt "computer"
 msgid "The use of WEC equipment for playing computerized entertainment software is strictly prohibited!* Return to work IMMEDIATELY!***"
-msgstr ""
+msgstr "嚴禁使用 WEC 設備遊玩任何電腦娛樂軟體！*立刻回去工作！***"
 
 #. TEXTFILE (0A17:0385)
 msgctxt "computer"
 msgid "All workers must display their badges at ALL TIMES!* Failure to comply will result in immediate termination!*^"
-msgstr ""
+msgstr "全體員工在任何時刻皆須配戴識別證！*違者將立即予以「終結」！*^"
 
 #. TEXTFILE (0A17:040C)
 msgctxt "computer"
 msgid "Report all unauthorized use of WEC equipment immediately! Remember, your co-workers could be rebel sympathizers! Collect big cash rewards too!*"
-msgstr ""
+msgstr "凡發現未經授權使用 WEC 設備之情事，請立即舉報！切記，你身邊的同事可能就是叛軍同路人！舉報還有高額獎金可領！*"
 
 #. TEXTFILE (0A17:04B4)
 msgctxt "computer"
 msgid "Unauthorized access of this terminal constitutes a violation of WEC security code 1701-D. Please report yourself to the nearest WEC security officer for correctional measures IMMEDIATELY.*^"
-msgstr ""
+msgstr "未經授權存取本終端機已違反 WEC 安全法規第 1701-D 條。請立即主動向最近的 WEC 保安官報到，接受矯正處置。*^"
 
 #. TEXTFILE (0A17:058A)
 msgctxt "computer"
 msgid "The WEC network is exp*erien^*cing*^ slight dif^*ficulties.^Please st$#@**%^#@!*)(*^%$#^"
-msgstr ""
+msgstr "WEC 網路目前正遭遇*些許^*技術*^故^*障。^請稍$#@**%^#@!*)(*^%$#^"
 
 #. TEXTFILE (0A17:05FB)
 msgctxt "computer"
 msgid "The carrying of unregistered radiation detection devices is strictly prohibited by the WEC. Register yours today. Remember, the WEC is just like family, and we care about you!"
-msgstr ""
+msgstr "WEC 嚴格禁止攜帶未經登記的輻射偵測裝置，請立即辦理登記。別忘了，WEC 就像你的大家庭，我們非常關心你！"
 
 #. TEXTFILE (0A17:06C0)
 msgctxt "computer"
 msgid "WEC T-300/SYS out of disk space^"
-msgstr ""
+msgstr "WEC T-300/SYS 磁碟空間不足^"
 
 #. TEXTFILE (0A17:06F9)
 msgctxt "computer"
 msgid "Consortium-wide meeting tomorrow at 1330. WedgeRoom 1501. This is a mandatory meeting! All Branch Leaders must attend!"
-msgstr ""
+msgstr "全經濟聯盟大會將於明日 1330 於 1501 楔形會議室舉行。本會議為強制出席！所有分部主管務必到場！"
 
 #. TEXTFILE (0A17:0788)
 msgctxt "computer"
 msgid "The WEC Regulatory Commission requires reports of your daily activities. Failure to submit these reports may result in immediate termination."
-msgstr ""
+msgstr "WEC 監管委員會要求全體人員每日提報日常活動紀錄。未按時繳交者，將可能遭到立即終結。"
 
 #. TEXTFILE (0A17:0826)
 msgctxt "computer"
 msgid "The WEC network is experiencing slight difficulties.^Please stand by*.*.*.^"
-msgstr ""
+msgstr "WEC 網路目前遭遇些許技術故障。^請稍候*.*.*.^"
 
 #. TEXTFILE (0A17:0887)
 msgctxt "computer"
 msgid "Doors have been opened.^"
-msgstr ""
+msgstr "閘門已開啟。^"
 
 #. TEXTFILE (0A17:08B5)
 msgctxt "computer"
 msgid "Force field deactivated.^"
-msgstr ""
+msgstr "防護力場已停用。^"
 
 #. TEXTFILE (0A17:08E4)
 msgctxt "computer"
 msgid "Electronic bridge extended.^"
-msgstr ""
+msgstr "電子橋已展開。^"
 
 #. TEXTFILE (0A17:0916)
 msgctxt "computer"
 msgid "Security systems activated.^"
-msgstr ""
+msgstr "安全系統已啟動。^"
 
 #. TEXTFILE (0A17:0948)
 msgctxt "computer"
 msgid "Security systems de-activated.^"
-msgstr ""
+msgstr "安全系統已停用。^"
 
 #. TEXTFILE (0A17:098F)
 msgctxt "computer"
 msgid "All alarm systems have been de-activated.^"
-msgstr ""
+msgstr "所有警報系統已停用。^"
 
 #. TEXTFILE (0A17:09D5)
 msgctxt "computer"
 msgid "From: Security^______________^Due to recent rebel activity, the code to operations has been changed to {num}^Remember, delete this message! Spies are everywhere!"
-msgstr ""
+msgstr "寄件者：安全部門^______________^因近期叛軍活動頻繁，作業區密碼已更改為 {num}^切記，讀完請立即刪除此訊息！間諜無所不在！"
 
 #. TEXTFILE (0A17:0A9F)
 msgctxt "computer"
 msgid "Security Cartel HQD^___________________^*^Accessing system:*.*.*.*^^Thresher Cannon: *ACTIVE"
-msgstr ""
+msgstr "安全財團總部調度中心^___________________^*^正在存取系統：*.*.*.*^^長尾鯊防禦砲：*運作中"
 
 #. TEXTFILE (0A17:0B14)
 msgctxt "computer"
 msgid "To all Refinery Ops^2nd Class Tech Stokes has once again started a fire in the thermalcoupler area.^We ask again that all employees smoke only in the authorized areas."
-msgstr ""
+msgstr "致全體精煉廠作業人員^二等技師史托克斯再次於熱能耦合器區域引發火災。^我們再次重申，全體員工僅限於指定吸菸區內抽菸。"
 
 #. TEXTFILE (0A17:0BD4)
 msgctxt "computer"
 msgid "To all Refinery Ops^3rd Class Tech Brandt has contaminated the fifth level with dangerous^plutonium isotopes again. Be careful where you step.^"
-msgstr ""
+msgstr "致全體精煉廠作業人員^三等技師布蘭特又一次將危險的鈽同位素^灑滿第 5 層。行經該區時請留意腳步。^"
 
 #. TEXTFILE (0A17:0C7C)
 msgctxt "computer"
 msgid "Security Cartel:^________________^Remote viewing facility.^*Thermal Coupler power system.^^Watch Station: ^*<NOW ACTIVE>"
-msgstr ""
+msgstr "安全財團：^________________^遠端監控設施。^*熱能耦合器動力系統。^^監視站：^*<現正運作>"
 
 #. TEXTFILE (0A17:0D0D)
 msgctxt "computer"
 msgid "Refinery Operations:^____________________^Now interfacing with remote service droid...*^Thermatron ZC90201^^Unit is now *-ONLINE-."
-msgstr ""
+msgstr "精煉廠作業中心：^____________________^正在連線至遠端勤務機器人...*^熱能機甲 ZC90201^^機體現已*-上線-。"
 
 #. TEXTFILE (0A17:0DA8)
 msgctxt "computer"
 msgid "Security Cartel: ^^Remote alarm panel^User ID <TZ81664>^*^Area is secured:*^Stand down from alert."
-msgstr ""
+msgstr "安全財團：^^遠端警報面板^使用者 ID <TZ81664>^*^區域已確認安全：*^解除警戒狀態。"
 
 #. TEXTFILE (0A17:0E23)
 msgctxt "computer"
 msgid "Security Cartel:^__________________^Remote Operations^Watch Station: ^*<NOW ACTIVE>"
-msgstr ""
+msgstr "安全財團：^__________________^遠端作業^監視站：^*<現正運作>"
 
 #. TEXTFILE (0A17:0E8F)
 msgctxt "computer"
 msgid "From: DBEYER^______________^Due to the alert, I have hidden my keycard. Do not open the safe unless it's of absolute ^importance, for there could be rebel saboteurs about. Keep in mind that this may not be a drill, this could be for real this time.^{num} is this week's passcode."
-msgstr ""
+msgstr "寄件者：DBEYER^______________^因目前處於警戒狀態，我已將我的安全門禁卡藏起。除非有絕對必要，^否則切勿開啟保險箱，因為附近可能有叛軍破壞分子出沒。請牢記，這次可能不是演習，而是來真的。^本週密碼為 {num}。"
 
 #. TEXTFILE (0A17:0FCF)
 msgctxt "computer"
 msgid "From: MGREENE^______________^*You will have to learn to write down the new passcodes.^I can't keep giving these out!^{num} is this week's passcode.^This is the last time, Philbert!^"
-msgstr ""
+msgstr "寄件者：MGREENE^______________^*你得學會把新密碼記下來。^我不可能每次都幫你查！^本週密碼是 {num}。^費伯特，這是最後一次了！^"
 
 #. TEXTFILE (0A17:10B2)
 msgctxt "computer"
 msgid "NOTICE:^^To: All Personnel^Please remember to keep your keycards with you at all times.^"
-msgstr ""
+msgstr "公告：^^收件者：全體人員^請務必隨時隨身攜帶您的安全門禁卡。^"
 
 #. TEXTFILE (0A17:1123)
 msgctxt "computer"
 msgid "Security Cartel: ^Operations Center.^User ID T*Z*1*6*^^Area is secured:*^Stand down from Alert."
-msgstr ""
+msgstr "安全財團：^作戰指揮中心。^使用者 ID T*Z*1*6*^^區域已確認安全：*^解除警戒狀態。"
 
 #. TEXTFILE (0A17:119B)
 msgctxt "computer"
 msgid "Security Cartel: ^Operations Center.*^User ID T*Z*1*6*^^Due to malfunctions within the security grid, the telepad is inoperative. Please use the backup telepad in the west wing."
-msgstr ""
+msgstr "安全財團：^作戰指揮中心。*^使用者 ID T*Z*1*6*^^因安全電網發生故障，本傳送台暫時無法運作。請改用西側翼區的備用傳送台。"
 
 #. TEXTFILE (0A17:1262)
 msgctxt "computer"
 msgid "Phase one of the impassable laser field has been de-activated."
-msgstr ""
+msgstr "不可穿越雷射光柵第一階段已停用。"
 
 #. TEXTFILE (0A17:12B9)
 msgctxt "computer"
 msgid "NOTICE: To all Techs - ^The passcode to Dr. Hoffman's lab has been changed to^{num}.^*End of Message <"
-msgstr ""
+msgstr "公告：致全體技師——^霍夫曼博士實驗室的通行密碼已更改為^{num}。^*訊息結束 <"
 
 #. TEXTFILE (0A17:135D)
 msgctxt "computer"
 msgid "Mission 2 Generic Message 0-9^"
-msgstr ""
+msgstr "任務 2 通用訊息 0-9^"
 
 #. TEXTFILE (0A17:1397)
 msgctxt "computer"
 msgid "Attention Plant Workers:^There has been a change in security procedures. The security passcode has been changed to {num}.^*End of Message <"
-msgstr ""
+msgstr "全體廠區人員注意：^安全程序已有所變更，安全通行密碼已更改為 {num}。^*訊息結束 <"
 
 #. TEXTFILE (0A17:144B)
 msgctxt "computer"
 msgid "Thermatron Assembly Line:^_____________^Now interfacing with remote droid *.*.*.^<Thermatron> VTK944^^Unit is now *-ONLINE-."
-msgstr ""
+msgstr "熱能機甲組裝線：^_____________^正在連線至遠端機器人 *.*.*.^<熱能機甲> VTK944^^機體現已*-上線-。"
 
 #. TEXTFILE (0A17:14DD)
 msgctxt "computer"
 msgid "Thermatron Manufacturing Plant:^_____________"
-msgstr ""
+msgstr "熱能機甲製造廠：^_____________"
 
 #. TEXTFILE (0A17:1523)
 msgctxt "computer"
 msgid "Refinery Operations:^____________^Remote viewing facility.^*Restricted Access*^Granted"
-msgstr ""
+msgstr "精煉廠作業中心：^____________^遠端監控設施。^*管制存取權限*^已核准"
 
 #. TEXTFILE (0A17:1592)
 msgctxt "computer"
 msgid "Security Cartel:^________________^Remote viewing facility.^*Production Line^*<DEACTIVATED>"
-msgstr ""
+msgstr "安全財團：^________________^遠端監控設施。^*生產線^*<已停用>"
 
 #. TEXTFILE (0A17:1605)
 msgctxt "computer"
 msgid "Security Cartel:^________________^*Auxiliary Production Line^*<ACTIVE>^Shut down requires Security Card Clearance"
-msgstr ""
+msgstr "安全財團：^________________^*輔助生產線^*<運作中>^關閉系統須具備安全門禁卡權限"
 
 #. TEXTFILE (0A17:168C)
 msgctxt "computer"
 msgid "Thermatron Auxiliary Production Line:^________"
-msgstr ""
+msgstr "熱能機甲輔助生產線：^________"
 
 #. TEXTFILE (0A17:16D3)
 msgctxt "computer"
 msgid "Security Cartel:^________________^*Laser Field^*<DEACTIVATED>"
-msgstr ""
+msgstr "安全財團：^________________^*雷射光柵^*<已停用>"
 
 #. TEXTFILE (0A17:1729)
 msgctxt "computer"
 msgid "Security Cartel:^________________^Remote viewing facility.^*Laser Field^*<ACTIVE>^Security card clearance required to de-activate"
-msgstr ""
+msgstr "安全財團：^________________^遠端監控設施。^*雷射光柵^*<運作中>^停用須具備安全門禁卡權限"
 
 #. TEXTFILE (0A17:17C6)
 msgctxt "computer"
 msgid "Thermatron Assembly Line Vault:^____To access the Thermatron design plans, use the new security code {num}^Memorize the code and delete this message immediately! <"
-msgstr ""
+msgstr "熱能機甲組裝線機密金庫：^____欲查閱熱能機甲設計藍圖，請輸入新安全密碼 {num}^請背熟密碼並立即刪除此訊息！<"
 
 #. TEXTFILE (0A17:18E8)
 msgctxt "computer"
 msgid "Remote Security Op:^_____________^Now interfacing with remote droid *.*.*.^<Thermatron> ATK656^^Unit is now *-ONLINE-."
-msgstr ""
+msgstr "遠端保安作業：^_____________^正在連線至遠端機器人 *.*.*.^<熱能機甲> ATK656^^機體現已*-上線-。"
 
 #. TEXTFILE (0A17:1977)
 msgctxt "computer"
 msgid "^Security Control:^_______________^^*Laser Field^*<ACTIVATED>"
-msgstr ""
+msgstr "^安全控制中心：^_______________^^*雷射光柵^*<已啟動>"
 
 #. TEXTFILE (0A17:1A42)
 msgctxt "computer"
 msgid "Security Cartel HQD^___________________^*^Accessing system:*.*.*.*^^SORC Monitoring station security field:^^*<DEACTIVATED>"
-msgstr ""
+msgstr "安全財團總部調度中心^___________________^*^正在存取系統：*.*.*.*^^SORC 監控站安全力場：^^*<已停用>"
 
 #. TEXTFILE (0A17:1ADF)
 msgctxt "computer"
 msgid "Security Station 5:^^The passcode to the Sector Y15 blast door has been changed to: {num}*.*.*.^^Spies are everywhere so be alert!"
-msgstr ""
+msgstr "第 5 保安站：^^Y15 區防爆門的通行密碼已更改為：{num}*.*.*.^^間諜無所不在，務必提高警覺！"
 
 #. TEXTFILE (0A17:1B92)
 msgctxt "computer"
 msgid "^* WEC Email^^To: Prof. Coulson^^From: Sev Dorren,^Security Chief^^Professor, I have installed a force-field at the entrance to the SORC station as you instructed. If there is anything further required please let me know. ^PS: The only way to access the force-field is through the central computer, so I am sure it will be quite safe from any saboteurs. .^*End of Message <"
-msgstr ""
+msgstr "^* WEC 電子郵件^^收件者：庫爾森教授^^寄件者：賽夫・多倫，^保安主任^^教授，我已遵照您的指示，在 SORC 監控站入口處架設好防護力場。若還有任何需要，請隨時告知。^附註：操控該防護力場的唯一途徑是透過中央電腦，所以我確信任何破壞分子都無從下手。^*訊息結束 <"
 
 #. TEXTFILE (0A17:1D26)
 msgctxt "computer"
 msgid "^*Private Journal:^Sev Dorren^^Note to remind myself about the SORC station. I have changed the force field access code to: {num}^*End of Message <"
-msgstr ""
+msgstr "^*私人日誌：^賽夫・多倫^^備忘一下 SORC 監控站的事。我已經把防護力場的存取密碼改成：{num}^*訊息結束 <"
 
 #. TEXTFILE (0A17:1DE2)
 msgctxt "computer"
 msgid "Security code to Level 4 express elevator is: {num}"
-msgstr ""
+msgstr "第 4 層快速電梯的安全密碼為：{num}"
 
 #. TEXTFILE (0A17:1E36)
 msgctxt "computer"
 msgid "Code to Security Station forcebridge is: {num}"
-msgstr ""
+msgstr "保安站能量橋的密碼為：{num}"
 
 #. TEXTFILE (0A17:1E99)
 msgctxt "computer"
 msgid "Matt - Since you're new, and most likely unfamiliar with all of these new numbers, I thought I'd give you this one for free. It's {num}. J.J."
-msgstr ""
+msgstr "麥特——看你是新來的，八成還搞不清楚這一堆新密碼，這次就免費送你一組吧：是 {num}。　J.J."
 
 #. TEXTFILE (0A17:1F47)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*"
-msgstr ""
+msgstr "WEC 安全系統：^^遠端監視器：運作中*"
 
 #. TEXTFILE (0A17:1F8C)
 msgctxt "computer"
 msgid "Dr. Watson:^Since we no longer produce the 37x18 Chip at the Snell Memorial Science Center, you can expect to receive the remaining chips for meltdown this afternoon. See that no chips find their way out of your facility.^L. Probst^End of Message <"
-msgstr ""
+msgstr "華生博士：^鑑於史奈爾紀念科學中心已停止生產 37x18 晶片，剩餘庫存晶片預計於今日下午送抵貴處進行熔毀。務必確保沒有任何一片晶片流出貴設施。^L. 普羅布斯特^訊息結束 <"
 
 #. TEXTFILE (0A17:209D)
 msgctxt "computer"
 msgid "Ms. Ashcraft - *It has come to my attention that you have had problems with your platform elevator. Just put an Out of Order sign on it, and I'll send a maintenance worker out to fix it A.S.A.P. Larson "
-msgstr ""
+msgstr "艾許克拉夫特女士——*我剛得知妳那邊的平台電梯出了問題。先掛張「故障維修中」的牌子上去，我會儘速派維修人員過去處理。　拉森"
 
 #. TEXTFILE (0A17:2180)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^M.E.L.F. Station"
-msgstr ""
+msgstr "WEC 安全系統：^^遠端監視器：運作中*^M.E.L.F. 監控站"
 
 #. TEXTFILE (0A17:21D6)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^^Remote Camera: *ACTIVE^Teleporter Room^Level Four"
-msgstr ""
+msgstr "WEC 安全系統：^^遠端監視器：*運作中^傳送室^第 4 層"
 
 #. TEXTFILE (0A17:2236)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Security System^*ACTIVE"
-msgstr ""
+msgstr "WEC 安全系統：^^遠端監視器：運作中*^安全系統^*運作中"
 
 #. TEXTFILE (0A17:22A7)
 msgctxt "computer"
 msgid "Dear Dr. Soose:^A new keypad for your very own safe I have now put in its very own place With its very own numbers^ And its very own code ({num}) Now you can store your very own load!"
-msgstr ""
+msgstr "親愛的蘇斯博士：^給你專屬保險箱裝了新鍵盤，擺在專屬位置上真妥當，配有專屬數字真漂亮，^還有專屬密碼 ({num}) 記心上，現在就能鎖好你的專屬寶藏！"
 
 #. TEXTFILE (0A17:2384)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^Remote Camera: ACTIVE*^Security System^*ACTIVE^Forcefield Deactivated"
-msgstr ""
+msgstr "WEC 安全系統：^遠端監視器：運作中*^安全系統^*運作中^防護力場已停用"

@@ -12,254 +12,254 @@ msgstr ""
 #. FLICS/11A.TXT frame 10 (1/8)
 msgctxt "movie 11A:10"
 msgid "I'll brief you on the latest developments myself."
-msgstr ""
+msgstr "最新進展就由我親自向你簡報。"
 
 #. FLICS/11A.TXT frame 70 (2/8)
 msgctxt "movie 11A:70"
 msgid "While you were out, I did my own sweep of the base.  "
-msgstr ""
+msgstr "你外出期間，我親自搜查了整座基地。"
 
 #. FLICS/11A.TXT frame 140 (3/8)
 msgctxt "movie 11A:140"
 msgid "I found a Consortium ComLink hidden in Brooks' gear.  "
-msgstr ""
+msgstr "我在布魯克斯的裝備裡發現一部經濟聯盟通訊器。"
 
 #. FLICS/11A.TXT frame 200 (4/8)
 msgctxt "movie 11A:200"
 msgid "When I confronted her about it, she jumped me.  "
-msgstr ""
+msgstr "當我找她對質時，她突然襲擊我，"
 
 #. FLICS/11A.TXT frame 250 (5/8)
 msgctxt "movie 11A:250"
 msgid "She teleported out before I could lock down the base."
-msgstr ""
+msgstr "我還沒來得及封鎖基地，她就傳送逃走了。"
 
 #. FLICS/11A.TXT frame 310 (6/8)
 msgctxt "movie 11A:310"
 msgid "I was suspicious of a hate so deep, so loud... "
-msgstr ""
+msgstr "我早就懷疑過她那種張揚又刻骨的恨意……"
 
 #. FLICS/11A.TXT frame 370 (7/8)
 msgctxt "movie 11A:370"
 msgid "If I had acted on my hunch quicker, "
-msgstr ""
+msgstr "要是我當初能早點照直覺行動，"
 
 #. FLICS/11A.TXT frame 430 (8/8)
 msgctxt "movie 11A:430"
 msgid "maybe Colonel Ely would still be here."
-msgstr ""
+msgstr "或許伊萊上校現在還會活著。"
 
 #. FLICS/11B.TXT frame 110 (1/11)
 msgctxt "movie 11B:110"
 msgid "I received your inquiry concerning your origins.  "
-msgstr ""
+msgstr "我收到你關於自身來歷的詢問了。"
 
 #. FLICS/11B.TXT frame 170 (2/11)
 msgctxt "movie 11B:170"
 msgid "We have searched all Consortium source files"
-msgstr ""
+msgstr "我們已徹底清查手頭上所有經濟聯盟的原始檔案，"
 
 #. FLICS/11B.TXT frame 230 (3/11)
 msgctxt "movie 11B:230"
 msgid "that we have access to, as well as all data bases, "
-msgstr ""
+msgstr "以及各大資料庫，比對你在"
 
 #. FLICS/11B.TXT frame 290 (4/11)
 msgctxt "movie 11B:290"
 msgid "concerning the info's you found in Dr.Hoffman's lab.  "
-msgstr ""
+msgstr "霍夫曼博士實驗室裡找到的情報。"
 
 #. FLICS/11B.TXT frame 345 (5/11)
 msgctxt "movie 11B:345"
 msgid "As of yet, we have found nothing to prove"
-msgstr ""
+msgstr "截至目前為止，我們沒找到任何證據"
 
 #. FLICS/11B.TXT frame 400 (6/11)
 msgctxt "movie 11B:400"
 msgid "that you were genetically engineered.  "
-msgstr ""
+msgstr "能證明你是基因改造的產物。"
 
 #. FLICS/11B.TXT frame 450 (7/11)
 msgctxt "movie 11B:450"
 msgid "It could be that this experiment was implemented "
-msgstr ""
+msgstr "這項實驗很可能是在你開始"
 
 #. FLICS/11B.TXT frame 500 (8/11)
 msgctxt "movie 11B:500"
 msgid "after your service with the Consortium began.  "
-msgstr ""
+msgstr "為經濟聯盟效力之後才啟動的。"
 
 #. FLICS/11B.TXT frame 550 (9/11)
 msgctxt "movie 11B:550"
 msgid "I shall notify you if we learn anything further."
-msgstr ""
+msgstr "若有進一步消息，我會立刻通知你。"
 
 #. FLICS/11B.TXT frame 600 (10/11)
 msgctxt "movie 11B:600"
 msgid "Keep up the good work, Captain."
-msgstr ""
+msgstr "繼續保持這份好表現，上尉。"
 
 #. FLICS/11B.TXT frame 650 (11/11)
 msgctxt "movie 11B:650"
 msgid "Maxis, out."
-msgstr ""
+msgstr "麥克西斯，完畢。"
 
 #. FLICS/11D.TXT frame 0 (1/7)
 msgctxt "movie 11D:0"
 msgid "So the Sergeant was a spy.  "
-msgstr ""
+msgstr "原來中士才是間諜啊。"
 
 #. FLICS/11D.TXT frame 50 (2/7)
 msgctxt "movie 11D:50"
 msgid "But maybe this means that our luck will change now.  "
-msgstr ""
+msgstr "不過這也許代表我們總算要轉運了。"
 
 #. FLICS/11D.TXT frame 100 (3/7)
 msgctxt "movie 11D:100"
 msgid "We need all the good luck we can get.  "
-msgstr ""
+msgstr "我們現在最需要的就是好運了。"
 
 #. FLICS/11D.TXT frame 150 (4/7)
 msgctxt "movie 11D:150"
 msgid "Between you and me, Tin Man, "
-msgstr ""
+msgstr "私底下跟你說一句，鐵皮人，"
 
 #. FLICS/11D.TXT frame 200 (5/7)
 msgctxt "movie 11D:200"
 msgid "I hope Central sends a replacement for Major Vargas.  "
-msgstr ""
+msgstr "我希望中央司令部派個人來接替瓦加斯少校。"
 
 #. FLICS/11D.TXT frame 260 (6/7)
 msgctxt "movie 11D:260"
 msgid "She's a good enough officer, but she seems rather... "
-msgstr ""
+msgstr "她是個不錯的軍官，只是最近看起來實在有點……"
 
 #. FLICS/11D.TXT frame 320 (7/7)
 msgctxt "movie 11D:320"
 msgid "preoccupied lately, you know?"
-msgstr ""
+msgstr "心事重重的，你懂吧？"
 
 #. FLICS/11E.TXT frame 20 (1/12)
 msgctxt "movie 11E:20"
 msgid "The good news just keeps on coming, Captain.  "
-msgstr ""
+msgstr "好消息真是接二連三啊，上尉。"
 
 #. FLICS/11E.TXT frame 80 (2/12)
 msgctxt "movie 11E:80"
 msgid "Central has finally broken that Cypher chip.  "
-msgstr ""
+msgstr "中央司令部終於破解那枚加密晶片了。"
 
 #. FLICS/11E.TXT frame 140 (3/12)
 msgctxt "movie 11E:140"
 msgid "Our worst fears have been confirmed.  "
-msgstr ""
+msgstr "我們最擔心的事也得到了證實。"
 
 #. FLICS/11E.TXT frame 185 (4/12)
 msgctxt "movie 11E:185"
 msgid "Consortium has almost completed an orbital platform"
-msgstr ""
+msgstr "經濟聯盟幾乎已建成一座軌道平台，"
 
 #. FLICS/11E.TXT frame 250 (5/12)
 msgctxt "movie 11E:250"
 msgid "that controls strategically placed weapons satellites."
-msgstr ""
+msgstr "用來操控部署在戰略要點的武器衛星。"
 
 #. FLICS/11E.TXT frame 320 (6/12)
 msgctxt "movie 11E:320"
 msgid "The plans for the Platform and a list of target cities"
-msgstr ""
+msgstr "平台的設計圖與目標城市清單，"
 
 #. FLICS/11E.TXT frame 380 (7/12)
 msgctxt "movie 11E:380"
 msgid "are being kept at the Kimball Security Facility.  "
-msgstr ""
+msgstr "目前正保存在金博爾安全設施內。"
 
 #. FLICS/11E.TXT frame 435 (8/12)
 msgctxt "movie 11E:435"
 msgid "Cardova's team will take out the teleport screen.  "
-msgstr ""
+msgstr "卡多瓦的小隊會負責癱瘓傳送屏蔽網。"
 
 #. FLICS/11E.TXT frame 485 (9/12)
 msgctxt "movie 11E:485"
 msgid "An informant will give you an access card for the level "
-msgstr ""
+msgstr "會有線人交給你一張安全門禁卡，讓你進入"
 
 #. FLICS/11E.TXT frame 535 (10/12)
 msgctxt "movie 11E:535"
 msgid "where the plans are being kept.  "
-msgstr ""
+msgstr "存放設計圖的那一層。"
 
 #. FLICS/11E.TXT frame 600 (11/12)
 msgctxt "movie 11E:600"
 msgid "Reaves downloads the plans, then he'll extract you.  "
-msgstr ""
+msgstr "等里夫斯下載完設計圖，就會把你接回來。"
 
 #. FLICS/11E.TXT frame 660 (12/12)
 msgctxt "movie 11E:660"
 msgid "Good luck, Captain."
-msgstr ""
+msgstr "祝你好運，上尉。"
 
 #. FLICS/11F.TXT frame 60 (1/4)
 msgctxt "movie 11F:60"
 msgid "Bad news. I think someone waxed your informant.  "
-msgstr ""
+msgstr "壞消息，我看你的線人被人做掉了。"
 
 #. FLICS/11F.TXT frame 120 (2/4)
 msgctxt "movie 11F:120"
 msgid "I made contact with him, but the link went dead.  "
-msgstr ""
+msgstr "我本來跟他聯繫上了，但通訊突然斷線。"
 
 #. FLICS/11F.TXT frame 195 (3/4)
 msgctxt "movie 11F:195"
 msgid "Wizard says no time to try an alternate jump pad.  "
-msgstr ""
+msgstr "巫師說沒時間改用備用傳送台了。"
 
 #. FLICS/11F.TXT frame 255 (4/4)
 msgctxt "movie 11F:255"
 msgid "Be prepared. Good luck. Yo-Yo, out."
-msgstr ""
+msgstr "做好心理準備，祝你好運。溜溜球，完畢。"
 
 #. FLICS/11G.TXT frame 50 (1/3)
 msgctxt "movie 11G:50"
 msgid "Trouble! I'm one step ahead of a team of sniffers.  "
-msgstr ""
+msgstr "麻煩大了！有一隊追蹤員正緊咬著我不放。"
 
 #. FLICS/11G.TXT frame 120 (2/3)
 msgctxt "movie 11G:120"
 msgid "So make tracks to the jump pad on ... level four.  "
-msgstr ""
+msgstr "你趕快直奔……第四層的傳送台！"
 
 #. FLICS/11G.TXT frame 180 (3/3)
 msgctxt "movie 11G:180"
 msgid "Sorry, it's the best I can do. Wizard, out. "
-msgstr ""
+msgstr "抱歉，這是我能做的極限了。巫師，完畢。"
 
 #. FLICS/11H.TXT frame 80 (1/6)
 msgctxt "movie 11H:80"
 msgid "Good news for those with friends and relatives living"
-msgstr ""
+msgstr "好消息！如果您有親友住在"
 
 #. FLICS/11H.TXT frame 150 (2/6)
 msgctxt "movie 11H:150"
 msgid "on Orbital Industrial Platforms. The Department of "
-msgstr ""
+msgstr "軌道工業平台上，全球通訊部已宣布"
 
 #. FLICS/11H.TXT frame 220 (3/6)
 msgctxt "movie 11H:220"
 msgid "Global Communications lowered the rates for e-mail"
-msgstr ""
+msgstr "調降電子郵件的資費標準，"
 
 #. FLICS/11H.TXT frame 290 (4/6)
 msgctxt "movie 11H:290"
 msgid "destined to those distant complexes. The cost for a "
-msgstr ""
+msgstr "適用寄往這些偏遠設施的郵件。今後寄送"
 
 #. FLICS/11H.TXT frame 360 (5/6)
 msgctxt "movie 11H:360"
 msgid "message to orbiting facilities will only be 34 credits.  "
-msgstr ""
+msgstr "一封訊息至軌道設施，只需 34 信用點。"
 
 #. FLICS/11H.TXT frame 430 (6/6)
 msgctxt "movie 11H:430"
 msgid "What a savings!  Back to you, Josh..."
-msgstr ""
+msgstr "真是省太大了！把鏡頭交回給喬許……"

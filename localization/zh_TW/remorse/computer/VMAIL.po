@@ -12,4 +12,4 @@ msgstr ""
 #. VMAIL (0367:0065)
 msgctxt "computer"
 msgid "KILL BOARD:^-----------^Guards: {num1}^Soldiers: {num2}^Storm troopers: {num3}^Elite troopers: {num4}^Enforcers: {num5}^^Androids: {num6}^Thermatrons: {num7}^Vetrons: {num8}^Solartrons: {num9}"
-msgstr ""
+msgstr "擊殺榜：^-----------^警衛：{num1}^士兵：{num2}^突擊兵：{num3}^精銳突擊兵：{num4}^執法者：{num5}^^仿生機器人：{num6}^熱能機甲：{num7}^維特隆機甲：{num8}^太陽能機甲：{num9}"

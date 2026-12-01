@@ -12,264 +12,264 @@ msgstr ""
 #. TEXTFIL1 (0A1D:0034)
 msgctxt "computer"
 msgid "To: Senator Templin^From: Security^Due to recent rebel threats Senator Manderfeld's office has changed his teleportation coordinates.^Your Speed-Tele will have to be reprogrammed to: {num}.^*And Have a Nice Day."
-msgstr ""
+msgstr "收件者：坦普林參議員^寄件者：安全部門^因近期叛軍威脅，曼德菲爾德參議員辦公室已變更其傳送座標。^您的高速傳送器須重新設定為：{num}。^*祝您有愉快的一天。"
 
 #. TEXTFIL1 (0A1D:0125)
 msgctxt "computer"
 msgid "Congressional Office Security^"
-msgstr ""
+msgstr "國會辦公室保安系統^"
 
 #. TEXTFIL1 (0A1D:0170)
 msgctxt "computer"
 msgid "To: Senator Manderfeld^From: Security^Due to recent rebel threats, the Courtroom has changed its teleportation coordinates.^Your Speed-Tele will have to be reprogrammed to: {num}.^*And Have a Nice Day."
-msgstr ""
+msgstr "收件者：曼德菲爾德參議員^寄件者：安全部門^因近期叛軍威脅，法庭已變更其傳送座標。^您的高速傳送器須重新設定為：{num}。^*祝您有愉快的一天。"
 
 #. TEXTFIL1 (0A1D:02A2)
 msgctxt "computer"
 msgid "To: Senator Sheffield^ From: Congressional Security^ Due to recent rebel threats, the Clerical Division has changed its teleportation coordinates. Your Speed-Tele will have to be reprogrammed to: {num}^*And ** Have a Nice Day.<"
-msgstr ""
+msgstr "收件者：雪菲爾德參議員^寄件者：國會保安處^因近期叛軍威脅，文書處已變更其傳送座標。您的高速傳送器須重新設定為：{num}^*並祝您**有愉快的一天。<"
 
 #. TEXTFIL1 (0A1D:03EE)
 msgctxt "computer"
 msgid "To: Senator Blayne^ From: Congressional Security^^Per your request for additional security, we have changed your teleportation coordinates to the auditorium. Your Speed-Tele has been reprogrammed to: {num}.^Have a Nice Day.<"
-msgstr ""
+msgstr "收件者：布萊恩參議員^寄件者：國會保安處^^遵照您加強維安的指示，我們已變更您前往大禮堂的傳送座標。您的高速傳送器已重新設定為：{num}。^祝您有愉快的一天。<"
 
 #. TEXTFIL1 (0A1D:0523)
 msgctxt "computer"
 msgid "To: all WEC Secretaries, G Level^ From: Senator Snell^ To maintain a high security rating, and to protect all of *YOU* people from spies and saboteurs, we have added a few more security precautions. Vetrons have been added to the usual security forces. They are here only as an added protective measure. Be very careful, and wear your security badges at ALL times.^Moreover, anyone entering a secure area without proper ID will be terminated on the spot.^Have a nice day..."
-msgstr ""
+msgstr "收件者：G 層全體 WEC 秘書^寄件者：史奈爾參議員^為了維持高度安全評級，並保護*各位*免受間諜與破壞分子的侵害，我們增設了幾項安全防護措施。現已於常規保安部隊中加派維特隆機甲。牠們僅作為額外的保護措施部署於此。請務必格外小心，並隨時配戴您的安全識別證。^此外，凡未攜帶有效證件而進入管制區域者，一律就地終結。^祝各位有愉快的一天..."
 
 #. TEXTFIL1 (0A1D:0715)
 msgctxt "computer"
 msgid "Due to rebel infiltration, the combination to the safe has been changed to: {num}"
-msgstr ""
+msgstr "因發生叛軍滲透事件，保險箱密碼已更改為：{num}"
 
 #. TEXTFIL1 (0A1D:07B0)
 msgctxt "computer"
 msgid "To: All Senators^ From: Congressional Security^ ^Due to recent rebel threats,^  the passcode has been changed^  to {num}.^*And ** Have a Nice Day.<.^*End of Message <"
-msgstr ""
+msgstr "收件者：全體參議員^寄件者：國會保安處^^因近期叛軍威脅，^通行密碼已更改^為 {num}。^*並祝各位**有愉快的一天。<^*訊息結束 <"
 
 #. TEXTFIL1 (0A1D:08B3)
 msgctxt "computer"
 msgid "WEC Security System *  EEOD Nerve Gas   Storage Facility"
-msgstr ""
+msgstr "WEC 安全系統 *  EEOD 神經毒氣儲存設施"
 
 #. TEXTFIL1 (0A1D:0907)
 msgctxt "computer"
 msgid "Karl, I know it sounds silly, but I forgot the passcode to the EEOD Facility. Isn't it {num}?^ Darrin ^*End of Message <"
-msgstr ""
+msgstr "卡爾，我知道這聽起來很蠢，但我忘了 EEOD 設施的通行密碼。是 {num} 沒錯吧？^達林^*訊息結束 <"
 
 #. TEXTFIL1 (0A1D:09A5)
 msgctxt "computer"
 msgid "The Cheese Man Cometh..."
-msgstr ""
+msgstr "起司人降臨了..."
 
 #. TEXTFIL1 (0A1D:09D6)
 msgctxt "computer"
 msgid "Tony, I've found that standing too close to the EEOD for extended time periods does funny things to my hair. Have you had any problems lately? ^Phil "
-msgstr ""
+msgstr "東尼，我發現站在 EEOD 附近太久，頭髮會出現怪毛病。你最近有遇到什麼狀況嗎？^菲爾"
 
 #. TEXTFIL1 (0A1D:0A84)
 msgctxt "computer"
 msgid "Phil, the only problem I've been having is that my hair is kinda hard and falls off at a certain length. It's sorta like a porcupine,whatever that is. ^Tony"
-msgstr ""
+msgstr "菲爾，我唯一遇到的問題就是頭髮變硬，長到一定長度還會自己斷掉。有點像豪豬——雖然我也不知道豪豬到底是什麼鬼。^東尼"
 
 #. TEXTFIL1 (0A1D:0B39)
 msgctxt "computer"
 msgid "Warning: It has recently been discovered that prolonged exposure to the EEOD may cause bad hair problems. Limit time spent in the area, please. WECHC^"
-msgstr ""
+msgstr "警告：近期研究發現，長時間暴露於 EEOD 環境下可能導致嚴重髮質異常。請縮短於該區域之停留時間。WECHC^"
 
 #. TEXTFIL1 (0A1D:0BFF)
 msgctxt "computer"
 msgid "Bad command or file name...^Message is out of range."
-msgstr ""
+msgstr "錯誤的指令或檔案名稱...^訊息超出範圍。"
 
 #. TEXTFIL1 (0A1D:0C46)
 msgctxt "computer"
 msgid "Phase One of Three of Laser Beam deactivation initiated"
-msgstr ""
+msgstr "雷射光柵停用程序：第一階段（共三階段）已啟動"
 
 #. TEXTFIL1 (0A1D:0C93)
 msgctxt "computer"
 msgid "Alarm Deactivated. Security system will now reset."
-msgstr ""
+msgstr "警報已解除，安全系統現在開始重置。"
 
 #. TEXTFIL1 (0A1D:0CDB)
 msgctxt "computer"
 msgid "All system alarms are currently inactive."
-msgstr ""
+msgstr "目前所有系統警報皆處於停用狀態。"
 
 #. TEXTFIL1 (0A1D:0D1A)
 msgctxt "computer"
 msgid "Retrieving remote location security access.^* * * ^Access cleared."
-msgstr ""
+msgstr "正在擷取遠端地點安全存取權限。^* * * ^權限已通過。"
 
 #. TEXTFIL1 (0A1D:0D72)
 msgctxt "computer"
 msgid "Security camera for level 4 firing range now activated."
-msgstr ""
+msgstr "第 4 層靶場監視器現已啟動。"
 
 #. TEXTFIL1 (0A1D:0DBF)
 msgctxt "computer"
 msgid "Security camera for level 2 information and briefing center now activated"
-msgstr ""
+msgstr "第 2 層情報與簡報中心監視器現已啟動"
 
 #. TEXTFIL1 (0A1D:0E1E)
 msgctxt "computer"
 msgid "Level 1 Security Access now activated"
-msgstr ""
+msgstr "第 1 層安全存取權限現已啟動"
 
 #. TEXTFIL1 (0A1D:0E59)
 msgctxt "computer"
 msgid "Phase Two of Three of Laser Beam deactivation initiated"
-msgstr ""
+msgstr "雷射光柵停用程序：第二階段（共三階段）已啟動"
 
 #. TEXTFIL1 (0A1D:0EA6)
 msgctxt "computer"
 msgid "Phase Three of Three of Laser Beam deactivation initiated"
-msgstr ""
+msgstr "雷射光柵停用程序：第三階段（共三階段）已啟動"
 
 #. TEXTFIL1 (0A1D:0EF5)
 msgctxt "computer"
 msgid "Storage Facility Security now deactivated"
-msgstr ""
+msgstr "儲存設施安全系統現已停用"
 
 #. TEXTFIL1 (0A1D:0F51)
 msgctxt "computer"
 msgid "Senator Spector: I had Maintenance install a new security keypad in the secret entrance to the Detention Hall. The passcode is {num}.Please keep this to yourself. ^Richard^*End of Message <"
-msgstr ""
+msgstr "史佩克特參議員：我已請維修部在拘留大廳的秘密入口裝設了新的安全密碼鎖。通行密碼是 {num}，請務必保密。^理查^*訊息結束 <"
 
 #. TEXTFIL1 (0A1D:1044)
 msgctxt "computer"
 msgid "The WEC T305i is currently off-line, and will not be back on-line until 0300 hours. WECTS^"
-msgstr ""
+msgstr "WEC T305i 系統目前離線維護中，預計於 0300 時恢復上線。WECTS^"
 
 #. TEXTFIL1 (0A1D:10CB)
 msgctxt "computer"
 msgid "Tony, I think that the WECTS changed all passcodes in this building. AGAIN. I think yours is now {num}. Jassica"
-msgstr ""
+msgstr "東尼，我覺得 WECTS 又把這棟大樓的所有密碼全改了一遍。又來了！你的密碼現在好像是 {num}。　潔西卡"
 
 #. TEXTFIL1 (0A1D:115B)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^Remote Camera: ACTIVE** Schmooze Room"
-msgstr ""
+msgstr "WEC 安全系統：^遠端監視器：運作中** 交誼廳"
 
 #. TEXTFIL1 (0A1D:11C5)
 msgctxt "computer"
 msgid "Hey, John. Since you're doing security again tonight, you'll need to know today's passcode. It's {num}. I don't think it'll change until sometime tomorrow or the next day. Ted"
-msgstr ""
+msgstr "嘿，約翰。既然你今晚又要值保安班，那你得知道今天的通行密碼：是 {num}。我想大概要到明天或後天才會換。　泰德"
 
 #. TEXTFIL1 (0A1D:129D)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^*WEC Detention Hall"
-msgstr ""
+msgstr "WEC 安全系統：^^遠端監視器：運作中*^*WEC 拘留大廳"
 
 #. TEXTFIL1 (0A1D:12F6)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Office of Senator B. Pete"
-msgstr ""
+msgstr "WEC 安全系統：^^遠端監視器：運作中*^B. 彼得參議員辦公室"
 
 #. TEXTFIL1 (0A1D:1369)
 msgctxt "computer"
 msgid "To all Departmental Supervisors: I am requiring individual meetings with each of you today. The passcode to my office is {num}.^*End of Message <"
-msgstr ""
+msgstr "致全體部門主管：本人今日須與各位逐一進行個別面談。本人辦公室的通行密碼為 {num}。^*訊息結束 <"
 
 #. TEXTFIL1 (0A1D:141B)
 msgctxt "computer"
 msgid "To all Departmental Supervisors: According to new WEC Policy #7461, We are now requiring that all teleporters be deactivated during the new 16 hour work schedule. We believe that this will increase productivity, as we will be able to prohibit extraneous teleporting between the hours of 6:00am and 10:00pm. D."
-msgstr ""
+msgstr "致全體部門主管：依據最新 WEC 第 7461 號政策，現規定於新制 16 小時工時期間全面停用所有傳送台。我們相信此舉能杜絕上午 6:00 至晚間 10:00 間的非必要傳送，進而有效提升生產力。　D."
 
 #. TEXTFIL1 (0A1D:157A)
 msgctxt "computer"
 msgid "*Security Shield *DEACTIVATED"
-msgstr ""
+msgstr "*安全護盾 *已停用"
 
 #. TEXTFIL1 (0A1D:15A8)
 msgctxt "computer"
 msgid "To all Supervisors: Please keep in mind that no employees are to leave the building between the hours of 6:00am and 10:00pm Thank you. L.P."
-msgstr ""
+msgstr "致全體主管：請務必切記，上午 6:00 至晚間 10:00 期間嚴禁任何員工離開本大樓。謝謝合作。　L.P."
 
 #. TEXTFIL1 (0A1D:165D)
 msgctxt "computer"
 msgid "*Security Shield *DEACTIVATED Please re-activate immediately"
-msgstr ""
+msgstr "*安全護盾 *已停用，請立即重新啟動"
 
 #. TEXTFIL1 (0A1D:16AA)
 msgctxt "computer"
 msgid "Maire -^We've got to quit playing that experimental music over the system. It's only causing more troubles in my sector. Do you know if there's anything that can be done? Laura B."
-msgstr ""
+msgstr "梅爾——^我們真的得停播廣播系統裡那種實驗性音樂了，它在我的轄區裡只會製造更多麻煩。妳知道有什麼辦法能處理嗎？　蘿拉 B."
 
 #. TEXTFIL1 (0A1D:17B5)
 msgctxt "computer"
 msgid "Laura - No, we can't stop that music. Draygan has made it a mandatory treatment to go along with those new glass barriers. I guess it's just some more of that mind control stuff he likes so much. Maire"
-msgstr ""
+msgstr "蘿拉——不行，我們停不了那音樂。德雷根已下令將其列為強制措施，用來搭配那些新型玻璃屏障。我猜這又是他最熱衷的那套心智控制把戲吧。　梅爾"
 
 #. TEXTFIL1 (0A1D:1897)
 msgctxt "computer"
 msgid "OSI Writer, Ver 121.c^*The Tale of Rancid ^Rancid the swamprat was a big pain and especially fond of his wonderful drain. But rats of this sort should not boast quite like that, for just entering the sewer was a swampcat! With a growl and a hiss, the cat made his leap - and Rancid the swamprat ran back to his keep. A huffing and puffing, the swampcat did blow, but Rancid the swamprat knew where to go! "
-msgstr ""
+msgstr "OSI 文書處理器，版本 121.c^*《爛臭鼠傳奇》^沼澤鼠爛臭真是討人厭，最愛炫耀牠那條寶貝排水管。可這種老鼠不該如此囂張狂妄，因為一隻沼澤貓剛溜進下水道張望！貓咪低吼哈氣猛地一撲——沼澤鼠爛臭趕緊逃回老巢躲避追捕。沼澤貓呼呼喘氣使勁亂吹，可沼澤鼠爛臭早就知道該往哪裡飛！"
 
 #. TEXTFIL1 (0A1D:1A45)
 msgctxt "computer"
 msgid "So up to the gutter, a few feet away, he ran and he ran, as the cat made his play, 'Forget this chasing, it's just not for me, a gun's more my style, and much easier you see,' And as he pulled the trigger, there was a huge flash, that smoked and caught fire, and singed that cats' ass! 'Ha Ha, Ha ha,' laughed swamprat, 'You are so fun! 'Cause not every cat can shoot a capgun!'*^hmmm...this is pretty bad. Maybe I won't send it to everyone..."
-msgstr ""
+msgstr "於是牠拚命奔向幾呎外的排水溝，在貓咪發動攻勢時一路狂奔逃走，『別追了，這套根本不合我胃口，掏槍才夠派頭，省事得多你瞧好！』話音未落牠扣下扳機，轟地一聲火光四濺，冒煙起火，當場烤焦了那隻貓的屁股蛋！『哈哈，哈哈！』沼澤鼠笑得前仰後翻，『你可真好玩！畢竟不是每隻貓都懂得開玩具火藥槍！』*^嗯...寫得真爛。還是別群發給大家好了..."
 
 #. TEXTFIL1 (0A1D:1C30)
 msgctxt "computer"
 msgid "DECLAN! The passcode hasn't changed! It's STILL {num}. ^Now QUIT bugging me!^ Alec"
-msgstr ""
+msgstr "德克蘭！密碼根本沒改！還是 {num}。^拜託別再煩我了！^艾力克"
 
 #. TEXTFIL1 (0A1D:1CAB)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Cloning Studio #1A"
-msgstr ""
+msgstr "WEC 安全系統：^^遠端監視器：運作中*^#1A 複製實驗室"
 
 #. TEXTFIL1 (0A1D:1D03)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Incubation Room #1A"
-msgstr ""
+msgstr "WEC 安全系統：^^遠端監視器：運作中*^#1A 培養室"
 
 #. TEXTFIL1 (0A1D:1D73)
 msgctxt "computer"
 msgid "Okay, Declan, it seems you keep relying on me to supply you with the passcode for Cloning Studio #1A. It is {num}. Please don't forget it again.  ^Alec"
-msgstr ""
+msgstr "好吧，德克蘭，看來你每次都非得靠我告訴你 #1A 複製實驗室的密碼不可。是 {num}。拜託別再忘了。^艾力克"
 
 #. TEXTFIL1 (0A1D:1E33)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Hatching Chamber"
-msgstr ""
+msgstr "WEC 安全系統：^^遠端監視器：運作中*^孵化艙室"
 
 #. TEXTFIL1 (0A1D:1E89)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^Remote Camera: ACTIVE*^Incubation Room #2A"
-msgstr ""
+msgstr "WEC 安全系統：^遠端監視器：運作中*^#2A 培養室"
 
 #. TEXTFIL1 (0A1D:1EE1)
 msgctxt "computer"
 msgid "Dr. Rosillos,^I have good news about my latest endeavor. I now have several pods in the hatching chamber, and I believe they will soon reach their final term and be ready for testing within days.^^You should come see them. ^Gregor"
-msgstr ""
+msgstr "羅西洛斯博士：^關於我最新的研究計畫，有個好消息要告訴你。孵化艙室裡現在已有數具培養艙，我相信它們很快就會發育成熟，幾天內就能進行測試。^^你該來親眼看看。^葛瑞格"
 
 #. TEXTFIL1 (0A1D:1FE0)
 msgctxt "computer"
 msgid "Guardsman on duty: ^Keep watch over the hatching chambers and Dr. Hoffman. Nothing is to happen to any of the new prototype Enforcers, or to Dr. Hoffman. Monitor him frequently.^Cptn. Quince"
-msgstr ""
+msgstr "值勤衛兵：^嚴密看守孵化艙室與霍夫曼博士。絕不容許任何新型執法者原型體或霍夫曼博士發生任何意外。務必頻繁監控他的動向。^昆斯上尉"
 
 #. TEXTFIL1 (0A1D:20B7)
 msgctxt "computer"
 msgid "Troopers: ^It is imperative that we maintain security in this area. My new experiment is in a delicate stage of development and simply cannot be disturbed. ^Thank you, ^Dr. Gregor Hoffman"
-msgstr ""
+msgstr "各位突擊兵：^維持本區域的維安至關重要。我的新實驗正處於極為脆弱的培育階段，絕對不容許任何干擾。^謝謝合作，^葛瑞格・霍夫曼博士"
 
 #. TEXTFIL1 (0A1D:218B)
 msgctxt "computer"
 msgid "Dr. Seiler - ^Greetings! I think our new weapon will prove to be fatal to those nasty rebels. I now have the equivalent to a small army nearing completion, and hope to unleash them very soon. I think they're my greatest creation yet. Isn't it fascinating what one can do with just a few tiny human cells? ^Gregor"
-msgstr ""
+msgstr "賽勒博士——^向你致意！我相信我們的新武器必將給那些討厭的叛軍帶來致命打擊。我手頭上相當於一支小型軍隊的成品即將大功告成，很快就能投入實戰。我認為這是自己迄今最偉大的傑作。僅靠區區幾顆微小的人類細胞就能辦到這等地步，豈不令人著迷？^葛瑞格"
 
 #. TEXTFIL1 (0A1D:22DC)
 msgctxt "computer"
 msgid "Guardsman on Duty: ^We are currently under alert due to suspected rebel activity in the area. Under no circumstance is there to be rebel infiltration of this installation.^Cpt. Ayers"
-msgstr ""
+msgstr "值勤衛兵：^因本區域疑似出現叛軍活動，目前全面進入警戒狀態。在任何情況下皆絕不容許叛軍滲透本設施。^艾爾斯上尉"
 
 #. TEXTFIL1 (0A1D:2406)
 msgctxt "computer"
 msgid "Bad command or file name...^File is out of range."
-msgstr ""
+msgstr "錯誤的指令或檔案名稱...^檔案超出範圍。"

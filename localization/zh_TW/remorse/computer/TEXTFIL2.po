@@ -12,334 +12,334 @@ msgstr ""
 #. TEXTFIL2 (0A1F:001D)
 msgctxt "computer"
 msgid "WARNING:^The laser field has been deactivated for thirty seconds. ^*End of Message <"
-msgstr ""
+msgstr "警告：^雷射光柵已暫時停用 30 秒。^*訊息結束 <"
 
 #. TEXTFIL2 (0A1F:00A4)
 msgctxt "computer"
 msgid "ALERT:^Code to deactivate laser barrier in quadrant two:^ {num}^Priority Yellow alert issued. ^*End of Message <"
-msgstr ""
+msgstr "警報：^第 2 象限雷射光柵停用密碼：^{num}^已發布優先黃色警戒。^*訊息結束 <"
 
 #. TEXTFIL2 (0A1F:013A)
 msgctxt "computer"
 msgid "Kimball Research Facility"
-msgstr ""
+msgstr "金博爾研究設施"
 
 #. TEXTFIL2 (0A1F:0189)
 msgctxt "computer"
 msgid "Code to deactivate Laser barrier in quadrant one: {num}*^WARNING, WARNING: ^Access to facility unimpeded. Priority RED alert issued. "
-msgstr ""
+msgstr "第 1 象限雷射光柵停用密碼：{num}*^警告、警告：^設施入口已無阻礙，已發布優先紅色警戒。"
 
 #. TEXTFIL2 (0A1F:0282)
 msgctxt "computer"
 msgid "The code to the force fields has been changed. The new code is:^ {num}"
-msgstr ""
+msgstr "防護力場密碼已變更，新密碼為：^{num}"
 
 #. TEXTFIL2 (0A1F:0316)
 msgctxt "computer"
 msgid "The access code to the computer storage room has been changed to: {num}.^*End of Message <"
-msgstr ""
+msgstr "電腦機房儲藏室的存取密碼已更改為：{num}。^*訊息結束 <"
 
 #. TEXTFIL2 (0A1F:039F)
 msgctxt "computer"
 msgid "^** dleckl... code to security safe is: {num}.^**Message <"
-msgstr ""
+msgstr "^** dleckl... 保險箱安全密碼為：{num}。^**訊息 <"
 
 #. TEXTFIL2 (0A1F:0405)
 msgctxt "computer"
 msgid "From: Marcus Watten, ^Chief of Security To: Bleys Ochoa We've had to restructure the whole system.  As of 0530 today, the new passcode to the security room is: {num}"
-msgstr ""
+msgstr "寄件者：馬庫斯・華頓，^保安主任　收件者：布萊斯・歐喬亞　我們不得不重整整個系統。自今日 0530 起，保安室的新通行密碼為：{num}"
 
 #. TEXTFIL2 (0A1F:04E8)
 msgctxt "computer"
 msgid "Dr. Tyrell, I have finished for the night and have locked up the lab. I changed the code to {num} keep the other employees from pilfering..^^J.F.S"
-msgstr ""
+msgstr "泰瑞爾博士，我今晚的工作已經結束並鎖好實驗室了。我把密碼改成了 {num}，免得其他員工順手牽羊...^^J.F.S"
 
 #. TEXTFIL2 (0A1F:05A0)
 msgctxt "computer"
 msgid "Kimball Research Facility^"
-msgstr ""
+msgstr "金博爾研究設施^"
 
 #. TEXTFIL2 (0A1F:05D3)
 msgctxt "computer"
 msgid "Force field^blocking access^to telepad 5 ^has been deactivated. "
-msgstr ""
+msgstr "封鎖第 5 號傳送台^通道的防護力場^現已停用。"
 
 #. TEXTFIL2 (0A1F:0629)
 msgctxt "computer"
 msgid "Access to^restricted area^has been granted. "
-msgstr ""
+msgstr "管制區域^存取權限^已核准。"
 
 #. TEXTFIL2 (0A1F:06C4)
 msgctxt "computer"
 msgid "To: All Employees^From: OWP Security^The OWP Research Facility is under a maximum security threat from rebel forces.Take note, the newest security code is {num}.^This message will be deleted in 24 hours <.^*End of Message <"
-msgstr ""
+msgstr "收件者：全體員工^寄件者：OWP 安全部門^OWP 研究設施正面臨叛軍的最高層級安全威脅。請注意，最新安全密碼為 {num}。^本訊息將於 24 小時後自動刪除 <。^*訊息結束 <"
 
 #. TEXTFIL2 (0A1F:07C9)
 msgctxt "computer"
 msgid "The OWP Research Facility^"
-msgstr ""
+msgstr "OWP 研究設施^"
 
 #. TEXTFIL2 (0A1F:07FC)
 msgctxt "computer"
 msgid "OWP Operations:^____________________^Now interfacing with remote service droid...*^Unit ZC90201^^Now *-ONLINE-."
-msgstr ""
+msgstr "OWP 作業中心：^____________________^正在連線至遠端勤務機器人...*^機體 ZC90201^^現已*-上線-。"
 
 #. TEXTFIL2 (0A1F:0884)
 msgctxt "computer"
 msgid "OWP Operations:^____________________^Now interfacing with remote service droid...*^Unit MXZ2391^^Now *-ONLINE-."
-msgstr ""
+msgstr "OWP 作業中心：^____________________^正在連線至遠端勤務機器人...*^機體 MXZ2391^^現已*-上線-。"
 
 #. TEXTFIL2 (0A1F:093F)
 msgctxt "computer"
 msgid "Maximum Security Systems:^*Activated."
-msgstr ""
+msgstr "最高層級安全系統：^*已啟動。"
 
 #. TEXTFIL2 (0A1F:09AB)
 msgctxt "computer"
 msgid "To: All Employees^From: OWP Security^The OWP Research Facility is under a maximum security threat from rebel forces. Take note, the newest security code is {num}.^This message will be deleted in 24 hours ^<.*End of Message <"
-msgstr ""
+msgstr "收件者：全體員工^寄件者：OWP 安全部門^OWP 研究設施正面臨叛軍的最高層級安全威脅。請注意，最新安全密碼為 {num}。^本訊息將於 24 小時後自動刪除^<。*訊息結束 <"
 
 #. TEXTFIL2 (0A1F:0AE2)
 msgctxt "computer"
 msgid "Draygan Correctional Institution^"
-msgstr ""
+msgstr "德雷根懲教所^"
 
 #. TEXTFIL2 (0A1F:0B1A)
 msgctxt "computer"
 msgid "Surveillance Central^"
-msgstr ""
+msgstr "中央監控中心^"
 
 #. TEXTFIL2 (0A1F:0B49)
 msgctxt "computer"
 msgid "Maximum Security Surveillance Tower^Open Access"
-msgstr ""
+msgstr "最高戒備監控塔^開放存取"
 
 #. TEXTFIL2 (0A1F:0B92)
 msgctxt "computer"
 msgid "Enforcer Barracks^Open Access"
-msgstr ""
+msgstr "執法者營房^開放存取"
 
 #. TEXTFIL2 (0A1F:0BC9)
 msgctxt "computer"
 msgid "Draygan Correctional Institution^Maximum Security Cell: 1^*Secure"
-msgstr ""
+msgstr "德雷根懲教所^最高戒備牢房：1 號^*安全無虞"
 
 #. TEXTFIL2 (0A1F:0C21)
 msgctxt "computer"
 msgid "Lift: *^ACTIVATED^"
-msgstr ""
+msgstr "升降機：*^已啟動^"
 
 #. TEXTFIL2 (0A1F:0C4A)
 msgctxt "computer"
 msgid "Force Wall De-activated^"
-msgstr ""
+msgstr "能量力場牆已停用^"
 
 #. TEXTFIL2 (0A1F:0C7C)
 msgctxt "computer"
 msgid "Draygan Correctional Institution^Maximum Security Cell: 1^*Security deactivated"
-msgstr ""
+msgstr "德雷根懲教所^最高戒備牢房：1 號^*安全系統已停用"
 
 #. TEXTFIL2 (0A1F:0CE5)
 msgctxt "computer"
 msgid "Receiving WEC transmision^Establishing vid-link**"
-msgstr ""
+msgstr "正在接收 WEC 傳輸訊號^正在建立視訊連線**"
 
 #. TEXTFIL2 (0A1F:0D68)
 msgctxt "computer"
 msgid "Door is now ajar.^ Have a nice day.^*End of Message <"
-msgstr ""
+msgstr "門已經開了條縫。^祝您有愉快的一天。^*訊息結束 <"
 
 #. TEXTFIL2 (0A1F:0DB7)
 msgctxt "computer"
 msgid "Welcome to:^ The Asylum BBS^^      ///^      o o^  --m--U--m--^ |Your Sysop:|^ |   E---    |^  ----------- ^      / &^     ~   ~^"
-msgstr ""
+msgstr "歡迎來到：^ 瘋人院 BBS^^      ///^      o o^  --m--U--m--^ |您的站長：|^ |   E---    |^  ----------- ^      / &^     ~   ~^"
 
 #. TEXTFIL2 (0A1F:0E4F)
 msgctxt "computer"
 msgid "The power to the electric walls is now off."
-msgstr ""
+msgstr "高壓電牆電源現已關閉。"
 
 #. TEXTFIL2 (0A1F:0E91)
 msgctxt "computer"
 msgid "Electric walls re-activated."
-msgstr ""
+msgstr "高壓電牆已重新啟動。"
 
 #. TEXTFIL2 (0A1F:0ECA)
 msgctxt "computer"
 msgid "ATTENTION ALL GUARDS:^The passcode to the office area has been changed to: {num}.^*End of Message <"
-msgstr ""
+msgstr "全體警衛注意：^辦公區的通行密碼已更改為：{num}。^*訊息結束 <"
 
 #. TEXTFIL2 (0A1F:0F5D)
 msgctxt "computer"
 msgid "Professor T. Rooney:^I need to talk to you right away. Come to my office.^The code is:{num}^Signed:^Senator J.W. Gault III^^*End of Message <"
-msgstr ""
+msgstr "T. 魯尼教授：^我必須馬上找你談談，立刻來我辦公室。^密碼是：{num}^署名：^J.W. 高爾特三世參議員^^*訊息結束 <"
 
 #. TEXTFIL2 (0A1F:101F)
 msgctxt "computer"
 msgid "NOTICE:^The impassable laser field has been activated. All guards needing to get through can use passcode: {num}.^*End of Message <"
-msgstr ""
+msgstr "公告：^不可穿越雷射光柵已啟動。所有需要通行的警衛請使用通行密碼：{num}。^*訊息結束 <"
 
 #. TEXTFIL2 (0A1F:10CC)
 msgctxt "computer"
 msgid "WARNING:^Computer Security Failure.^Alerting all guards and security systems.^^*End of Message <"
-msgstr ""
+msgstr "警告：^電腦安全系統異常。^正在向所有警衛與安全系統發出警報。^^*訊息結束 <"
 
 #. TEXTFIL2 (0A1F:1149)
 msgctxt "computer"
 msgid "The New Extra-Special Super Secret passcode is now :{num}.^*End of Message <"
-msgstr ""
+msgstr "全新超特別無敵絕密通行密碼現已改為：{num}。^*訊息結束 <"
 
 #. TEXTFIL2 (0A1F:11BC)
 msgctxt "computer"
 msgid "Welcome to Hell.^Here comes the Cheese!"
-msgstr ""
+msgstr "歡迎來到地獄。^起司來囉！"
 
 #. TEXTFIL2 (0A1F:1200)
 msgctxt "computer"
 msgid "From: Station Security:*^Due to a possible infiltrator, the passcode to the Enforcers' quarters has been changed to {num} to prevent disloyal workers from gaining weapons! ^<EOM>"
-msgstr ""
+msgstr "寄件者：站內保安部：*^由於可能出現潛入者，為防範不忠員工取得武器，執法者營房的通行密碼已更改為 {num}！^<訊息結束>"
 
 #. TEXTFIL2 (0A1F:12E4)
 msgctxt "computer"
 msgid "From: Station Security:*^Due to a possible saboteur, the passcode to the senators' conference room has been changed to {num} to prevent possible assassins from gaining access!"
-msgstr ""
+msgstr "寄件者：站內保安部：*^由於可能出現破壞分子，為防範刺客潛入，參議員會議室的通行密碼已更改為 {num}！"
 
 #. TEXTFIL2 (0A1F:13C2)
 msgctxt "computer"
 msgid "Security Cartel ^Droid Manual Overide:*^Networking to *<XHT1138>*Overide of servomech confirmed...^*^*Happy Hunting..."
-msgstr ""
+msgstr "安全財團^機器人手動覆寫：*^正在連線至 *<XHT1138>*伺服機甲覆寫已確認...^*^*祝你狩獵愉快..."
 
 #. TEXTFIL2 (0A1F:1452)
 msgctxt "computer"
 msgid "Security Cartel Network Base:^^Alpha Alarm Overide...Alarms triggered in this area were a result of a substandard networking interface.^Area is secured. No threats or breaches reported.*"
-msgstr ""
+msgstr "安全財團網路基地：^^阿爾法警報覆寫...本區域觸發之警報係因網路介面規格不符所致。^區域已確認安全，未發現任何威脅或入侵情事。*"
 
 #. TEXTFIL2 (0A1F:1526)
 msgctxt "computer"
 msgid "Though there is no need for panic, everyone must head for the nearest life pod by which to evacuate the space station.^Obey WEC protocol. Congressmen and Senators first!"
-msgstr ""
+msgstr "雖然無須驚慌，但全體人員必須立刻前往最近的逃生艙撤離太空站。^請恪守 WEC 規章：眾議員與參議員優先！"
 
 #. TEXTFIL2 (0A1F:15E9)
 msgctxt "computer"
 msgid "Security Cartel: ^Auxiliary Command Terminal.^Force field control system.^Field will remain intact, unless auxiliary code is *NOT re-entered via Primary Command terminal."
-msgstr ""
+msgstr "安全財團：^輔助指令終端機。^防護力場控制系統。^力場將維持運作，除非輔助代碼*未透過主指令終端機重新輸入。"
 
 #. TEXTFIL2 (0A1F:16AD)
 msgctxt "computer"
 msgid "Command Terminal:^Due to Security Level Alpha ^the engineering defenses are now active.^*For safety, keep a 10 meter distance from blast area."
-msgstr ""
+msgstr "指令終端機：^因應阿爾法級安全警戒，^工程區防禦系統現已啟動。^*為策安全，請與爆破區域保持 10 公尺以上距離。"
 
 #. TEXTFIL2 (0A1F:1755)
 msgctxt "computer"
 msgid "^Auxiliary Command Terminal.^*Netlink connected to barracks 1029-B.^*Accessing connecting passage..."
-msgstr ""
+msgstr "^輔助指令終端機。^*網路已連線至 1029-B 營房。^*正在存取連通道..."
 
 #. TEXTFIL2 (0A1F:17D3)
 msgctxt "computer"
 msgid "^Auxiliary Command Terminal.^*Netlink connected to Engineering Nine.^*Passcode: 512-555-2788...^*Accessing connecting passage..."
-msgstr ""
+msgstr "^輔助指令終端機。^*網路已連線至第九工程區。^*通行碼：512-555-2788...^*正在存取連通道..."
 
 #. TEXTFIL2 (0A1F:186D)
 msgctxt "computer"
 msgid "^Auxiliary Command Terminal:^Due to high levels of radioactive output, excessive durations within the containment room are not advisable."
-msgstr ""
+msgstr "^輔助指令終端機：^由於輻射輸出濃度過高，不建議於隔離室內長時間停留。"
 
 #. TEXTFIL2 (0A1F:1910)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^Alternate^Security^System^^Remote Vetron:*.*.*. ALL SYSTEMS ACTIVE"
-msgstr ""
+msgstr "WEC 安全系統：^備援^安全^系統^^遠端維特隆機甲：*.*.*. 所有系統運作中"
 
 #. TEXTFIL2 (0A1F:1998)
 msgctxt "computer"
 msgid "The passcode for the North Entrance Incubation Room #3A is now {num}, because too many people were sharing passcodes. Remember, keep it to yourself!"
-msgstr ""
+msgstr "由於太多人互相外流密碼，#3A 培養室北側入口的通行密碼現已更改為 {num}。切記，絕對不要告訴別人！"
 
 #. TEXTFIL2 (0A1F:1A5A)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Incubation Room #3A"
-msgstr ""
+msgstr "WEC 安全系統：^^遠端監視器：運作中*^#3A 培養室"
 
 #. TEXTFIL2 (0A1F:1ACB)
 msgctxt "computer"
 msgid "Earl - The new passcode reader for the East Entrance to Incubation Room #3A isn't working well. I know it's {num}, but I can't get it to open all the time. Could you fix it? Norma"
-msgstr ""
+msgstr "厄爾——#3A 培養室東側入口新裝的密碼讀取機好像怪怪的。我知道密碼是 {num}，但常常刷不開。你能來修一下嗎？　諾瑪"
 
 #. TEXTFIL2 (0A1F:1BAC)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Incubation Room #4A"
-msgstr ""
+msgstr "WEC 安全系統：^^遠端監視器：運作中*^#4A 培養室"
 
 #. TEXTFIL2 (0A1F:1C06)
 msgctxt "computer"
 msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^BioWaste Reclamation Center"
-msgstr ""
+msgstr "WEC 安全系統：^^遠端監視器：運作中*^生物廢料回收中心"
 
 #. TEXTFIL2 (0A1F:1C6B)
 msgctxt "computer"
 msgid "^Doyle, this new breed of Silencer does not have any of the 'morality' problems of the previous generation. Soon the WEC will be able to crush the pitiful resistance! *^*Oh, due to a possible rebel invasion the passcode is changed to {num}."
-msgstr ""
+msgstr "^道爾，這批新一代靜默者完全沒有上一代那些「道德」毛病。不久之後，WEC 就能徹底碾碎可悲的反抗軍了！*^*對了，因防範叛軍入侵，通行密碼已更改為 {num}。"
 
 #. TEXTFIL2 (0A1F:1D82)
 msgctxt "computer"
 msgid "Audrey, Please come to my private chamber. I've got a new, larger specimen to show you. You will be most pleased! - Greggy"
-msgstr ""
+msgstr "奧黛麗，請來我的私人密室一趟。我有一具全新、更龐大的樣本要給妳看。妳一定會非常滿意！——小葛瑞格"
 
 #. TEXTFIL2 (0A1F:1E16)
 msgctxt "computer"
 msgid "Accessing Security Com 2341 ^*Please Wait ^Security Shields Down ^*Chrysalis Chambers Now Open "
-msgstr ""
+msgstr "正在存取安全通訊 2341^*請稍候^安全護盾已關閉^*蛹化培養艙現已開啟"
 
 #. TEXTFIL2 (0A1F:1E8F)
 msgctxt "computer"
 msgid "From: M. Galway^To: R. Renteria^You're not cool enough to to have Sonex panels. Return them immediately! Or else!"
-msgstr ""
+msgstr "寄件者：M. 蓋威^收件者：R. 倫特里亞^你還不夠格用 Sonex 吸音板。立刻還來！否則後果自負！"
 
 #. TEXTFIL2 (0A1F:1F1A)
 msgctxt "computer"
 msgid "From: DSNELL^______________^*You're Fired!^*^*^Turn in your badge and collect your things!"
-msgstr ""
+msgstr "寄件者：DSNELL^______________^*你被開除了！^*^*^繳回識別證，收拾東西滾蛋！"
 
 #. TEXTFIL2 (0A1F:1F8E)
 msgctxt "computer"
 msgid "Security Cartel:^______________^Due to a possible infiltrator in the refinery, Alpha level will remain in effect.All high clearance areas will only be accessible via the network. ^<End of Message>"
-msgstr ""
+msgstr "安全財團：^______________^因精煉廠內疑似有潛入者出沒，阿爾法級警戒將持續生效。所有高權限區域僅限透過網路進行存取。^<訊息結束>"
 
 #. TEXTFIL2 (0A1F:2072)
 msgctxt "computer"
 msgid "From: HSMITH^______________^I think some one at the head office has screwed up again.^{num} is still this week's passcode.^It would serve them right if the rebels got in here..."
-msgstr ""
+msgstr "寄件者：HSMITH^______________^我看總部那群人又搞砸了。^本週密碼依然是 {num}。^要是叛軍真的殺進來，也是他們活該..."
 
 #. TEXTFIL2 (0A1F:2155)
 msgctxt "computer"
 msgid "WEC Central Co*mma*@^#$%.*.*.*^^RESISTNET: *^Welcome, Rebel...^We have hidden some items for you in the safe.^Keep up the good work...^     The Designers"
-msgstr ""
+msgstr "WEC 中央指*揮*@^#$%.*.*.*^^反抗軍網路：*^歡迎，反抗軍戰士...^我們在保險箱裡替你藏了些補給品。^繼續加油...^     遊戲設計團隊"
 
 #. TEXTFIL2 (0A1F:2208)
 msgctxt "computer"
 msgid "Refinery Operations:^____________________^Now interfacing with remote service droid...*^<Roaming Susan>^^Unit is now *-ONLINE-."
-msgstr ""
+msgstr "精煉廠作業中心：^____________________^正在連線至遠端勤務機器人...*^<漫遊蘇珊>^^機體現已*-上線-。"
 
 #. TEXTFIL2 (0A1F:22A1)
 msgctxt "computer"
 msgid "Security Operations:^____________________^Lithium Power Core*^Level Nine"
-msgstr ""
+msgstr "保安作業中心：^____________________^鋰能核心*^第 9 層"
 
 #. TEXTFIL2 (0A1F:2303)
 msgctxt "computer"
 msgid "SATELLITE TARGETING:^____________________<SATARG>*^^Weapons Operations^Level Seven"
-msgstr ""
+msgstr "SATARG 衛星瞄準系統：^____________________<SATARG>*^^武器作業區^第 7 層"
 
 #. TEXTFIL2 (0A1F:236F)
 msgctxt "computer"
 msgid "Security Cartel:^________________^*Production Line^*<ACTIVATED>"
-msgstr ""
+msgstr "安全財團：^________________^*生產線^*<已啟動>"
 
 #. TEXTFIL2 (0A1F:23C8)
 msgctxt "computer"
 msgid "Security Cartel:^________________^*Production Line Force Barrier^*<DEACTIVATED>"
-msgstr ""
+msgstr "安全財團：^________________^*生產線防護力場^*<已停用>"
 
 #. TEXTFIL2 (0A1F:2431)
 msgctxt "computer"
 msgid "NOTICE:^The impassable laser field has been activated. The laser fields must be reactivated after use.^*End of Message"
-msgstr ""
+msgstr "公告：^不可穿越雷射光柵已啟動。使用完畢後務必重新啟動雷射光柵。^*訊息結束"

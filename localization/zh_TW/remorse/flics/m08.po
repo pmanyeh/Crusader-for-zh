@@ -12,474 +12,474 @@ msgstr ""
 #. FLICS/08A.TXT frame 100 (1/13)
 msgctxt "movie 08A:100"
 msgid "Congratulations on a job well done, Captain."
-msgstr ""
+msgstr "任務完成得非常出色，恭喜你，上尉。"
 
 #. FLICS/08A.TXT frame 160 (2/13)
 msgctxt "movie 08A:160"
 msgid "Countless Citizens unknowingly owe their lives to you."
-msgstr ""
+msgstr "無數公民在不知情的情況下，全靠你保住了性命。"
 
 #. FLICS/08A.TXT frame 220 (3/13)
 msgctxt "movie 08A:220"
 msgid "I hear that there were complications during your extraction.  "
-msgstr ""
+msgstr "我聽說你撤離時出了些狀況。"
 
 #. FLICS/08A.TXT frame 280 (4/13)
 msgctxt "movie 08A:280"
 msgid "We have been unable to determine if this was coincidence,"
-msgstr ""
+msgstr "目前還無法確定這只是巧合，"
 
 #. FLICS/08A.TXT frame 340 (5/13)
 msgctxt "movie 08A:340"
 msgid "or more work from your unit's spy. If it was,"
-msgstr ""
+msgstr "還是你們單位那名間諜又搞的鬼。如果是的話，"
 
 #. FLICS/08A.TXT frame 400 (6/13)
 msgctxt "movie 08A:400"
 msgid "he's learned to vary the signal to evade detection."
-msgstr ""
+msgstr "他已經學會變換訊號來規避偵測了。"
 
 #. FLICS/08A.TXT frame 490 (7/13)
 msgctxt "movie 08A:490"
 msgid "You should know that Senator Snell escaped last night.  "
-msgstr ""
+msgstr "另外你必須知道，史奈爾參議員昨晚逃跑了。"
 
 #. FLICS/08A.TXT frame 560 (8/13)
 msgctxt "movie 08A:560"
 msgid "We have not yet determined the circumstances of his release."
-msgstr ""
+msgstr "我們尚未查明他究竟是如何脫逃的。"
 
 #. FLICS/08A.TXT frame 620 (9/13)
 msgctxt "movie 08A:620"
 msgid "However, before he left our hospitality,"
-msgstr ""
+msgstr "不過，在他結束我們「款待」之前，"
 
 #. FLICS/08A.TXT frame 680 (10/13)
 msgctxt "movie 08A:680"
 msgid "the Senator informed us that the Consortium is building"
-msgstr ""
+msgstr "這位參議員透露，經濟聯盟正在建造"
 
 #. FLICS/08A.TXT frame 740 (11/13)
 msgctxt "movie 08A:740"
 msgid "some sort of orbiting weapons platform."
-msgstr ""
+msgstr "某種軌道武器平台。"
 
 #. FLICS/08A.TXT frame 800 (12/13)
 msgctxt "movie 08A:800"
 msgid "We have no facts beyond that, but we're checking into it.  "
-msgstr ""
+msgstr "目前我們只掌握這麼多，但正全力追查中。"
 
 #. FLICS/08A.TXT frame 860 (13/13)
 msgctxt "movie 08A:860"
 msgid "Maxis, out."
-msgstr ""
+msgstr "麥克西斯，完畢。"
 
 #. FLICS/08B.TXT frame 60 (1/8)
 msgctxt "movie 08B:60"
 msgid "I suppose I should thank you, Captain."
-msgstr ""
+msgstr "我看我應該好好謝謝你，上尉。"
 
 #. FLICS/08B.TXT frame 120 (2/8)
 msgctxt "movie 08B:120"
 msgid "I might even let you call me Yo-Yo."
-msgstr ""
+msgstr "我甚至可以破例准你叫我「溜溜球」。"
 
 #. FLICS/08B.TXT frame 180 (3/8)
 msgctxt "movie 08B:180"
 msgid "Your soiree last night earned me back Corporal status."
-msgstr ""
+msgstr "你昨晚那場大派對，讓我重新升回下士了。"
 
 #. FLICS/08B.TXT frame 270 (4/8)
 msgctxt "movie 08B:270"
 msgid "You Consortium folks really know how to party."
-msgstr ""
+msgstr "你們這些經濟聯盟出來的人，還真懂怎麼狂歡。"
 
 #. FLICS/08B.TXT frame 330 (5/8)
 msgctxt "movie 08B:330"
 msgid "That was the biggest explosion I've ever seen in my life."
-msgstr ""
+msgstr "那是我這輩子看過最壯觀的大爆炸。"
 
 #. FLICS/08B.TXT frame 390 (6/8)
 msgctxt "movie 08B:390"
 msgid "Why, I think I even saw Sergeant Brooks smile."
-msgstr ""
+msgstr "天啊，我甚至覺得自己看到布魯克斯中士笑了。"
 
 #. FLICS/08B.TXT frame 450 (7/8)
 msgctxt "movie 08B:450"
 msgid "Don't tell her I told you. I might end up back as Private. "
-msgstr ""
+msgstr "千萬別跟她說是我講的，不然我可能又會被降回一等兵，"
 
 #. FLICS/08B.TXT frame 510 (8/8)
 msgctxt "movie 08B:510"
 msgid "if you know what I mean."
-msgstr ""
+msgstr "你懂我的意思吧。"
 
 #. FLICS/08C.TXT frame 0 (1/5)
 msgctxt "movie 08C:0"
 msgid "I'm glad you made it out of there, Tin Man. I really am."
-msgstr ""
+msgstr "真高興你能活著逃出來，鐵皮人，說真的。"
 
 #. FLICS/08C.TXT frame 60 (2/5)
 msgctxt "movie 08C:60"
 msgid "I have no idea what gave those Troopers the idea to cut "
-msgstr ""
+msgstr "我完全搞不懂那些突擊兵是哪根筋不對，"
 
 #. FLICS/08C.TXT frame 120 (3/5)
 msgctxt "movie 08C:120"
 msgid "their jump pads off from their power grid. I mean,"
-msgstr ""
+msgstr "竟然把自己的傳送台從電力網上切斷。我是說，"
 
 #. FLICS/08C.TXT frame 180 (4/5)
 msgctxt "movie 08C:180"
 msgid "they went-up with their own nerve gas. They couldn't get out."
-msgstr ""
+msgstr "他們根本逃不出去，最後全跟著自家神經毒氣陪葬了。"
 
 #. FLICS/08C.TXT frame 240 (5/5)
 msgctxt "movie 08C:240"
 msgid "I don't know, maybe it was standing orders or something..."
-msgstr ""
+msgstr "我也搞不懂，也許是上面下達的死命令之類的吧……"
 
 #. FLICS/08D.TXT frame 20 (1/11)
 msgctxt "movie 08D:20"
 msgid "One of our informants, a research scientist working out of"
-msgstr ""
+msgstr "我們的一名線人，原本任職於"
 
 #. FLICS/08D.TXT frame 80 (2/11)
 msgctxt "movie 08D:80"
 msgid "the WEC's armor and weapons division, has been discovered."
-msgstr ""
+msgstr "WEC 裝甲與武器部門的科學家，身分曝光了。"
 
 #. FLICS/08D.TXT frame 150 (3/11)
 msgctxt "movie 08D:150"
 msgid "He's in maximum security detainment, pending execution."
-msgstr ""
+msgstr "他正被關押在最高警戒監獄，等候處決。"
 
 #. FLICS/08D.TXT frame 225 (4/11)
 msgctxt "movie 08D:225"
 msgid "His termination is delayed until he finishes his project."
-msgstr ""
+msgstr "敵人暫緩行刑，要逼他先把研究計畫完成。"
 
 #. FLICS/08D.TXT frame 315 (5/11)
 msgctxt "movie 08D:315"
 msgid "He's fed us invaluable information for a number of years"
-msgstr ""
+msgstr "多年來他為我們提供了無數珍貴情報，"
 
 #. FLICS/08D.TXT frame 375 (6/11)
 msgctxt "movie 08D:375"
 msgid "and you are to expedite his immediate release."
-msgstr ""
+msgstr "你的任務就是立刻去把他救出來。"
 
 #. FLICS/08D.TXT frame 425 (7/11)
 msgctxt "movie 08D:425"
 msgid "This is your assignment because you've already met the man."
-msgstr ""
+msgstr "之所以派你去，是因為你之前見過他。"
 
 #. FLICS/08D.TXT frame 485 (8/11)
 msgctxt "movie 08D:485"
 msgid "Once you have located Prof. Willmar, and his invention,"
-msgstr ""
+msgstr "一旦找到威爾瑪教授和他的新發明，"
 
 #. FLICS/08D.TXT frame 545 (9/11)
 msgctxt "movie 08D:545"
 msgid "Reaves will contact you with extraction coordinates."
-msgstr ""
+msgstr "里夫斯就會聯絡你並提供撤離座標。"
 
 #. FLICS/08D.TXT frame 595 (10/11)
 msgctxt "movie 08D:595"
 msgid "If you have any further questions, consult you DataLink."
-msgstr ""
+msgstr "若有任何其他疑問，請查閱你的資料連結器。"
 
 #. FLICS/08D.TXT frame 645 (11/11)
 msgctxt "movie 08D:645"
 msgid "Dismissed, Captain."
-msgstr ""
+msgstr "解散，上尉。"
 
 #. FLICS/08E.TXT frame 0 (1/7)
 msgctxt "movie 08E:0"
 msgid "You again?"
-msgstr ""
+msgstr "怎麼又是你？"
 
 #. FLICS/08E.TXT frame 60 (2/7)
 msgctxt "movie 08E:60"
 msgid "What have I done to deserve this? What?!"
-msgstr ""
+msgstr "我到底做錯了什麼要受這種罪？說啊！"
 
 #. FLICS/08E.TXT frame 120 (3/7)
 msgctxt "movie 08E:120"
 msgid "Central put me in here! So what are you here for now?"
-msgstr ""
+msgstr "都是中央司令部害我落到這步田地！你現在來幹嘛？"
 
 #. FLICS/08E.TXT frame 180 (4/7)
 msgctxt "movie 08E:180"
 msgid "To watch the execution as well? Or could it be ..."
-msgstr ""
+msgstr "順便來看我被處決嗎？還是說……"
 
 #. FLICS/08E.TXT frame 240 (5/7)
 msgctxt "movie 08E:240"
 msgid "at last, that Maxis finally believes me when I tell him "
-msgstr ""
+msgstr "麥克西斯終於肯相信我說的話，"
 
 #. FLICS/08E.TXT frame 300 (6/7)
 msgctxt "movie 08E:300"
 msgid "that I can't be a spy? He should leave that up to you."
-msgstr ""
+msgstr "知道我根本當不了間諜？這種事早該交給你做。"
 
 #. FLICS/08E.TXT frame 360 (7/7)
 msgctxt "movie 08E:360"
 msgid "Be sure to get the prototype, and we can be on our way..."
-msgstr ""
+msgstr "記得把原型機帶上，我們就能動身了……"
 
 #. FLICS/08F.TXT frame 60 (1/7)
 msgctxt "movie 08F:60"
 msgid "Stand by, Tin Man. This one's gonna take me a few seconds."
-msgstr ""
+msgstr "稍等一下，鐵皮人，這次得花我幾秒鐘。"
 
 #. FLICS/08F.TXT frame 120 (2/7)
 msgctxt "movie 08F:120"
 msgid "It's on a classified hub and I need to re-route my power"
-msgstr ""
+msgstr "它連在機密中樞上，我得重新導引電力，"
 
 #. FLICS/08F.TXT frame 180 (3/7)
 msgctxt "movie 08F:180"
 msgid "or I'll set off alarms from here to Houston. Oh, damn, "
-msgstr ""
+msgstr "不然警報會從這裡一路響到休士頓。喔，該死，"
 
 #. FLICS/08F.TXT frame 240 (4/7)
 msgctxt "movie 08F:240"
 msgid "the net just went down! All right, hang on,"
-msgstr ""
+msgstr "網路剛斷線了！好，撐住，"
 
 #. FLICS/08F.TXT frame 300 (5/7)
 msgctxt "movie 08F:300"
 msgid "while I switch over to another grid..."
-msgstr ""
+msgstr "等我切換到另一條電網……"
 
 #. FLICS/08F.TXT frame 360 (6/7)
 msgctxt "movie 08F:360"
 msgid "Okay, that should do it."
-msgstr ""
+msgstr "好了，這樣應該行了。"
 
 #. FLICS/08F.TXT frame 420 (7/7)
 msgctxt "movie 08F:420"
 msgid "Send the Professor through. Wizard, out."
-msgstr ""
+msgstr "送教授過來吧。巫師，完畢。"
 
 #. FLICS/08G.TXT frame 0 (1/1)
 msgctxt "movie 08G:0"
 msgid "What's happening to me?!  Something's wrong!  "
-msgstr ""
+msgstr "我怎麼了？！不對勁！"
 
 #. FLICS/08H.TXT frame 90 (1/6)
 msgctxt "movie 08H:90"
 msgid "That's never happened before. Abort jump, Tin Man.  "
-msgstr ""
+msgstr "以前從沒發生過這種事！中止傳送，鐵皮人！"
 
 #. FLICS/08H.TXT frame 150 (2/6)
 msgctxt "movie 08H:150"
 msgid "Something's wrong. You've got to get out of there right now!"
-msgstr ""
+msgstr "出狀況了，你必須立刻離開那裡！"
 
 #. FLICS/08H.TXT frame 210 (3/6)
 msgctxt "movie 08H:210"
 msgid "All right, I cannot extract you at this pad."
-msgstr ""
+msgstr "聽好，我沒辦法從這座傳送台接你出來。"
 
 #. FLICS/08H.TXT frame 270 (4/6)
 msgctxt "movie 08H:270"
 msgid "Teleport pad compromised. Do NOT attempt to teleport."
-msgstr ""
+msgstr "傳送台已被動手腳，千萬別試著傳送！"
 
 #. FLICS/08H.TXT frame 330 (5/6)
 msgctxt "movie 08H:330"
 msgid "I'm re-wiring the communications grid right now."
-msgstr ""
+msgstr "我現在正在重新接線通訊網。"
 
 #. FLICS/08H.TXT frame 390 (6/6)
 msgctxt "movie 08H:390"
 msgid "Proceed to the other jump pad on Level 3! Wizard, out."
-msgstr ""
+msgstr "快去第三層另一座傳送台！巫師，完畢。"
 
 #. FLICS/08I.TXT frame 0 (1/30)
 msgctxt "movie 08I:0"
 msgid "I trust the rebels didn't injure you too severely, Senator."
-msgstr ""
+msgstr "希望叛軍沒把你傷得太重，參議員。"
 
 #. FLICS/08I.TXT frame 60 (2/30)
 msgctxt "movie 08I:60"
 msgid "What could I do, Mr. Chairman? How could anyone... "
-msgstr ""
+msgstr "我又能怎麼辦，主席先生？誰能料到……"
 
 #. FLICS/08I.TXT frame 120 (3/30)
 msgctxt "movie 08I:120"
 msgid "one man, have walked through WEC security like that?  "
-msgstr ""
+msgstr "光憑一個人，竟能把 WEC 的防線當無人之境？"
 
 #. FLICS/08I.TXT frame 190 (4/30)
 msgctxt "movie 08I:190"
 msgid "We all have our lack of foresight, Senator."
-msgstr ""
+msgstr "人難免都有思慮不周的時候，參議員。"
 
 #. FLICS/08I.TXT frame 240 (5/30)
 msgctxt "movie 08I:240"
 msgid "And you have been under a great deal of strain recently."
-msgstr ""
+msgstr "況且你最近承受的壓力也實在太大了。"
 
 #. FLICS/08I.TXT frame 310 (6/30)
 msgctxt "movie 08I:310"
 msgid "The destruction of the stockpile will mean a delay in the "
-msgstr ""
+msgstr "毒氣庫存遭毀，意味著反抗軍覆滅的日子"
 
 #. FLICS/08I.TXT frame 385 (7/30)
 msgctxt "movie 08I:385"
 msgid "Resistance's demise. No doubt the World Congress "
-msgstr ""
+msgstr "勢必延後。世界國會肯定會想找個人"
 
 #. FLICS/08I.TXT frame 435 (8/30)
 msgctxt "movie 08I:435"
 msgid "will be looking for someone to pin the blame on."
-msgstr ""
+msgstr "來當這件事的替罪羔羊。"
 
 #. FLICS/08I.TXT frame 498 (9/30)
 msgctxt "movie 08I:498"
 msgid "I understand, Chairman.  That's very considerate of you..."
-msgstr ""
+msgstr "我明白，主席。您真是太體貼了……"
 
 #. FLICS/08I.TXT frame 576 (10/30)
 msgctxt "movie 08I:576"
 msgid "Oh, just one moment, Senator. It's six o'clock, "
-msgstr ""
+msgstr "喔，稍等一下，參議員。六點整了，"
 
 #. FLICS/08I.TXT frame 630 (11/30)
 msgctxt "movie 08I:630"
 msgid "and I never miss the WorldView headlines."
-msgstr ""
+msgstr "我從不錯過《世界視野》的頭條新聞。"
 
 #. FLICS/08I.TXT frame 680 (12/30)
 msgctxt "movie 08I:680"
 msgid "We must keep abreast of the news, you know."
-msgstr ""
+msgstr "你懂的，我們總得隨時掌握最新時事。"
 
 #. FLICS/08I.TXT frame 735 (13/30)
 msgctxt "movie 08I:735"
 msgid "In an attack aimed at derailing the efforts of the Enders "
-msgstr ""
+msgstr "在一場企圖破壞安德斯"
 
 #. FLICS/08I.TXT frame 785 (14/30)
 msgctxt "movie 08I:785"
 msgid "Orbital Facility, Resistance forces seized control of the"
-msgstr ""
+msgstr "軌道設施的攻擊中，反抗軍攻佔了"
 
 #. FLICS/08I.TXT frame 842 (15/30)
 msgctxt "movie 08I:842"
 msgid "Farpark Data Processing Center."
-msgstr ""
+msgstr "法帕克資料處理中心。"
 
 #. FLICS/08I.TXT frame 925 (16/30)
 msgctxt "movie 08I:925"
 msgid "But WEC forces acted quickly, and the facility was retaken"
-msgstr ""
+msgstr "但 WEC 部隊迅速反擊，隨即奪回該設施，"
 
 #. FLICS/08I.TXT frame 992 (17/30)
 msgctxt "movie 08I:992"
 msgid "after a bloody skirmish in which all the rebels were killed."
-msgstr ""
+msgstr "經過一番血戰，叛軍全員遭到殲滅。"
 
 #. FLICS/08I.TXT frame 1055 (18/30)
 msgctxt "movie 08I:1055"
 msgid "The only confirmed casualty was Senator Snell, who was "
-msgstr ""
+msgstr "唯一確認的罹難者是史奈爾參議員，"
 
 #. FLICS/08I.TXT frame 1108 (19/30)
 msgctxt "movie 08I:1108"
 msgid "there on a fact-finding tour."
-msgstr ""
+msgstr "他當時正在該處進行實地視察。"
 
 #. FLICS/08I.TXT frame 1160 (20/30)
 msgctxt "movie 08I:1160"
 msgid "What are they talking about? I don't understand..."
-msgstr ""
+msgstr "他們在胡說什麼？我聽不懂……"
 
 #. FLICS/08I.TXT frame 1230 (21/30)
 msgctxt "movie 08I:1230"
 msgid "I don't know where they got their information. I've never"
-msgstr ""
+msgstr "不知道他們哪來的消息，我根本沒"
 
 #. FLICS/08I.TXT frame 1273 (22/30)
 msgctxt "movie 08I:1273"
 msgid "heard of the Farpark Center! And I am certainly not..."
-msgstr ""
+msgstr "聽過什麼法帕克中心！而且我也絕對沒有……"
 
 #. FLICS/08I.TXT frame 1355 (23/30)
 msgctxt "movie 08I:1355"
 msgid "Wait! You told me you would recommend early retirement!"
-msgstr ""
+msgstr "等等！你明明說過會舉薦我提前退休的！"
 
 #. FLICS/08I.TXT frame 1440 (24/30)
 msgctxt "movie 08I:1440"
 msgid "Oh, but I already have, Senator."
-msgstr ""
+msgstr "喔，我已經這麼做了，參議員。"
 
 #. FLICS/08I.TXT frame 1490 (25/30)
 msgctxt "movie 08I:1490"
 msgid "Yes, we all have our lack of foresight. Mine was "
-msgstr ""
+msgstr "沒錯，人難免都有失察的時候。我的失察，"
 
 #. FLICS/08I.TXT frame 1558 (26/30)
 msgctxt "movie 08I:1558"
 msgid "in thinking that you were competent. Fortunately, "
-msgstr ""
+msgstr "就是誤以為你有能耐。幸好，"
 
 #. FLICS/08I.TXT frame 1600 (27/30)
 msgctxt "movie 08I:1600"
 msgid "once our true weapon comes on-line, I can deal with the "
-msgstr ""
+msgstr "等我們真正的武器一上線，我就能"
 
 #. FLICS/08I.TXT frame 1675 (28/30)
 msgctxt "movie 08I:1675"
 msgid "Resistance once and for all. And move on."
-msgstr ""
+msgstr "一勞永逸地解決反抗軍，繼續向前邁進。"
 
 #. FLICS/08I.TXT frame 1764 (29/30)
 msgctxt "movie 08I:1764"
 msgid "But, for now, you're retired... "
-msgstr ""
+msgstr "至於現在嘛，你正式退休了……"
 
 #. FLICS/08I.TXT frame 1830 (30/30)
 msgctxt "movie 08I:1830"
 msgid "Senator."
-msgstr ""
+msgstr "參議員。"
 
 #. FLICS/08J.TXT frame 82 (1/7)
 msgctxt "movie 08J:82"
 msgid "In an attack aimed at derailing the efforts of the Enders "
-msgstr ""
+msgstr "在一場企圖破壞安德斯"
 
 #. FLICS/08J.TXT frame 135 (2/7)
 msgctxt "movie 08J:135"
 msgid "Orbital Facility, Resistance forces seized control of the"
-msgstr ""
+msgstr "軌道設施的攻擊中，反抗軍攻佔了"
 
 #. FLICS/08J.TXT frame 190 (3/7)
 msgctxt "movie 08J:190"
 msgid "Farpark Data Processing Center."
-msgstr ""
+msgstr "法帕克資料處理中心。"
 
 #. FLICS/08J.TXT frame 280 (4/7)
 msgctxt "movie 08J:280"
 msgid "But WEC forces acted quickly, and the facility was retaken"
-msgstr ""
+msgstr "但 WEC 部隊迅速反擊，隨即奪回該設施，"
 
 #. FLICS/08J.TXT frame 330 (5/7)
 msgctxt "movie 08J:330"
 msgid "after a bloody skirmish in which all the rebels were killed."
-msgstr ""
+msgstr "經過一番血戰，叛軍全員遭到殲滅。"
 
 #. FLICS/08J.TXT frame 400 (6/7)
 msgctxt "movie 08J:400"
 msgid "The only confirmed casualty was Senator Snell, who was "
-msgstr ""
+msgstr "唯一確認的罹難者是史奈爾參議員，"
 
 #. FLICS/08J.TXT frame 470 (7/7)
 msgctxt "movie 08J:470"
 msgid "there on a fact-finding tour."
-msgstr ""
+msgstr "他當時正在該處進行實地視察。"

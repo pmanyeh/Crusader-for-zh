@@ -12,244 +12,244 @@ msgstr ""
 #. FLICS/10A.TXT frame 0 (1/9)
 msgctxt "movie 10A:0"
 msgid "I'm glad you made it back, Captain.  "
-msgstr ""
+msgstr "很高興你平安回來了，上尉。"
 
 #. FLICS/10A.TXT frame 50 (2/9)
 msgctxt "movie 10A:50"
 msgid "While you were on your last mission,"
-msgstr ""
+msgstr "上次你外出執行任務期間，"
 
 #. FLICS/10A.TXT frame 100 (3/9)
 msgctxt "movie 10A:100"
 msgid "the Colonel decided that he would fill in."
-msgstr ""
+msgstr "上校決定親自頂替上場。"
 
 #. FLICS/10A.TXT frame 160 (4/9)
 msgctxt "movie 10A:160"
 msgid "Sergeant Brooks made it back, "
-msgstr ""
+msgstr "布魯克斯中士安全回來了，"
 
 #. FLICS/10A.TXT frame 190 (5/9)
 msgctxt "movie 10A:190"
 msgid "but we never got an extraction transmission from the Colonel.  "
-msgstr ""
+msgstr "但我們始終沒收到上校的撤離通訊。"
 
 #. FLICS/10A.TXT frame 245 (6/9)
 msgctxt "movie 10A:245"
 msgid "Reaves maintains a monitor for his bio-signal, "
-msgstr ""
+msgstr "里夫斯仍在持續監測他的生命訊號，"
 
 #. FLICS/10A.TXT frame 305 (7/9)
 msgctxt "movie 10A:305"
 msgid "but we have to assume that he is an MIA."
-msgstr ""
+msgstr "但我們不得不將他列為失蹤人員。"
 
 #. FLICS/10A.TXT frame 365 (8/9)
 msgctxt "movie 10A:365"
 msgid "I contacted Central, and I am in command.  "
-msgstr ""
+msgstr "我已回報中央司令部，目前由我接掌指揮權。"
 
 #. FLICS/10A.TXT frame 445 (9/9)
 msgctxt "movie 10A:445"
 msgid "We will soon find out what happened."
-msgstr ""
+msgstr "我們很快就會查明真相。"
 
 #. FLICS/10B.TXT frame 60 (1/5)
 msgctxt "movie 10B:60"
 msgid "Why are you here ?  To gloat?  "
-msgstr ""
+msgstr "你來幹嘛？看我笑話嗎？"
 
 #. FLICS/10B.TXT frame 120 (2/5)
 msgctxt "movie 10B:120"
 msgid "There wasn't anything I could have done to save the Colonel.  "
-msgstr ""
+msgstr "當時我根本無力救下上校。"
 
 #. FLICS/10B.TXT frame 200 (3/5)
 msgctxt "movie 10B:200"
 msgid "One second everything is clear. Then it isn't."
-msgstr ""
+msgstr "前一秒四周還很安全，下一秒就變了調。"
 
 #. FLICS/10B.TXT frame 240 (4/5)
 msgctxt "movie 10B:240"
 msgid "Shots are whistling by so fast. "
-msgstr ""
+msgstr "子彈咻咻地從耳邊飛過。"
 
 #. FLICS/10B.TXT frame 284 (5/5)
 msgctxt "movie 10B:284"
 msgid "Dammit, they had to have been waiting for us!  "
-msgstr ""
+msgstr "該死，他們肯定是早就在那裡埋伏了！"
 
 #. FLICS/10D.TXT frame 20 (1/10)
 msgctxt "movie 10D:20"
 msgid "Central has another mission for us, Captain.  "
-msgstr ""
+msgstr "中央司令部交給我們一項新任務，上尉。"
 
 #. FLICS/10D.TXT frame 80 (2/10)
 msgctxt "movie 10D:80"
 msgid "An informer has confirmed the location of a new weapon "
-msgstr ""
+msgstr "線人已經確認一項新型武器的位置，"
 
 #. FLICS/10D.TXT frame 130 (3/10)
 msgctxt "movie 10D:130"
 msgid "Draygan plans to use in his Zero Tolerance program.  "
-msgstr ""
+msgstr "德雷根打算將它用於「零容忍計畫」。"
 
 #. FLICS/10D.TXT frame 190 (4/10)
 msgctxt "movie 10D:190"
 msgid "No identification of the weapon, just its location."
-msgstr ""
+msgstr "目前不清楚武器的具體種類，只知道地點。"
 
 #. FLICS/10D.TXT frame 260 (5/10)
 msgctxt "movie 10D:260"
 msgid "Cardova will do Insertion Reconnaissance for you,"
-msgstr ""
+msgstr "卡多瓦會負責你的潛入偵察，"
 
 #. FLICS/10D.TXT frame 310 (6/10)
 msgctxt "movie 10D:310"
 msgid "and Reaves will teleport you in.  "
-msgstr ""
+msgstr "再由里夫斯把你傳送進去。"
 
 #. FLICS/10D.TXT frame 360 (7/10)
 msgctxt "movie 10D:360"
 msgid "You are to locate any information you can.  "
-msgstr ""
+msgstr "你的任務是盡可能蒐集所有相關情報，"
 
 #. FLICS/10D.TXT frame 430 (8/10)
 msgctxt "movie 10D:430"
 msgid "You are authorized to destruct any prototypes.  "
-msgstr ""
+msgstr "並且獲准摧毀現場任何原型機。"
 
 #. FLICS/10D.TXT frame 500 (9/10)
 msgctxt "movie 10D:500"
 msgid "Once you have the data, Reaves will arrange the rest.  "
-msgstr ""
+msgstr "拿到資料後，剩下的就交給里夫斯安排。"
 
 #. FLICS/10D.TXT frame 560 (10/10)
 msgctxt "movie 10D:560"
 msgid "If you need to know anything else, check your DataLink."
-msgstr ""
+msgstr "若還需要其他資訊，請查看你的資料連結器。"
 
 #. FLICS/10E.TXT frame 30 (1/10)
 msgctxt "movie 10E:30"
 msgid "So, the prodigal son returns home, "
-msgstr ""
+msgstr "看來浪子回頭了，"
 
 #. FLICS/10E.TXT frame 100 (2/10)
 msgctxt "movie 10E:100"
 msgid "is that it?  "
-msgstr ""
+msgstr "是這樣嗎？"
 
 #. FLICS/10E.TXT frame 150 (3/10)
 msgctxt "movie 10E:150"
 msgid "Look around you Silencer.  "
-msgstr ""
+msgstr "看看你四周吧，靜默者。"
 
 #. FLICS/10E.TXT frame 210 (4/10)
 msgctxt "movie 10E:210"
 msgid "The makings of an entire Consortium army... "
-msgstr ""
+msgstr "一整支經濟聯盟大軍的雛形就在這裡……"
 
 #. FLICS/10E.TXT frame 270 (5/10)
 msgctxt "movie 10E:270"
 msgid "all without your fatal flaw.  "
-msgstr ""
+msgstr "而且全都去除了你那致命的缺陷。"
 
 #. FLICS/10E.TXT frame 325 (6/10)
 msgctxt "movie 10E:325"
 msgid "And this is only part of what you can look forward to."
-msgstr ""
+msgstr "這還只是你將面對的一小部分而已。"
 
 #. FLICS/10E.TXT frame 440 (7/10)
 msgctxt "movie 10E:440"
 msgid "But it's not too late to return to the fold, you know.  "
-msgstr ""
+msgstr "不過你知道的，現在迷途知返還不算太晚。"
 
 #. FLICS/10E.TXT frame 500 (8/10)
 msgctxt "movie 10E:500"
 msgid "I'm certain that Chairman Draygan will approve "
-msgstr ""
+msgstr "我敢肯定德雷根主席會批准"
 
 #. FLICS/10E.TXT frame 560 (9/10)
 msgctxt "movie 10E:560"
 msgid "your early retirement.  "
-msgstr ""
+msgstr "讓你「提前退休」。"
 
 #. FLICS/10E.TXT frame 610 (10/10)
 msgctxt "movie 10E:610"
 msgid "The Consortium never forgets those who serve them."
-msgstr ""
+msgstr "經濟聯盟絕不會忘記為它效命的人。"
 
 #. FLICS/10F.TXT frame 70 (1/2)
 msgctxt "movie 10F:70"
 msgid "How the world will mourn the death... "
-msgstr ""
+msgstr "全世界都會哀悼……"
 
 #. FLICS/10F.TXT frame 130 (2/2)
 msgctxt "movie 10F:130"
 msgid "of Dr. Gregor Hoffman!"
-msgstr ""
+msgstr "葛瑞格・霍夫曼博士之死！"
 
 #. FLICS/10G.TXT frame 50 (1/6)
 msgctxt "movie 10G:50"
 msgid "Locked onto you, Tin Man, five by five.  "
-msgstr ""
+msgstr "已經鎖定你了，鐵皮人，訊號滿格。"
 
 #. FLICS/10G.TXT frame 105 (2/6)
 msgctxt "movie 10G:105"
 msgid "Received your data files and sent them to Central.  "
-msgstr ""
+msgstr "收到你的資料檔了，已經轉傳給中央司令部。"
 
 #. FLICS/10G.TXT frame 155 (3/6)
 msgctxt "movie 10G:155"
 msgid "I have accessed the jump pad on... level three.  "
-msgstr ""
+msgstr "我已經駭入……第三層的傳送台。"
 
 #. FLICS/10G.TXT frame 210 (4/6)
 msgctxt "movie 10G:210"
 msgid "It's all juiced and ready to go whenever you are.  "
-msgstr ""
+msgstr "電力已充飽，你隨時都能出發。"
 
 #. FLICS/10G.TXT frame 270 (5/6)
 msgctxt "movie 10G:270"
 msgid "Maxis sends: Destruction of all prototypes imperative.  "
-msgstr ""
+msgstr "麥克西斯傳令：務必摧毀所有原型機。"
 
 #. FLICS/10G.TXT frame 330 (6/6)
 msgctxt "movie 10G:330"
 msgid "Wizard, out."
-msgstr ""
+msgstr "巫師，完畢。"
 
 #. FLICS/10H.TXT frame 110 (1/7)
 msgctxt "movie 10H:110"
 msgid "Today the world was rocked by the assassination of "
-msgstr ""
+msgstr "今日一樁暗殺事件震驚全球，死者是"
 
 #. FLICS/10H.TXT frame 170 (2/7)
 msgctxt "movie 10H:170"
 msgid "Doctor Gregor Hoffman, founder of the Chernobyl Panel, "
-msgstr ""
+msgstr "葛瑞格・霍夫曼博士，車諾比委員會創辦人，"
 
 #. FLICS/10H.TXT frame 230 (3/7)
 msgctxt "movie 10H:230"
 msgid "and inventor of the Embryotic Rescue process."
-msgstr ""
+msgstr "同時也是胚胎救援技術的發明者。"
 
 #. FLICS/10H.TXT frame 290 (4/7)
 msgctxt "movie 10H:290"
 msgid "He was gunned down as he worked "
-msgstr ""
+msgstr "他在工作時慘遭無情槍殺，"
 
 #. FLICS/10H.TXT frame 350 (5/7)
 msgctxt "movie 10H:350"
 msgid "in the Critical Care unit of a hospital.  "
-msgstr ""
+msgstr "地點就在一間醫院的加護病房內。"
 
 #. FLICS/10H.TXT frame 400 (6/7)
 msgctxt "movie 10H:400"
 msgid "A fine example of Resistance's regard for humanity.  "
-msgstr ""
+msgstr "這正是反抗軍漠視人性的最佳寫照。"
 
 #. FLICS/10H.TXT frame 450 (7/7)
 msgctxt "movie 10H:450"
 msgid "Back to you, Trina..."
-msgstr ""
+msgstr "把鏡頭交回給翠娜……"

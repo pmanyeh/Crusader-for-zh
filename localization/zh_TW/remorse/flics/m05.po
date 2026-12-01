@@ -12,364 +12,364 @@ msgstr ""
 #. FLICS/05A.TXT frame 20 (1/7)
 msgctxt "movie 05A:20"
 msgid "Welcome back, Captain. I thought we'd lost you on that one."
-msgstr ""
+msgstr "歡迎回來，上尉。我以為這次要折損你了。"
 
 #. FLICS/05A.TXT frame 80 (2/7)
 msgctxt "movie 05A:80"
 msgid "I'm glad to see that we didn't. Thanks to you, the WEC "
-msgstr ""
+msgstr "很高興你平安歸來。多虧了你，WEC 的"
 
 #. FLICS/05A.TXT frame 140 (3/7)
 msgctxt "movie 05A:140"
 msgid "monitoring station should stay inoperative for several weeks."
-msgstr ""
+msgstr "監控站至少會癱瘓好幾個星期。"
 
 #. FLICS/05A.TXT frame 200 (4/7)
 msgctxt "movie 05A:200"
 msgid "Plenty of time for us to get food into the people of Geneva,"
-msgstr ""
+msgstr "這足夠我們把糧食送進日內瓦百姓手中，"
 
 #. FLICS/05A.TXT frame 260 (5/7)
 msgctxt "movie 05A:260"
 msgid "and other Resistance cities like it worldwide. Good job."
-msgstr ""
+msgstr "也能支援全球其他反抗軍城市。幹得好。"
 
 #. FLICS/05A.TXT frame 350 (6/7)
 msgctxt "movie 05A:350"
 msgid "I know there was nothing you could have done to save Andrews, "
-msgstr ""
+msgstr "我知道你根本無力挽救安德魯斯，"
 
 #. FLICS/05A.TXT frame 410 (7/7)
 msgctxt "movie 05A:410"
 msgid "Captain, but the others... They may be less understanding."
-msgstr ""
+msgstr "上尉，但其他人……恐怕不會這麼通情達理。"
 
 #. FLICS/05B.TXT frame 0 (1/8)
 msgctxt "movie 05B:0"
 msgid "So you couldn't take the heat, could you, Captain?"
-msgstr ""
+msgstr "所以你扛不住壓力了，是嗎，上尉？"
 
 #. FLICS/05B.TXT frame 60 (2/8)
 msgctxt "movie 05B:60"
 msgid "You decided to pull out before the mission was complete!"
-msgstr ""
+msgstr "任務都還沒完成，你竟然決定臨陣脫逃！"
 
 #. FLICS/05B.TXT frame 120 (3/8)
 msgctxt "movie 05B:120"
 msgid "Because of your lack of resolve, Andrews died in vain!"
-msgstr ""
+msgstr "就因為你軟弱無能，安德魯斯白白犧牲了！"
 
 #. FLICS/05B.TXT frame 180 (4/8)
 msgctxt "movie 05B:180"
 msgid "All of this because you took your tail between your legs!"
-msgstr ""
+msgstr "全都是因為你夾著尾巴落跑了！"
 
 #. FLICS/05B.TXT frame 240 (5/8)
 msgctxt "movie 05B:240"
 msgid "Let me make sure you understand me this time, soldier."
-msgstr ""
+msgstr "這次給我聽清楚了，士兵。"
 
 #. FLICS/05B.TXT frame 300 (6/8)
 msgctxt "movie 05B:300"
 msgid "If you disobey one of my orders again, I'll make sure,"
-msgstr ""
+msgstr "要是你再敢違抗我任何一道命令，我保證，"
 
 #. FLICS/05B.TXT frame 360 (7/8)
 msgctxt "movie 05B:360"
 msgid "I'll make damn sure that you're transferred!  "
-msgstr ""
+msgstr "我他媽保證把你調走！"
 
 #. FLICS/05B.TXT frame 420 (8/8)
 msgctxt "movie 05B:420"
 msgid "Do I make myself clear? Now get out of my sight!"
-msgstr ""
+msgstr "聽明白了嗎？現在給我滾出去！"
 
 #. FLICS/05C.TXT frame 70 (1/9)
 msgctxt "movie 05C:70"
 msgid "You know what I'm always going to remember about Andrews?"
-msgstr ""
+msgstr "你知道我這輩子忘不了安德魯斯哪件事嗎？"
 
 #. FLICS/05C.TXT frame 130 (2/9)
 msgctxt "movie 05C:130"
 msgid "Once I took some shrapnel, couldn't walk."
-msgstr ""
+msgstr "有一次我被彈片炸傷，根本走不動。"
 
 #. FLICS/05C.TXT frame 190 (3/9)
 msgctxt "movie 05C:190"
 msgid "I kept tellin' him to leave me, but he wouldn't."
-msgstr ""
+msgstr "我一直叫他別管我，但他死都不肯。"
 
 #. FLICS/05C.TXT frame 250 (4/9)
 msgctxt "movie 05C:250"
 msgid "You know he dragged me all the way to the jump pad?"
-msgstr ""
+msgstr "你知道他硬是把我一路拖到了傳送台嗎？"
 
 #. FLICS/05C.TXT frame 330 (5/9)
 msgctxt "movie 05C:330"
 msgid "Wizard pulled us out two seconds before that place was slag."
-msgstr ""
+msgstr "巫師剛把我們傳走，兩秒後那地方就炸成廢墟。"
 
 #. FLICS/05C.TXT frame 450 (6/9)
 msgctxt "movie 05C:450"
 msgid "The Tax Man's heart was in the right place, that's for sure."
-msgstr ""
+msgstr "「稅官」絕對是個有情有義的漢子。"
 
 #. FLICS/05C.TXT frame 570 (7/9)
 msgctxt "movie 05C:570"
 msgid "If I find out that you had anything to do with his death, "
-msgstr ""
+msgstr "要是被我查出他的死跟你有任何關係，"
 
 #. FLICS/05C.TXT frame 740 (8/9)
 msgctxt "movie 05C:740"
 msgid "I'm gonna hurt you real bad..."
-msgstr ""
+msgstr "我會讓你生不如死……"
 
 #. FLICS/05C.TXT frame 910 (9/9)
 msgctxt "movie 05C:910"
 msgid "That`s a fact."
-msgstr ""
+msgstr "說到做到。"
 
 #. FLICS/05D.TXT frame 20 (1/5)
 msgctxt "movie 05D:20"
 msgid "The Resistance can't afford many more allies like you."
-msgstr ""
+msgstr "反抗軍可經不起多幾個像你這樣的「盟友」。"
 
 #. FLICS/05D.TXT frame 80 (2/5)
 msgctxt "movie 05D:80"
 msgid "I'm watching you.  And I'm waiting. "
-msgstr ""
+msgstr "我在盯著你，也在等著你露出破綻。"
 
 #. FLICS/05D.TXT frame 140 (3/5)
 msgctxt "movie 05D:140"
 msgid "I can be real patient when I have to be."
-msgstr ""
+msgstr "必要的時候，我非常有耐心。"
 
 #. FLICS/05D.TXT frame 220 (4/5)
 msgctxt "movie 05D:220"
 msgid "I'll wait extra long just to catch you selling us out."
-msgstr ""
+msgstr "為了抓到你出賣我們的證據，我多久都願意等。"
 
 #. FLICS/05D.TXT frame 270 (5/5)
 msgctxt "movie 05D:270"
 msgid "That's a promise..."
-msgstr ""
+msgstr "我說到做到……"
 
 #. FLICS/05E.TXT frame 30 (1/15)
 msgctxt "movie 05E:30"
 msgid "General Maxis assures me that you're the one for this job."
-msgstr ""
+msgstr "麥克西斯將軍向我保證，這項任務非你莫屬。"
 
 #. FLICS/05E.TXT frame 90 (2/15)
 msgctxt "movie 05E:90"
 msgid "Our recent troubles have prompted us to keep this one secret.  "
-msgstr ""
+msgstr "鑑於近來風波不斷，這次行動必須嚴格保密。"
 
 #. FLICS/05E.TXT frame 150 (3/15)
 msgctxt "movie 05E:150"
 msgid "It's a solo job. Only you will know the true objectives.  "
-msgstr ""
+msgstr "這是單人行動，只有你會知道真正的目標。"
 
 #. FLICS/05E.TXT frame 260 (4/15)
 msgctxt "movie 05E:260"
 msgid "We've learned about a new WEC encryption chip called Cypher."
-msgstr ""
+msgstr "我們得知 WEC 推出了一種名為 Cypher 的加密晶片。"
 
 #. FLICS/05E.TXT frame 320 (5/15)
 msgctxt "movie 05E:320"
 msgid "All our attempts, to decipher communiques encoded "
-msgstr ""
+msgstr "我們多次嘗試破解經由這顆晶片加密的"
 
 #. FLICS/05E.TXT frame 380 (6/15)
 msgctxt "movie 05E:380"
 msgid "by this chip have met with failure."
-msgstr ""
+msgstr "通訊內容，但全都以失敗告終。"
 
 #. FLICS/05E.TXT frame 430 (7/15)
 msgctxt "movie 05E:430"
 msgid "However, Intelligence has located the scientific institute"
-msgstr ""
+msgstr "不過，情報部已經鎖定了一座科研機構，"
 
 #. FLICS/05E.TXT frame 490 (8/15)
 msgctxt "movie 05E:490"
 msgid "where the WEC manufacture these chips."
-msgstr ""
+msgstr "WEC 就是在那裡製造這批晶片。"
 
 #. FLICS/05E.TXT frame 550 (9/15)
 msgctxt "movie 05E:550"
 msgid "An operative will give you an access card to gain entry."
-msgstr ""
+msgstr "會有線人給你一張安全門禁卡以便進入。"
 
 #. FLICS/05E.TXT frame 620 (10/15)
 msgctxt "movie 05E:620"
 msgid "You are to locate the plans for the Cypher chip "
-msgstr ""
+msgstr "你必須找到 Cypher 加密晶片的藍圖，"
 
 #. FLICS/05E.TXT frame 680 (11/15)
 msgctxt "movie 05E:680"
 msgid "and upload them to Corporal Reaves... "
-msgstr ""
+msgstr "並將它上傳給里夫斯下士……"
 
 #. FLICS/05E.TXT frame 740 (12/15)
 msgctxt "movie 05E:740"
 msgid "I shall be standing over to keep his curiosity at bay."
-msgstr ""
+msgstr "我會在旁邊盯著，省得他好奇心發作。"
 
 #. FLICS/05E.TXT frame 800 (13/15)
 msgctxt "movie 05E:800"
 msgid "Once we have the plans, we will set up an extraction point."
-msgstr ""
+msgstr "拿到藍圖後，我們會為你安排撤離點。"
 
 #. FLICS/05E.TXT frame 860 (14/15)
 msgctxt "movie 05E:860"
 msgid "If you have any further questions, consult your DataLink."
-msgstr ""
+msgstr "若有任何疑問，請查閱你的資料連結器。"
 
 #. FLICS/05E.TXT frame 920 (15/15)
 msgctxt "movie 05E:920"
 msgid "Dismissed."
-msgstr ""
+msgstr "解散。"
 
 #. FLICS/05F.TXT frame 30 (1/9)
 msgctxt "movie 05F:30"
 msgid "You again! Do you know what I had to do to get this card?  "
-msgstr ""
+msgstr "又是你！你知道我費了多大勁才弄到這張卡嗎？"
 
 #. FLICS/05F.TXT frame 90 (2/9)
 msgctxt "movie 05F:90"
 msgid "Here, take it! Take it!  "
-msgstr ""
+msgstr "給你，快拿走！拿走！"
 
 #. FLICS/05F.TXT frame 150 (3/9)
 msgctxt "movie 05F:150"
 msgid "Get it away from me! Whatever you do, don't lose it."
-msgstr ""
+msgstr "快從我眼前拿開！無論如何千萬別弄丟了，"
 
 #. FLICS/05F.TXT frame 210 (4/9)
 msgctxt "movie 05F:210"
 msgid "I absolutely refuse to get you another."
-msgstr ""
+msgstr "我絕對不再幫你弄第二張了。"
 
 #. FLICS/05F.TXT frame 270 (5/9)
 msgctxt "movie 05F:270"
 msgid "I don't care what Maxis says. "
-msgstr ""
+msgstr "我不管麥克西斯怎麼說。"
 
 #. FLICS/05F.TXT frame 330 (6/9)
 msgctxt "movie 05F:330"
 msgid "Why am I doing this? I'm just a scientist.  "
-msgstr ""
+msgstr "我幹嘛做這種事？我只是個科學家而已！"
 
 #. FLICS/05F.TXT frame 390 (7/9)
 msgctxt "movie 05F:390"
 msgid "This is going to kill me! They won't even have to shoot me."
-msgstr ""
+msgstr "這會要了我的命！他們連開槍都省了，"
 
 #. FLICS/05F.TXT frame 450 (8/9)
 msgctxt "movie 05F:450"
 msgid "I'll have a heart attack. I'm starting to feel faint already."
-msgstr ""
+msgstr "我自己就會心臟病發，現在就快暈倒了。"
 
 #. FLICS/05F.TXT frame 510 (9/9)
 msgctxt "movie 05F:510"
 msgid "Go on, get out of here, before someone sees us here together!"
-msgstr ""
+msgstr "快走吧，趁還沒人撞見我們在一起，快滾！"
 
 #. FLICS/05G.TXT frame 60 (1/12)
 msgctxt "movie 05G:60"
 msgid "Standing by to receive your data, Tin Man."
-msgstr ""
+msgstr "待命接收你的資料，鐵皮人。"
 
 #. FLICS/05G.TXT frame 120 (2/12)
 msgctxt "movie 05G:120"
 msgid "Signal located.  I do know how to do my job."
-msgstr ""
+msgstr "已鎖定訊號。我當然知道怎麼幹我的活。"
 
 #. FLICS/05G.TXT frame 180 (3/12)
 msgctxt "movie 05G:180"
 msgid "Transmission beginning...  I'll bet Yo-Yo is behind this."
-msgstr ""
+msgstr "開始傳輸……我敢打賭這肯定是「溜溜球」搞的鬼。"
 
 #. FLICS/05G.TXT frame 240 (4/12)
 msgctxt "movie 05G:240"
 msgid "Because I confused the coordinates during his last mission "
-msgstr ""
+msgstr "就因為我上次任務搞錯了座標，"
 
 #. FLICS/05G.TXT frame 300 (5/12)
 msgctxt "movie 05G:300"
 msgid "and dumped him in the waste reclamation tank... "
-msgstr ""
+msgstr "把他傳送到廢水回收槽裡……"
 
 #. FLICS/05G.TXT frame 360 (6/12)
 msgctxt "movie 05G:360"
 msgid "Confirming partial data receipt... Data received, Colonel."
-msgstr ""
+msgstr "確認部分資料已接收……資料接收完畢，上校。"
 
 #. FLICS/05G.TXT frame 420 (7/12)
 msgctxt "movie 05G:420"
 msgid "There, are you happy now? All right, all right!"
-msgstr ""
+msgstr "這下你滿意了吧？好好好，我知道了！"
 
 #. FLICS/05G.TXT frame 480 (8/12)
 msgctxt "movie 05G:480"
 msgid "Confirmed your location. Commencing cross-linking on my mark.  "
-msgstr ""
+msgstr "已確認你的位置。聽我口令啟動跨接傳輸。"
 
 #. FLICS/05G.TXT frame 540 (9/12)
 msgctxt "movie 05G:540"
 msgid "Mark. Teleport pad commandeered."
-msgstr ""
+msgstr "執行。已接管傳送台。"
 
 #. FLICS/05G.TXT frame 600 (10/12)
 msgctxt "movie 05G:600"
 msgid "Send to Tin Man, access to the nearest teleport pad "
-msgstr ""
+msgstr "發送給鐵皮人：已開啟最近傳送台的權限，"
 
 #. FLICS/05G.TXT frame 660 (11/12)
 msgctxt "movie 05G:660"
 msgid "for immediate extraction. "
-msgstr ""
+msgstr "請立即撤離。"
 
 #. FLICS/05G.TXT frame 720 (12/12)
 msgctxt "movie 05G:720"
 msgid "Wizard, out."
-msgstr ""
+msgstr "巫師結束通話。"
 
 #. FLICS/05H.TXT frame 100 (1/8)
 msgctxt "movie 05H:100"
 msgid "More good news concerning the economy."
-msgstr ""
+msgstr "接下來再報導一則經濟好消息。"
 
 #. FLICS/05H.TXT frame 160 (2/8)
 msgctxt "movie 05H:160"
 msgid "The Revenue Assessment Division announced that the world GNP "
-msgstr ""
+msgstr "稅務稽核局宣布，今年全球國民生產毛額"
 
 #. FLICS/05H.TXT frame 220 (3/8)
 msgctxt "movie 05H:220"
 msgid "has grown by 74% this year. Though the average Citizen "
-msgstr ""
+msgstr "大幅成長了 74%。儘管一般公民"
 
 #. FLICS/05H.TXT frame 280 (4/8)
 msgctxt "movie 05H:280"
 msgid "cannot expect to receive dividends for years to come due to "
-msgstr ""
+msgstr "未來數年內仍無法領到分紅，因為我們必須"
 
 #. FLICS/05H.TXT frame 340 (5/8)
 msgctxt "movie 05H:340"
 msgid "increased military commitment against the Resistance, "
-msgstr ""
+msgstr "投入更多軍費來對抗反抗軍，"
 
 #. FLICS/05H.TXT frame 400 (6/8)
 msgctxt "movie 05H:400"
 msgid "this upswing in the economy will help offset the new taxes "
-msgstr ""
+msgstr "但這波經濟榮景將有助於抵銷國會目前"
 
 #. FLICS/05H.TXT frame 460 (7/8)
 msgctxt "movie 05H:460"
 msgid "being debated in Congress. Remember, you're not a Citizen "
-msgstr ""
+msgstr "正在審議的新稅。請記住，你不是"
 
 #. FLICS/05H.TXT frame 520 (8/8)
 msgctxt "movie 05H:520"
 msgid "of the World Economic Consortium, you're a stock holder!"
-msgstr ""
+msgstr "世界經濟聯盟的公民，你是股東！"

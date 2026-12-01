@@ -12,324 +12,324 @@ msgstr ""
 #. FLICS/06A.TXT frame 100 (1/10)
 msgctxt "movie 06A:100"
 msgid "The Consortium was tipped off about the raid on the center."
-msgstr ""
+msgstr "經濟聯盟事先就收到我們突襲通訊中心的風聲。"
 
 #. FLICS/06A.TXT frame 160 (2/10)
 msgctxt "movie 06A:160"
 msgid "Our sensors detected a brief burst of electronic activity,"
-msgstr ""
+msgstr "我們的感測器偵測到一段短暫的電子訊號，"
 
 #. FLICS/06A.TXT frame 230 (3/10)
 msgctxt "movie 06A:230"
 msgid "now determined to be a high-speed encrypted message,"
-msgstr ""
+msgstr "現已確認是一則高速加密訊息，"
 
 #. FLICS/06A.TXT frame 290 (4/10)
 msgctxt "movie 06A:290"
 msgid "only minutes before your insertion into the area."
-msgstr ""
+msgstr "就在你潛入該區域的幾分鐘前發出。"
 
 #. FLICS/06A.TXT frame 350 (5/10)
 msgctxt "movie 06A:350"
 msgid "The message was so short that we couldn't get a fix on it."
-msgstr ""
+msgstr "訊息太短，我們來不及鎖定發送來源。"
 
 #. FLICS/06A.TXT frame 430 (6/10)
 msgctxt "movie 06A:430"
 msgid "We are getting much closer to breaking the Cypher chip."
-msgstr ""
+msgstr "我們離破解加密晶片越來越近了。"
 
 #. FLICS/06A.TXT frame 490 (7/10)
 msgctxt "movie 06A:490"
 msgid "Our one advantage in doing so relies on our ability to "
-msgstr ""
+msgstr "我們唯一的優勢，在於必須隱瞞"
 
 #. FLICS/06A.TXT frame 550 (8/10)
 msgctxt "movie 06A:550"
 msgid "keep them from learning that we can decipher their messages. "
-msgstr ""
+msgstr "我們已能破譯他們訊息的事實。"
 
 #. FLICS/06A.TXT frame 630 (9/10)
 msgctxt "movie 06A:630"
 msgid "It is imperative that you discover the identity "
-msgstr ""
+msgstr "現在當務之急，就是查明"
 
 #. FLICS/06A.TXT frame 690 (10/10)
 msgctxt "movie 06A:690"
 msgid "of the Consortium mole. Maxis, out."
-msgstr ""
+msgstr "經濟聯盟內鬼的身分。麥克西斯，完畢。"
 
 #. FLICS/06B.TXT frame 80 (1/8)
 msgctxt "movie 06B:80"
 msgid "I heard about what happened to the communications center. "
-msgstr ""
+msgstr "我聽說通訊中心發生的事了。"
 
 #. FLICS/06B.TXT frame 140 (2/8)
 msgctxt "movie 06B:140"
 msgid "I'm sorry."
-msgstr ""
+msgstr "我很遺憾。"
 
 #. FLICS/06B.TXT frame 200 (3/8)
 msgctxt "movie 06B:200"
 msgid "It's really hard to lose good people..."
-msgstr ""
+msgstr "失去優秀的同志，真的很難受……"
 
 #. FLICS/06B.TXT frame 310 (4/8)
 msgctxt "movie 06B:310"
 msgid "There`s talk that it was a set up, "
-msgstr ""
+msgstr "大家都在傳那是個陷阱，"
 
 #. FLICS/06B.TXT frame 370 (5/8)
 msgctxt "movie 06B:370"
 msgid "but nobody seems to be considering the possibility that"
-msgstr ""
+msgstr "但似乎沒人想過另一種可能——"
 
 #. FLICS/06B.TXT frame 430 (6/8)
 msgctxt "movie 06B:430"
 msgid "maybe the leak isn't here at the base."
-msgstr ""
+msgstr "也許洩密的人根本不在這座基地裡。"
 
 #. FLICS/06B.TXT frame 490 (7/8)
 msgctxt "movie 06B:490"
 msgid "What if the Consortium has a mole deep inside Central?"
-msgstr ""
+msgstr "要是經濟聯盟在中央司令部安插了內鬼呢？"
 
 #. FLICS/06B.TXT frame 550 (8/8)
 msgctxt "movie 06B:550"
 msgid "Where would we be then?"
-msgstr ""
+msgstr "那我們又該怎麼辦？"
 
 #. FLICS/06D.TXT frame 0 (1/6)
 msgctxt "movie 06D:0"
 msgid "You know, the more I think about it, Tin Man,"
-msgstr ""
+msgstr "我跟你說，鐵皮人，這事我越想越不對勁，"
 
 #. FLICS/06D.TXT frame 60 (2/6)
 msgctxt "movie 06D:60"
 msgid "the more I've got to wonder why all the secrecy on that last mission."
-msgstr ""
+msgstr "上次任務幹嘛搞得這麼神秘兮兮的？"
 
 #. FLICS/06D.TXT frame 120 (3/6)
 msgctxt "movie 06D:120"
 msgid "Why did the Colonel come in and give me such grief?"
-msgstr ""
+msgstr "上校幹嘛跑進來找我麻煩？"
 
 #. FLICS/06D.TXT frame 180 (4/6)
 msgctxt "movie 06D:180"
 msgid "Usually it's the Sergeant looking over my shoulder.  "
-msgstr ""
+msgstr "平常都是中士在旁邊盯著我做事，"
 
 #. FLICS/06D.TXT frame 240 (5/6)
 msgctxt "movie 06D:240"
 msgid "But at least she lets me do my work my way...  "
-msgstr ""
+msgstr "但至少她還讓我照自己的方式來……"
 
 #. FLICS/06D.TXT frame 300 (6/6)
 msgctxt "movie 06D:300"
 msgid "Makes you wonder who you can trust."
-msgstr ""
+msgstr "真讓人搞不懂現在還能相信誰。"
 
 #. FLICS/06E.TXT frame 0 (1/12)
 msgctxt "movie 06E:0"
 msgid "The WEC is stockpiling large amounts of nerve gas, with"
-msgstr ""
+msgstr "WEC 正在囤積大量神經毒氣，"
 
 #. FLICS/06E.TXT frame 60 (2/12)
 msgctxt "movie 06E:60"
 msgid "which they intend to eradicate the Resistance in our Sector.  "
-msgstr ""
+msgstr "企圖藉此徹底剷除本區的反抗軍。"
 
 #. FLICS/06E.TXT frame 120 (3/12)
 msgctxt "movie 06E:120"
 msgid "Thousands of innocent Civilians will die as well."
-msgstr ""
+msgstr "成千上萬無辜平民也會跟著喪命。"
 
 #. FLICS/06E.TXT frame 200 (4/12)
 msgctxt "movie 06E:200"
 msgid "According to the analysis of the data from the last missions,"
-msgstr ""
+msgstr "根據前幾次任務帶回的資料分析，"
 
 #. FLICS/06E.TXT frame 260 (5/12)
 msgctxt "movie 06E:260"
 msgid "Senator Snell knows the location of this stockpile.  "
-msgstr ""
+msgstr "史奈爾參議員知道毒氣庫存的確切位置。"
 
 #. FLICS/06E.TXT frame 320 (6/12)
 msgctxt "movie 06E:320"
 msgid "It's up to you to escort the Senator out of that nice, "
-msgstr ""
+msgstr "你的任務是把參議員從他那座舒適、"
 
 #. FLICS/06E.TXT frame 380 (7/12)
 msgctxt "movie 06E:380"
 msgid "safe, government complex he's holed up in, and"
-msgstr ""
+msgstr "安全的政府大樓裡「請」出來，"
 
 #. FLICS/06E.TXT frame 440 (8/12)
 msgctxt "movie 06E:440"
 msgid "bring him to the high-tech comforts that we have to offer."
-msgstr ""
+msgstr "帶他來享受我們的高科技招待。"
 
 #. FLICS/06E.TXT frame 500 (9/12)
 msgctxt "movie 06E:500"
 msgid "Brooks will handle the Insertion Reconnaissance on this one."
-msgstr ""
+msgstr "這次由布魯克斯負責潛入偵察。"
 
 #. FLICS/06E.TXT frame 560 (10/12)
 msgctxt "movie 06E:560"
 msgid "Once you've got the Senator, Reaves will arrange extraction."
-msgstr ""
+msgstr "抓到參議員後，里夫斯會安排撤離。"
 
 #. FLICS/06E.TXT frame 620 (11/12)
 msgctxt "movie 06E:620"
 msgid "Consult your DataLink, if you have any further questions.  "
-msgstr ""
+msgstr "如果還有任何疑問，請查閱你的資料連結器。"
 
 #. FLICS/06E.TXT frame 680 (12/12)
 msgctxt "movie 06E:680"
 msgid "Dismissed."
-msgstr ""
+msgstr "解散。"
 
 #. FLICS/06F.TXT frame 60 (1/4)
 msgctxt "movie 06F:60"
 msgid "Insertion coordinates verified. Directly into target complex.  "
-msgstr ""
+msgstr "潛入座標已確認，直達目標大樓內部。"
 
 #. FLICS/06F.TXT frame 120 (2/4)
 msgctxt "movie 06F:120"
 msgid "Snell's presence on level two verified."
-msgstr ""
+msgstr "已確認史奈爾人在第二層。"
 
 #. FLICS/06F.TXT frame 180 (3/4)
 msgctxt "movie 06F:180"
 msgid "One more thing - I'm gonna be monitoring everything you do."
-msgstr ""
+msgstr "還有一件事——你的一舉一動我都會盯著。"
 
 #. FLICS/06F.TXT frame 240 (4/4)
 msgctxt "movie 06F:240"
 msgid "Brooks, out."
-msgstr ""
+msgstr "布魯克斯，完畢。"
 
 #. FLICS/06G.TXT frame 0 (1/9)
 msgctxt "movie 06G:0"
 msgid "I suppose you're the one I've been hearing rumors about."
-msgstr ""
+msgstr "我猜你就是傳聞中的那個人吧。"
 
 #. FLICS/06G.TXT frame 60 (2/9)
 msgctxt "movie 06G:60"
 msgid "Gone to the Resistance, or something like that, I believe?"
-msgstr ""
+msgstr "聽說你投靠反抗軍之類的，沒錯吧？"
 
 #. FLICS/06G.TXT frame 120 (3/9)
 msgctxt "movie 06G:120"
 msgid "I don't suppose you'd care to negotiate about this."
-msgstr ""
+msgstr "不知你願不願意談個條件呢？"
 
 #. FLICS/06G.TXT frame 180 (4/9)
 msgctxt "movie 06G:180"
 msgid "They must pay you a lot to turn you against the Consortium. "
-msgstr ""
+msgstr "他們肯定開了高價，才讓你背叛經濟聯盟。"
 
 #. FLICS/06G.TXT frame 240 (5/9)
 msgctxt "movie 06G:240"
 msgid "But name a figure. I can afford it."
-msgstr ""
+msgstr "儘管開個價碼，我出得起。"
 
 #. FLICS/06G.TXT frame 300 (6/9)
 msgctxt "movie 06G:300"
 msgid "Come on, name your price and you can walk out of here,"
-msgstr ""
+msgstr "別客氣，開個價，你馬上就能大搖大擺走出這裡，"
 
 #. FLICS/06G.TXT frame 360 (7/9)
 msgctxt "movie 06G:360"
 msgid "do whatever you want. Buy yourself a seat on the Senate. "
-msgstr ""
+msgstr "想幹嘛就幹嘛，在參議院買個席次都行。"
 
 #. FLICS/06G.TXT frame 420 (8/9)
 msgctxt "movie 06G:420"
 msgid "Or maybe a quiet position as a "
-msgstr ""
+msgstr "不然，到某個風景迷人的地方"
 
 #. FLICS/06G.TXT frame 480 (9/9)
 msgctxt "movie 06G:480"
 msgid "corporate CEO somewhere exotic..."
-msgstr ""
+msgstr "低調當個企業執行長也不錯……"
 
 #. FLICS/06H.TXT frame 50 (1/4)
 msgctxt "movie 06H:50"
 msgid "He could talk an old man out of his dentures, couldn't he?"
-msgstr ""
+msgstr "這傢伙這張嘴，連老頭子的假牙都能騙走吧？"
 
 #. FLICS/06H.TXT frame 110 (2/4)
 msgctxt "movie 06H:110"
 msgid "The Wizard's here to help. Shove the Senator onto that "
-msgstr ""
+msgstr "巫師來救場啦。把參議員推上那座"
 
 #. FLICS/06H.TXT frame 170 (3/4)
 msgctxt "movie 06H:170"
 msgid "teleport pad and he's Central's problem, not ours.  "
-msgstr ""
+msgstr "傳送台，剩下的就是中央司令部的麻煩了。"
 
 #. FLICS/06H.TXT frame 230 (4/4)
 msgctxt "movie 06H:230"
 msgid "Wizard, out."
-msgstr ""
+msgstr "巫師，完畢。"
 
 #. FLICS/06I.TXT frame 0 (1/3)
 msgctxt "movie 06I:0"
 msgid "Fine, I'll go along with you, if I must."
-msgstr ""
+msgstr "好吧，既然非走不可，我就跟你走一趟。"
 
 #. FLICS/06I.TXT frame 60 (2/3)
 msgctxt "movie 06I:60"
 msgid "But I can promise you I'll be out within a matter of days. "
-msgstr ""
+msgstr "但我向你保證，不出幾天我就會重獲自由。"
 
 #. FLICS/06I.TXT frame 120 (3/3)
 msgctxt "movie 06I:120"
 msgid "But you know who they'll blame for that, Silencer?"
-msgstr ""
+msgstr "不過你猜到時候他們會怪誰呢，靜默者？"
 
 #. FLICS/06J.TXT frame 100 (1/9)
 msgctxt "movie 06J:100"
 msgid "The Department of Global Health and Education announced that "
-msgstr ""
+msgstr "全球衛生與教育部今日宣布，"
 
 #. FLICS/06J.TXT frame 160 (2/9)
 msgctxt "movie 06J:160"
 msgid "construction of the John Enders Orbital Facility is complete."
-msgstr ""
+msgstr "約翰・安德斯軌道設施已正式完工。"
 
 #. FLICS/06J.TXT frame 220 (3/9)
 msgctxt "movie 06J:220"
 msgid "Once it is fully on-line, this laboratory will be used "
-msgstr ""
+msgstr "全面啟用後，這座實驗室將用於"
 
 #. FLICS/06J.TXT frame 280 (4/9)
 msgctxt "movie 06J:280"
 msgid "to test new serums used to combat virulent diseases. "
-msgstr ""
+msgstr "測試對抗致命傳染病的新型血清。"
 
 #. FLICS/06J.TXT frame 340 (5/9)
 msgctxt "movie 06J:340"
 msgid "According to Dr. Beal, supervisor of the Department "
-msgstr ""
+msgstr "據全球衛生與教育部主管"
 
 #. FLICS/06J.TXT frame 400 (6/9)
 msgctxt "movie 06J:400"
 msgid "of Global Health and Education, the orbital platform makes  "
-msgstr ""
+msgstr "比爾博士表示，這座軌道平台"
 
 #. FLICS/06J.TXT frame 460 (7/9)
 msgctxt "movie 06J:460"
 msgid "an excellent quarantine facility. What a wonderful way of "
-msgstr ""
+msgstr "是極為理想的隔離設施。這真是"
 
 #. FLICS/06J.TXT frame 520 (8/9)
 msgctxt "movie 06J:520"
 msgid "advancing the welfare of Citizens everywhere. "
-msgstr ""
+msgstr "增進全球公民福祉的絕佳方式。"
 
 #. FLICS/06J.TXT frame 580 (9/9)
 msgctxt "movie 06J:580"
 msgid "Back to you, Josh..."
-msgstr ""
+msgstr "把鏡頭交回給喬許……"

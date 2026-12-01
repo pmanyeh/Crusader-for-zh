@@ -12,244 +12,244 @@ msgstr ""
 #. FLICS/01A.TXT frame 105 (1/14)
 msgctxt "movie 01A:105"
 msgid "First, let me say welcome to the Resistance, Captain."
-msgstr ""
+msgstr "首先，歡迎加入反抗軍，上尉。"
 
 #. FLICS/01A.TXT frame 170 (2/14)
 msgctxt "movie 01A:170"
 msgid "I'm sure you realize that Central thinks you're a spy. "
-msgstr ""
+msgstr "你肯定知道中央司令部懷疑你是間諜，"
 
 #. FLICS/01A.TXT frame 230 (3/14)
 msgctxt "movie 01A:230"
 msgid "but I've reviewed your tapes and I think I understand you.   "
-msgstr ""
+msgstr "但我看過你的紀錄影片，我相信我了解你。"
 
 #. FLICS/01A.TXT frame 320 (4/14)
 msgctxt "movie 01A:320"
 msgid "Enough so that I've persuaded Central to give you a chance."
-msgstr ""
+msgstr "正因如此，我說服了中央司令部給你一次機會。"
 
 #. FLICS/01A.TXT frame 380 (5/14)
 msgctxt "movie 01A:380"
 msgid "One shot, to prove your sudden change of heart."
-msgstr ""
+msgstr "只有這一次，用來證明你突如其來的倒戈是真心的。"
 
 #. FLICS/01A.TXT frame 440 (6/14)
 msgctxt "movie 01A:440"
 msgid "You will lead an attack to take a Consortium refinery off-line,"
-msgstr ""
+msgstr "你將帶頭突襲，讓經濟聯盟的一座精煉廠徹底停擺，"
 
 #. FLICS/01A.TXT frame 500 (7/14)
 msgctxt "movie 01A:500"
 msgid "Permanently!"
-msgstr ""
+msgstr "永絕後患！"
 
 #. FLICS/01A.TXT frame 530 (8/14)
 msgctxt "movie 01A:530"
 msgid "An informant will provide you with a security card"
-msgstr ""
+msgstr "會有線人交給你一張安全門禁卡，"
 
 #. FLICS/01A.TXT frame 590 (9/14)
 msgctxt "movie 01A:590"
 msgid "that will allow you entrance into the facility."
-msgstr ""
+msgstr "讓你得以進入這座設施。"
 
 #. FLICS/01A.TXT frame 650 (10/14)
 msgctxt "movie 01A:650"
 msgid "Your main objective is the thermal coupler on level 4.  "
-msgstr ""
+msgstr "你的主要目標是第四層的熱能耦合器。"
 
 #. FLICS/01A.TXT frame 710 (11/14)
 msgctxt "movie 01A:710"
 msgid "Once you have placed the PAC, our extraction specialist "
-msgstr ""
+msgstr "安置好高爆炸藥包後，我們的撤離專家"
 
 #. FLICS/01A.TXT frame 770 (12/14)
 msgctxt "movie 01A:770"
 msgid "will give you the coordinates of the nearest teleport pad.  "
-msgstr ""
+msgstr "會傳給你最近傳送台的座標。"
 
 #. FLICS/01A.TXT frame 830 (13/14)
 msgctxt "movie 01A:830"
 msgid "Consult your DataLink if you have any further questions.  "
-msgstr ""
+msgstr "如果還有任何疑問，請查閱你的資料連結器。"
 
 #. FLICS/01A.TXT frame 890 (14/14)
 msgctxt "movie 01A:890"
 msgid "Good luck. Maxis, out."
-msgstr ""
+msgstr "祝你好運。麥克西斯結束通話。"
 
 #. FLICS/01B.TXT frame 0 (1/7)
 msgctxt "movie 01B:0"
 msgid "Here's a security card to get you past level three.  "
-msgstr ""
+msgstr "這張安全門禁卡能讓你通過第三層。"
 
 #. FLICS/01B.TXT frame 60 (2/7)
 msgctxt "movie 01B:60"
 msgid "Watch out on level four though, there are a lot of Mechs. "
-msgstr ""
+msgstr "不過第四層要小心，那裡有非常多機甲。"
 
 #. FLICS/01B.TXT frame 120 (3/7)
 msgctxt "movie 01B:120"
 msgid "Tell Central to find someone else to handle the meetings.  "
-msgstr ""
+msgstr "叫中央司令部另找別人來接頭吧。"
 
 #. FLICS/01B.TXT frame 195 (4/7)
 msgctxt "movie 01B:195"
 msgid "I'm jeopardizing my cover by being here.  "
-msgstr ""
+msgstr "我出現在這裡，臥底身分隨時會曝光。"
 
 #. FLICS/01B.TXT frame 250 (5/7)
 msgctxt "movie 01B:250"
 msgid "I'm just a scientist."
-msgstr ""
+msgstr "我只是個科學家而已。"
 
 #. FLICS/01B.TXT frame 280 (6/7)
 msgctxt "movie 01B:280"
 msgid "People are getting suspicious back at the lab."
-msgstr ""
+msgstr "實驗室裡已經有人開始起疑了。"
 
 #. FLICS/01B.TXT frame 340 (7/7)
 msgctxt "movie 01B:340"
 msgid "Hurry! The guards are coming!"
-msgstr ""
+msgstr "快走！警衛來了！"
 
 #. FLICS/01C.TXT frame 50 (1/6)
 msgctxt "movie 01C:50"
 msgid "Mission accomplished. Nice job, Tin Man!"
-msgstr ""
+msgstr "任務完成，幹得好啊，鐵皮人！"
 
 #. FLICS/01C.TXT frame 110 (2/6)
 msgctxt "movie 01C:110"
 msgid "I'm the Wizard, with your ticket out of here. "
-msgstr ""
+msgstr "我是「巫師」，帶你逃出生天的人。"
 
 #. FLICS/01C.TXT frame 170 (3/6)
 msgctxt "movie 01C:170"
 msgid "Fire up your servos and get to the teleport pad on level 4.  "
-msgstr ""
+msgstr "催滿你的伺服馬達，快趕去第四層的傳送台。"
 
 #. FLICS/01C.TXT frame 230 (4/6)
 msgctxt "movie 01C:230"
 msgid "I had to rewire transport grids for three whole Sectors. "
-msgstr ""
+msgstr "我可是重新接了整整三個轄區的傳輸線路，"
 
 #. FLICS/01C.TXT frame 290 (5/6)
 msgctxt "movie 01C:290"
 msgid "I can't guarantee if I'll be able to hold it for long."
-msgstr ""
+msgstr "不敢保證能撐得了多久。"
 
 #. FLICS/01C.TXT frame 350 (6/6)
 msgctxt "movie 01C:350"
 msgid "So you'd best be quick. Wizard, out."
-msgstr ""
+msgstr "所以動作最好快點。巫師結束通話。"
 
 #. FLICS/01D.TXT frame 50 (1/17)
 msgctxt "movie 01D:50"
 msgid "The Vigilance Program is a very risky proposition."
-msgstr ""
+msgstr "「警戒計畫」是個極高風險的提案，"
 
 #. FLICS/01D.TXT frame 110 (2/17)
 msgctxt "movie 01D:110"
 msgid "Even for something as admirable as "
-msgstr ""
+msgstr "就算它的立意再怎麼崇高，"
 
 #. FLICS/01D.TXT frame 170 (3/17)
 msgctxt "movie 01D:170"
 msgid "helping to rid us of the Resistance nuisance."
-msgstr ""
+msgstr "能幫我們剷除反抗軍這個眼中釘也一樣。"
 
 #. FLICS/01D.TXT frame 228 (4/17)
 msgctxt "movie 01D:228"
 msgid "Politics is a risky business, Senator Snell."
-msgstr ""
+msgstr "政治本來就是場豪賭，史奈爾參議員。"
 
 #. FLICS/01D.TXT frame 281 (5/17)
 msgctxt "movie 01D:281"
 msgid "You shouldn't be in it if you don't want to take chances."
-msgstr ""
+msgstr "不想冒險的話，你就不該踏進這一行。"
 
 #. FLICS/01D.TXT frame 370 (6/17)
 msgctxt "movie 01D:370"
 msgid "Besides, everything is already in place."
-msgstr ""
+msgstr "況且，一切都已經佈局妥當了。"
 
 #. FLICS/01D.TXT frame 441 (7/17)
 msgctxt "movie 01D:441"
 msgid "Once the public sees the significant... breakthroughs "
-msgstr ""
+msgstr "一旦大眾見識到這項重大……突破，"
 
 #. FLICS/01D.TXT frame 490 (8/17)
 msgctxt "movie 01D:490"
 msgid "that the Vigilance Program can provide, Mr. Chairman,"
-msgstr ""
+msgstr "見識到「警戒計畫」能帶來的成果，主席閣下，"
 
 #. FLICS/01D.TXT frame 530 (9/17)
 msgctxt "movie 01D:530"
 msgid "I'm certain that no one will object to keeping the, uh..."
-msgstr ""
+msgstr "我確信絕不會有人反對維持……呃……"
 
 #. FLICS/01D.TXT frame 580 (10/17)
 msgctxt "movie 01D:580"
 msgid "Status quo, Doctor? Exactly. "
-msgstr ""
+msgstr "維持現狀嗎，博士？正是如此。"
 
 #. FLICS/01D.TXT frame 661 (11/17)
 msgctxt "movie 01D:661"
 msgid "And once the Resistance has been crushed, who would not "
-msgstr ""
+msgstr "等反抗軍被徹底剿滅後，還有誰會不投票給"
 
 #. FLICS/01D.TXT frame 715 (12/17)
 msgctxt "movie 01D:715"
 msgid "vote for the visionary leaders who brought world peace?"
-msgstr ""
+msgstr "締造世界和平、高瞻遠矚的領袖呢？"
 
 #. FLICS/01D.TXT frame 841 (13/17)
 msgctxt "movie 01D:841"
 msgid "Make sure that the other Senators approve the funding, "
-msgstr ""
+msgstr "只要確保其他參議員通過這筆預算，"
 
 #. FLICS/01D.TXT frame 910 (14/17)
 msgctxt "movie 01D:910"
 msgid "and I'll see that Vigilance's first use targets "
-msgstr ""
+msgstr "我保證「警戒」首次啟動時，目標會優先解決"
 
 #. FLICS/01D.TXT frame 960 (15/17)
 msgctxt "movie 01D:960"
 msgid "your concerns."
-msgstr ""
+msgstr "你的心頭大患。"
 
 #. FLICS/01D.TXT frame 1000 (16/17)
 msgctxt "movie 01D:1000"
 msgid "Providing, of course, that Doctor Hoffman's experiments "
-msgstr ""
+msgstr "當然，前提是霍夫曼博士這次的實驗，"
 
 #. FLICS/01D.TXT frame 1095 (17/17)
 msgctxt "movie 01D:1095"
 msgid "prove more successful than some of his others..."
-msgstr ""
+msgstr "能比他過去那些實驗成功一點……"
 
 #. FLICS/01E.TXT frame 100 (1/5)
 msgctxt "movie 01E:100"
 msgid "The Resistance firebombed an Allotment Center in Sector A-17."
-msgstr ""
+msgstr "反抗軍縱火襲擊了 A-17 區的一座物資配給中心。"
 
 #. FLICS/01E.TXT frame 180 (2/5)
 msgctxt "movie 01E:180"
 msgid "Thousands of innocent Citizens will have no food for weeks.  "
-msgstr ""
+msgstr "數千名無辜公民未來數週將面臨斷糧危機。"
 
 #. FLICS/01E.TXT frame 260 (3/5)
 msgctxt "movie 01E:260"
 msgid "Firefighters are struggling to put out the blaze."
-msgstr ""
+msgstr "消防人員目前正全力撲滅火勢。"
 
 #. FLICS/01E.TXT frame 340 (4/5)
 msgctxt "movie 01E:340"
 msgid "There has been no word yet on the number of casualties. "
-msgstr ""
+msgstr "確切傷亡人數目前尚未公布。"
 
 #. FLICS/01E.TXT frame 400 (5/5)
 msgctxt "movie 01E:400"
 msgid "Officials speculate that several hundred were killed in the attack."
-msgstr ""
+msgstr "官方推測這場攻擊已造成數百人罹難。"

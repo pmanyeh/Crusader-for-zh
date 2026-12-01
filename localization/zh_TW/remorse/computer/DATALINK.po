@@ -12,194 +12,194 @@ msgstr ""
 #. DATALINK (04D4:0022)
 msgctxt "datalink"
 msgid "MISSION OBJECTIVES:^*"
-msgstr ""
+msgstr "任務目標：^*"
 
 #. DATALINK (04D4:00C3)
 msgctxt "datalink"
 msgid "^)Gain keycard from rebel informant."
-msgstr ""
+msgstr "^• 向反抗軍線人取得安全門禁卡。"
 
 #. DATALINK (04D4:0100)
 msgctxt "datalink"
 msgid "^)Locate Thermal Coupler on level four and destroy objective with BlastPac."
-msgstr ""
+msgstr "^• 找出第 4 層的熱能耦合器，並使用高爆炸藥包摧毀目標。"
 
 #. DATALINK (04D4:016E)
 msgctxt "datalink"
 msgid "^)Locate telepad on fourth level and return to rebel base."
-msgstr ""
+msgstr "^• 找出第 4 層的傳送台並返回反抗軍基地。"
 
 #. DATALINK (04D4:01ED)
 msgctxt "datalink"
 msgid "^)PFC. Andrews to confirm coordinates before teleportation into prison area."
-msgstr ""
+msgstr "^• 傳送進入監獄區域前，由安德魯斯一等兵確認座標。"
 
 #. DATALINK (04D4:0258)
 msgctxt "datalink"
 msgid "^)Locate and free rebel soldiers. ^Prisoners rumored to be held for experimentation in Dr. Hoffman's lab."
-msgstr ""
+msgstr "^• 找出並解救反抗軍士兵。^據聞俘虜正被囚禁在霍夫曼博士的實驗室中作為實驗品。"
 
 #. DATALINK (04D4:02F4)
 msgctxt "datalink"
 msgid "^)Locate telepad on prison level and return to rebel base."
-msgstr ""
+msgstr "^• 找出監獄樓層的傳送台並返回反抗軍基地。"
 
 #. DATALINK (04D4:03A3)
 msgctxt "datalink"
 msgid "^)PFC. Cardova to confirm coordinates before teleportation into industrial complex."
-msgstr ""
+msgstr "^• 傳送進入工業園區前，由卡多瓦一等兵確認座標。"
 
 #. DATALINK (04D4:040F)
 msgctxt "datalink"
 msgid "^)Locate PHIR computer and download latest prototypes' plans."
-msgstr ""
+msgstr "^• 找出 PHIR 電腦並下載最新原型機的藍圖。"
 
 #. DATALINK (04D4:046F)
 msgctxt "datalink"
 msgid "^)Locate telepad on level 1 and return to rebel base."
-msgstr ""
+msgstr "^• 找出第 1 層的傳送台並返回反抗軍基地。"
 
 #. DATALINK (04D4:0518)
 msgctxt "datalink"
 msgid "^)PFC. Andrews to bring down defense screens before objective can be reached."
-msgstr ""
+msgstr "^• 由安德魯斯一等兵關閉防禦護盾，以利接近任務目標。"
 
 #. DATALINK (04D4:057E)
 msgctxt "datalink"
 msgid "^)Locate SORC computer on level 3 and destroy it with a BlastPac."
-msgstr ""
+msgstr "^• 找出第 3 層的 SORC 電腦，並使用高爆炸藥包加以摧毀。"
 
 #. DATALINK (04D4:05E2)
 msgctxt "datalink"
 msgid "^)Locate telepad on level 4 and return to rebel base."
-msgstr ""
+msgstr "^• 找出第 4 層的傳送台並返回反抗軍基地。"
 
 #. DATALINK (04D4:06C9)
 msgctxt "datalink"
 msgid "^)Locate MELF computer in Science Wing, level 5 and download Cypher chip plans."
-msgstr ""
+msgstr "^• 找出科學翼區第 5 層的 MELF 電腦並下載加密晶片藍圖。"
 
 #. DATALINK (04D4:073B)
 msgctxt "datalink"
 msgid "^)Locate telepad in Science Wing, level 4 and return to rebel base."
-msgstr ""
+msgstr "^• 找出科學翼區第 4 層的傳送台並返回反抗軍基地。"
 
 #. DATALINK (04D4:07F2)
 msgctxt "datalink"
 msgid "^)Sgt. Brooks to confirm teleportation coordinates into government complex."
-msgstr ""
+msgstr "^• 由布魯克斯中士確認進入政府建築群的傳送座標。"
 
 #. DATALINK (04D4:0859)
 msgctxt "datalink"
 msgid "^)Locate office of Senator Everett Snell on level 2.Transport the senator back to Central for questioning."
-msgstr ""
+msgstr "^• 找出第 2 層艾弗雷特・史奈爾參議員的辦公室，將參議員押送回中央司令部審訊。"
 
 #. DATALINK (04D4:08EE)
 msgctxt "datalink"
 msgid "^)Return to rebel base."
-msgstr ""
+msgstr "^• 返回反抗軍基地。"
 
 #. DATALINK (04D4:097C)
 msgctxt "datalink"
 msgid "^)Locate EEOD nerve gas containment unit on level 7.Destroy objective with FusionPac."
-msgstr ""
+msgstr "^• 找出第 7 層的 EEOD 神經毒氣儲存槽，並使用核融合炸藥包摧毀目標。"
 
 #. DATALINK (04D4:09F1)
 msgctxt "datalink"
 msgid "^)Locate teleporter on level 7 and return to rebel base."
-msgstr ""
+msgstr "^• 找出第 7 層的傳送台並返回反抗軍基地。"
 
 #. DATALINK (04D4:0A9D)
 msgctxt "datalink"
 msgid "^)Liberate Professor Willmar from WEC prison."
-msgstr ""
+msgstr "^• 從 WEC 監獄中營救威爾瑪教授。"
 
 #. DATALINK (04D4:0ADB)
 msgctxt "datalink"
 msgid "^)Locate teleporter on level 3 and return to rebel base."
-msgstr ""
+msgstr "^• 找出第 3 層的傳送台並返回反抗軍基地。"
 
 #. DATALINK (04D4:0B87)
 msgctxt "datalink"
 msgid "^)Infiltrate governement complex and spy on congressional meeting."
-msgstr ""
+msgstr "^• 潛入政府建築群，暗中監聽國會會議。"
 
 #. DATALINK (04D4:0BE1)
 msgctxt "datalink"
 msgid "^)Return to your original telepad for extraction back to rebel base."
-msgstr ""
+msgstr "^• 返回原來的傳送台撤離並回到反抗軍基地。"
 
 #. DATALINK (04D4:0C9A)
 msgctxt "datalink"
 msgid "^)Locate plans for new experimental weapon in Dr. Hoffman's lab."
-msgstr ""
+msgstr "^• 在霍夫曼博士的實驗室中找出新型實驗武器的藍圖。"
 
 #. DATALINK (04D4:0CF5)
 msgctxt "datalink"
 msgid "^)Destroy as many of the experimental Silencer prototypes as possible.^Locate telepad on level 3 to return to rebel base."
-msgstr ""
+msgstr "^• 盡可能摧毀所有實驗型靜默者原型體。^找出第 3 層的傳送台並返回反抗軍基地。"
 
 #. DATALINK (04D4:0DEC)
 msgctxt "datalink"
 msgid "^)PFC. Cardova to bring down teleport defense screens."
-msgstr ""
+msgstr "^• 由卡多瓦一等兵關閉傳送防禦護盾。"
 
 #. DATALINK (04D4:0E3B)
 msgctxt "datalink"
 msgid "^)Locate OPTS computer and download plans to the Vigilance Platform."
-msgstr ""
+msgstr "^• 找出 OPTS 電腦並下載警戒號軌道平台的設計圖。"
 
 #. DATALINK (04D4:0E97)
 msgctxt "datalink"
 msgid "^)Locate teleporter on level 4 and return to rebel base."
-msgstr ""
+msgstr "^• 找出第 4 層的傳送台並返回反抗軍基地。"
 
 #. DATALINK (04D4:0F45)
 msgctxt "datalink"
 msgid "^)Locate OPC computer and upload new targeting coordinates. "
-msgstr ""
+msgstr "^• 找出 OPC 電腦並上傳新的瞄準座標。"
 
 #. DATALINK (04D4:1046)
 msgctxt "datalink"
 msgid "^)Rescue Col. Ely from WEC prison."
-msgstr ""
+msgstr "^• 從 WEC 監獄中營救伊萊上校。"
 
 #. DATALINK (04D4:1079)
 msgctxt "datalink"
 msgid "^)Locate teleporter and return to rebel base."
-msgstr ""
+msgstr "^• 找出傳送台並返回反抗軍基地。"
 
 #. DATALINK (04D4:1110)
 msgctxt "datalink"
 msgid "^)Locate shuttle to Vigilance Platform."
-msgstr ""
+msgstr "^• 找出前往警戒號軌道平台的接駁艇。"
 
 #. DATALINK (04D4:1110)
 msgctxt "datalink"
 msgid "^)Await troop transfer."
-msgstr ""
+msgstr "^• 等待部隊集結調遣。"
 
 #. DATALINK (04D4:1110)
 msgctxt "datalink"
 msgid "^)Lead hit squad to Vigilance Platform."
-msgstr ""
+msgstr "^• 率領突擊小隊前往警戒號軌道平台。"
 
 #. DATALINK (04D4:1186)
 msgctxt "datalink"
 msgid "^)Take shuttle to Vigilance Platform."
-msgstr ""
+msgstr "^• 搭乘接駁艇前往警戒號軌道平台。"
 
 #. DATALINK (04D4:1221)
 msgctxt "datalink"
 msgid "^)Locate and deactivate SATARG system, then destroy weapon control system."
-msgstr ""
+msgstr "^• 找出並停用 SATARG 衛星瞄準系統，隨後摧毀武器控制系統。"
 
 #. DATALINK (04D4:12C2)
 msgctxt "datalink"
 msgid "^)Locate and destroy Lithium Power Core with BlastPac."
-msgstr ""
+msgstr "^• 找出並使用高爆炸藥包摧毀鋰能核心。"
 
 #. DATALINK (04D4:1310)
 msgctxt "datalink"
 msgid "^)Locate escape pod on level 10 and escape Vigilance Platform."
-msgstr ""
+msgstr "^• 找出第 10 層的逃生艙並逃離警戒號軌道平台。"

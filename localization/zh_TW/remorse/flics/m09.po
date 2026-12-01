@@ -12,269 +12,269 @@ msgstr ""
 #. FLICS/09A.TXT frame 0 (1/6)
 msgctxt "movie 09A:0"
 msgid "Professor Willmar's death was tragic,"
-msgstr ""
+msgstr "威爾瑪教授的死真是場悲劇，"
 
 #. FLICS/09A.TXT frame 60 (2/6)
 msgctxt "movie 09A:60"
 msgid "a poor death for someone who was such an asset to our cause."
-msgstr ""
+msgstr "對我們大業如此重要的人才，竟落得這般下場。"
 
 #. FLICS/09A.TXT frame 130 (3/6)
 msgctxt "movie 09A:130"
 msgid "Reaves swears that Consortium Operatives pulled the signal"
-msgstr ""
+msgstr "里夫斯發誓是經濟聯盟特工半途截走了訊號，"
 
 #. FLICS/09A.TXT frame 180 (4/6)
 msgctxt "movie 09A:180"
 msgid "from him, but it could have been a well-planned accident."
-msgstr ""
+msgstr "但這也可能是場精心策劃的「意外」。"
 
 #. FLICS/09A.TXT frame 280 (5/6)
 msgctxt "movie 09A:280"
 msgid "Ely has ordered complete diagnostics on the equipment."
-msgstr ""
+msgstr "伊萊已下令對所有設備進行全面診斷。"
 
 #. FLICS/09A.TXT frame 340 (6/6)
 msgctxt "movie 09A:340"
 msgid "We don't need any more problems like this in the future."
-msgstr ""
+msgstr "今後我們絕對承受不起再出這種差錯了。"
 
 #. FLICS/09B.TXT frame 0 (1/4)
 msgctxt "movie 09B:0"
 msgid "Another convenient accident?"
-msgstr ""
+msgstr "又是一場「恰到好處」的意外？"
 
 #. FLICS/09B.TXT frame 60 (2/4)
 msgctxt "movie 09B:60"
 msgid "Did you reset the filter after Wizard started the beam?  "
-msgstr ""
+msgstr "巫師啟動光束後，你是不是動過濾波器？"
 
 #. FLICS/09B.TXT frame 120 (3/4)
 msgctxt "movie 09B:120"
 msgid "Next mission I draw with you "
-msgstr ""
+msgstr "下次任務要是再輪到我跟你搭檔，"
 
 #. FLICS/09B.TXT frame 180 (4/4)
 msgctxt "movie 09B:180"
 msgid "I'm gonna make damn sure you teleport out first."
-msgstr ""
+msgstr "我絕對要盯著你第一個傳送出去。"
 
 #. FLICS/09C.TXT frame 0 (1/6)
 msgctxt "movie 09C:0"
 msgid "I can't figure it out. I slid through their access gates.  "
-msgstr ""
+msgstr "我實在想不通。我順利溜過了他們的存取閘門，"
 
 #. FLICS/09C.TXT frame 60 (2/6)
 msgctxt "movie 09C:60"
 msgid "Rerouted to the classified hub, signal was good."
-msgstr ""
+msgstr "重新導向機密中樞時，訊號也都好好的。"
 
 #. FLICS/09C.TXT frame 120 (3/6)
 msgctxt "movie 09C:120"
 msgid "Then suddenly it... wasn't there."
-msgstr ""
+msgstr "結果突然間，訊號就……憑空消失了。"
 
 #. FLICS/09C.TXT frame 160 (4/6)
 msgctxt "movie 09C:160"
 msgid "Diagnostics showed his pattern in the buffer clean."
-msgstr ""
+msgstr "診斷顯示他的資料波形在緩衝區裡完全正常。"
 
 #. FLICS/09C.TXT frame 220 (5/6)
 msgctxt "movie 09C:220"
 msgid "The Colonel wants another grid-out diagnostic, but..."
-msgstr ""
+msgstr "上校要我再做一次全網斷線診斷，可是……"
 
 #. FLICS/09C.TXT frame 280 (6/6)
 msgctxt "movie 09C:280"
 msgid "I'm telling you... it didn't happen on my end."
-msgstr ""
+msgstr "我跟你保證……問題絕對不是出在我這邊。"
 
 #. FLICS/09D.TXT frame 0 (1/10)
 msgctxt "movie 09D:0"
 msgid "According to one of our operatives, Draygan has arranged"
-msgstr ""
+msgstr "據我方一名特工回報，德雷根今晚安排了一場"
 
 #. FLICS/09D.TXT frame 60 (2/10)
 msgctxt "movie 09D:60"
 msgid "a private meeting with a group of his key Senators tonight."
-msgstr ""
+msgstr "與幾名核心參議員的秘密會議。"
 
 #. FLICS/09D.TXT frame 120 (3/10)
 msgctxt "movie 09D:120"
 msgid "Central believes that they discuss the new WEC super weapon."
-msgstr ""
+msgstr "中央司令部研判他們會討論 WEC 的新型超級武器。"
 
 #. FLICS/09D.TXT frame 180 (4/10)
 msgctxt "movie 09D:180"
 msgid "You are to infiltrate the complex where this meeting is to "
-msgstr ""
+msgstr "你的任務是潛入這場會議的舉行地點，"
 
 #. FLICS/09D.TXT frame 240 (5/10)
 msgctxt "movie 09D:240"
 msgid "take place and listen in on their meeting."
-msgstr ""
+msgstr "暗中竊聽他們的談話內容。"
 
 #. FLICS/09D.TXT frame 300 (6/10)
 msgctxt "movie 09D:300"
 msgid "Remember, Captain, this is strictly an espionage mission."
-msgstr ""
+msgstr "記住，上尉，這是一場純粹的情報潛入任務。"
 
 #. FLICS/09D.TXT frame 360 (7/10)
 msgctxt "movie 09D:360"
 msgid "If any alarms are raised, we may have to abort the mission."
-msgstr ""
+msgstr "一旦觸發任何警報，我們可能就得中止任務。"
 
 #. FLICS/09D.TXT frame 420 (8/10)
 msgctxt "movie 09D:420"
 msgid "Reaves will arrange your extraction after their meeting."
-msgstr ""
+msgstr "會議結束後，里夫斯會安排你撤離。"
 
 #. FLICS/09D.TXT frame 480 (9/10)
 msgctxt "movie 09D:480"
 msgid "If you have any further questions, consult your DataLink."
-msgstr ""
+msgstr "若有任何其他疑問，請查閱你的資料連結器。"
 
 #. FLICS/09D.TXT frame 540 (10/10)
 msgctxt "movie 09D:540"
 msgid "Good luck, Captain."
-msgstr ""
+msgstr "祝你好運，上尉。"
 
 #. FLICS/09E.TXT frame 90 (1/18)
 msgctxt "movie 09E:90"
 msgid "Good evening, Senators. Things are progressing faster "
-msgstr ""
+msgstr "晚安，各位參議員。目前進展比我預期更快，"
 
 #. FLICS/09E.TXT frame 150 (2/18)
 msgctxt "movie 09E:150"
 msgid "than I thought with the offensive potential of the "
-msgstr ""
+msgstr "尤其是關於進攻威力的部分——"
 
 #. FLICS/09E.TXT frame 210 (3/18)
 msgctxt "movie 09E:210"
 msgid "Vigilance Platform. It should be fully operational "
-msgstr ""
+msgstr "警戒號軌道平台應該很快就會全面啟用，"
 
 #. FLICS/09E.TXT frame 270 (4/18)
 msgctxt "movie 09E:270"
 msgid "within days. But before that happens, "
-msgstr ""
+msgstr "不出幾天就行。但在那之前，"
 
 #. FLICS/09E.TXT frame 330 (5/18)
 msgctxt "movie 09E:330"
 msgid "I need a list of cities in your districts that aid "
-msgstr ""
+msgstr "我需要一份你們各選區內，所有資助"
 
 #. FLICS/09E.TXT frame 390 (6/18)
 msgctxt "movie 09E:390"
 msgid "the Resistance. Petra's fate during our "
-msgstr ""
+msgstr "反抗軍的城市名單。佩特拉在我們初次"
 
 #. FLICS/09E.TXT frame 450 (7/18)
 msgctxt "movie 09E:450"
 msgid "initial field test will make them capitulate quickly."
-msgstr ""
+msgstr "實戰測試中的下場，會讓他們迅速屈服。"
 
 #. FLICS/09E.TXT frame 540 (8/18)
 msgctxt "movie 09E:540"
 msgid "In return for your support on this venture, "
-msgstr ""
+msgstr "作為各位支持這項計畫的回報，"
 
 #. FLICS/09E.TXT frame 600 (9/18)
 msgctxt "movie 09E:600"
 msgid "each of you may also designate "
-msgstr ""
+msgstr "你們每個人都可以額外指定"
 
 #. FLICS/09E.TXT frame 660 (10/18)
 msgctxt "movie 09E:660"
 msgid "a political target for the satellites.  "
-msgstr ""
+msgstr "一個讓衛星清除的政敵目標。"
 
 #. FLICS/09E.TXT frame 720 (11/18)
 msgctxt "movie 09E:720"
 msgid "As the world awaits the fate of the cities on your list, "
-msgstr ""
+msgstr "當全世界正焦急關注名單上城市的命運時，"
 
 #. FLICS/09E.TXT frame 780 (12/18)
 msgctxt "movie 09E:780"
 msgid "your rivals shall be eliminated as they leave their homes."
-msgstr ""
+msgstr "你們的政敵一踏出家門，就會人間蒸發。"
 
 #. FLICS/09E.TXT frame 880 (13/18)
 msgctxt "movie 09E:880"
 msgid "Not only will the Platform make our constituents "
-msgstr ""
+msgstr "這座軌道平台不僅能讓選民們"
 
 #. FLICS/09E.TXT frame 940 (14/18)
 msgctxt "movie 09E:940"
 msgid "cooperate, it will also secure our rightful  "
-msgstr ""
+msgstr "乖乖聽話，更能鞏固我們在"
 
 #. FLICS/09E.TXT frame 1000 (15/18)
 msgctxt "movie 09E:1000"
 msgid "position within the new order.  "
-msgstr ""
+msgstr "新秩序中應有的崇高地位。"
 
 #. FLICS/09E.TXT frame 1060 (16/18)
 msgctxt "movie 09E:1060"
 msgid "The world will remember you all as visionaries "
-msgstr ""
+msgstr "世人將銘記各位是充滿遠見的先驅，"
 
 #. FLICS/09E.TXT frame 1120 (17/18)
 msgctxt "movie 09E:1120"
 msgid "leading the way to peace and stability. I salute you, "
-msgstr ""
+msgstr "引領世界邁向和平與穩定。我向各位致敬，"
 
 #. FLICS/09E.TXT frame 1180 (18/18)
 msgctxt "movie 09E:1180"
 msgid "the backbone of the Consortium. Draygan, out."
-msgstr ""
+msgstr "經濟聯盟的中流砥柱。德雷根，通話結束。"
 
 #. FLICS/09F.TXT frame 60 (1/5)
 msgctxt "movie 09F:60"
 msgid "Time to go, Tin Man."
-msgstr ""
+msgstr "該撤了，鐵皮人。"
 
 #. FLICS/09F.TXT frame 110 (2/5)
 msgctxt "movie 09F:110"
 msgid "Teleport link still established to insertion pad."
-msgstr ""
+msgstr "潛入傳送台的連線依然暢通。"
 
 #. FLICS/09F.TXT frame 170 (3/5)
 msgctxt "movie 09F:170"
 msgid "In fact, it's almost too quiet."
-msgstr ""
+msgstr "說真的，安靜得有點反常。"
 
 #. FLICS/09F.TXT frame 220 (4/5)
 msgctxt "movie 09F:220"
 msgid "Not a sniffer on the grid anywhere."
-msgstr ""
+msgstr "整個電網上連一個追蹤員都沒看到。"
 
 #. FLICS/09F.TXT frame 280 (5/5)
 msgctxt "movie 09F:280"
 msgid "I think you'd better jump while you can. Wizard, out."
-msgstr ""
+msgstr "我看你還是趁現在趕快傳走吧。巫師，完畢。"
 
 #. FLICS/09G.TXT frame 100 (1/5)
 msgctxt "movie 09G:100"
 msgid "In an unprecedented move, today heavily-armed rebel factions"
-msgstr ""
+msgstr "今日發生史無前例的事件，重武裝叛軍勢力"
 
 #. FLICS/09G.TXT frame 160 (2/5)
 msgctxt "movie 09G:160"
 msgid "wrested Kiev from Consortium forces after a bloody,"
-msgstr ""
+msgstr "從經濟聯盟部隊手中奪下了基輔，經過一番血腥的"
 
 #. FLICS/09G.TXT frame 220 (3/5)
 msgctxt "movie 09G:220"
 msgid "Six-hour battle. The Senate responded by immediately drafting "
-msgstr ""
+msgstr "六小時激戰。參議院隨即緊急起草提案，"
 
 #. FLICS/09G.TXT frame 280 (4/5)
 msgctxt "movie 09G:280"
 msgid "a proposal to increase military spending in order to be able "
-msgstr ""
+msgstr "提議增加國防預算，以便有足夠軍力"
 
 #. FLICS/09G.TXT frame 340 (5/5)
 msgctxt "movie 09G:340"
 msgid "to adequately deal with the Resistance threat. Back to Josh."
-msgstr ""
+msgstr "妥善應對反抗軍威脅。交回給喬許。"

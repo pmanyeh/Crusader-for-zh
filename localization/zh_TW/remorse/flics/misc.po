@@ -12,129 +12,129 @@ msgstr ""
 #. FLICS/H01.TXT frame 0 (1/1)
 msgctxt "movie H01:0"
 msgid "Rebel headquarters, Echo Sector."
-msgstr ""
+msgstr "反抗軍總部，回音分區。"
 
 #. FLICS/O01.TXT frame 600 (1/10)
 msgctxt "movie O01:600"
 msgid "Congratulations traitor. You have unraveled my plans"
-msgstr ""
+msgstr "恭喜你，叛徒。你徹底瓦解了我"
 
 #. FLICS/O01.TXT frame 670 (2/10)
 msgctxt "movie O01:670"
 msgid "to crush the Resistance ... for now. I shall be"
-msgstr ""
+msgstr "碾碎反抗軍的計畫……至少暫時如此。我將"
 
 #. FLICS/O01.TXT frame 730 (3/10)
 msgctxt "movie O01:730"
 msgid "forced to spend months in Senate hearings about Kiev's"
-msgstr ""
+msgstr "被迫花上好幾個月，出席參議院針對基輔"
 
 #. FLICS/O01.TXT frame 790 (4/10)
 msgctxt "movie O01:790"
 msgid "destruction, not to mention reinforcing the public's"
-msgstr ""
+msgstr "毀滅事件的聽證會，更別提還得鞏固"
 
 #. FLICS/O01.TXT frame 850 (5/10)
 msgctxt "movie O01:850"
 msgid "opinion of President Gauthier's actions in this matter."
-msgstr ""
+msgstr "公眾對高堤耶總統此事處置的看法。"
 
 #. FLICS/O01.TXT frame 920 (6/10)
 msgctxt "movie O01:920"
 msgid "So, as a way of expressing my gratitude for your"
-msgstr ""
+msgstr "所以，為了向你這番「及時效勞」"
 
 #. FLICS/O01.TXT frame 980 (7/10)
 msgctxt "movie O01:980"
 msgid "timely service, I shall allow you your small victory."
-msgstr ""
+msgstr "表達謝意，我姑且容許你享受這場小小的勝利。"
 
 #. FLICS/O01.TXT frame 1040 (8/10)
 msgctxt "movie O01:1040"
 msgid "But rest assured, Silencer, I shall not"
-msgstr ""
+msgstr "但你儘管放心，靜默者，我絕不會"
 
 #. FLICS/O01.TXT frame 1100 (9/10)
 msgctxt "movie O01:1100"
 msgid "forget about you ... and the world is a"
-msgstr ""
+msgstr "忘記你的……而這個世界實在太小，"
 
 #. FLICS/O01.TXT frame 1160 (10/10)
 msgctxt "movie O01:1160"
 msgid "small place to hide."
-msgstr ""
+msgstr "容不下你躲藏。"
 
 #. FLICS/T02.TXT frame 150 (1/13)
 msgctxt "movie T02:150"
 msgid "What good will that do?"
-msgstr ""
+msgstr "那有什麼用？"
 
 #. FLICS/T02.TXT frame 185 (2/13)
 msgctxt "movie T02:185"
 msgid "Oh, man! We shouldn't have let them go."
-msgstr ""
+msgstr "喔，天啊！我們真不該放他們走的。"
 
 #. FLICS/T02.TXT frame 235 (3/13)
 msgctxt "movie T02:235"
 msgid "Shut up, Vittek! They were civilians, not rebels.  "
-msgstr ""
+msgstr "閉嘴，維泰克！他們是平民，不是叛軍。"
 
 #. FLICS/T02.TXT frame 285 (4/13)
 msgctxt "movie T02:285"
 msgid "You keep makin' noise and Command will nail us."
-msgstr ""
+msgstr "你再繼續嚷嚷，指揮部就會釘死我們。"
 
 #. FLICS/T02.TXT frame 335 (5/13)
 msgctxt "movie T02:335"
 msgid "Command ordered the vetron unit to take out our team!"
-msgstr ""
+msgstr "指揮部下令維特隆機甲部隊幹掉我們小隊了！"
 
 #. FLICS/T02.TXT frame 385 (6/13)
 msgctxt "movie T02:385"
 msgid "Friendly fire. They just stepped into the wrong line."
-msgstr ""
+msgstr "那是誤擊。他們只是剛好站錯了位置。"
 
 #. FLICS/T02.TXT frame 435 (7/13)
 msgctxt "movie T02:435"
 msgid "Friendly fire! Command tried to kill us for letting them go. "
-msgstr ""
+msgstr "誤擊？！指揮部是因為我們放人走才想滅口。"
 
 #. FLICS/T02.TXT frame 485 (8/13)
 msgctxt "movie T02:485"
 msgid "Oh man, we've done it now. We'll be fragged for sure!"
-msgstr ""
+msgstr "慘了，這下徹底完了。我們死定了！"
 
 #. FLICS/T02.TXT frame 535 (9/13)
 msgctxt "movie T02:535"
 msgid "Quiet! Nobody's going down! Just keep your motion ..."
-msgstr ""
+msgstr "安靜！誰都不會死！只要你繼續移動……"
 
 #. FLICS/T02.TXT frame 585 (10/13)
 msgctxt "movie T02:585"
 msgid "We can't go home! You heard what happened to Owens when..."
-msgstr ""
+msgstr "我們回不去了！你聽過歐文斯那時的下場……"
 
 #. FLICS/T02.TXT frame 635 (11/13)
 msgctxt "movie T02:635"
 msgid "Yes we can! All right. We didn't find any rebels, "
-msgstr ""
+msgstr "我們回得去！聽好，我們根本沒發現任何叛軍，"
 
 #. FLICS/T02.TXT frame 685 (12/13)
 msgctxt "movie T02:685"
 msgid "so we couldn't have let them go, right?"
-msgstr ""
+msgstr "所以也就不可能放他們走，對吧？"
 
 #. FLICS/T02.TXT frame 715 (13/13)
 msgctxt "movie T02:715"
 msgid "I got a bad feeling about this."
-msgstr ""
+msgstr "我有股很不祥的預感。"
 
 #. FLICS/Z01.TXT frame 0 (1/1)
 msgctxt "movie Z01:0"
 msgid "Hello, Captain. Would you care to join me for a drink?"
-msgstr ""
+msgstr "你好，上尉。賞臉陪我喝一杯嗎？"
 
 #. FLICS/Z02.TXT frame 0 (1/1)
 msgctxt "movie Z02:0"
 msgid "So, Tin Man. How was your day?"
-msgstr ""
+msgstr "怎麼樣，鐵皮人，今天過得還好嗎？"

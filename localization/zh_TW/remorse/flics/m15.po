@@ -12,264 +12,264 @@ msgstr ""
 #. FLICS/15A.TXT frame 20 (1/23)
 msgctxt "movie 15A:20"
 msgid "I don't understand, Major, how an officer of your caliber "
-msgstr ""
+msgstr "我真不明白，少校，像妳這樣身手的軍官，"
 
 #. FLICS/15A.TXT frame 80 (2/23)
 msgctxt "movie 15A:80"
 msgid "has consistently failed to eliminate this traitor."
-msgstr ""
+msgstr "怎麼會一再失手，連個叛徒都除不掉。"
 
 #. FLICS/15A.TXT frame 140 (3/23)
 msgctxt "movie 15A:140"
 msgid "With all the firepower of the Consortium at your disposal,"
-msgstr ""
+msgstr "經濟聯盟所有的火力都任憑妳調遣，"
 
 #. FLICS/15A.TXT frame 200 (4/23)
 msgctxt "movie 15A:200"
 msgid "it is hard to give credit to the reports that this... "
-msgstr ""
+msgstr "實在讓人很難相信報告上說的，這個……"
 
 #. FLICS/15A.TXT frame 260 (5/23)
 msgctxt "movie 15A:260"
 msgid "rogue Silencer is, even now, aboard the Vigilance Platform."
-msgstr ""
+msgstr "叛逃的靜默者此刻竟然就在警戒號軌道平台上。"
 
 #. FLICS/15A.TXT frame 320 (6/23)
 msgctxt "movie 15A:320"
 msgid "However, given the state of the"
-msgstr ""
+msgstr "不過，看看太空梭發射台的"
 
 #. FLICS/15A.TXT frame 380 (7/23)
 msgctxt "movie 15A:380"
 msgid "shuttle launch pad, I must concede that it is true."
-msgstr ""
+msgstr "慘狀，我也不得不承認確有其事。"
 
 #. FLICS/15A.TXT frame 440 (8/23)
 msgctxt "movie 15A:440"
 msgid "I'm finding it exceedingly hard to "
-msgstr ""
+msgstr "我覺得越來越難以"
 
 #. FLICS/15A.TXT frame 500 (9/23)
 msgctxt "movie 15A:500"
 msgid "justify to the Appropriations Committee the money "
-msgstr ""
+msgstr "向撥款委員會交代我們在妳身上"
 
 #. FLICS/15A.TXT frame 560 (10/23)
 msgctxt "movie 15A:560"
 msgid "we have spent on you, Major. I fear the President "
-msgstr ""
+msgstr "花的這筆大錢了，少校。恐怕總統"
 
 #. FLICS/15A.TXT frame 620 (11/23)
 msgctxt "movie 15A:620"
 msgid "is beginning to think that you were an ..."
-msgstr ""
+msgstr "也開始覺得，投資妳是一筆……"
 
 #. FLICS/15A.TXT frame 680 (12/23)
 msgctxt "movie 15A:680"
 msgid "unwise investment. "
-msgstr ""
+msgstr "不明智的投資。"
 
 #. FLICS/15A.TXT frame 740 (13/23)
 msgctxt "movie 15A:740"
 msgid "However, if you are able to secure the Platform "
-msgstr ""
+msgstr "不過，如果妳能替軌道平台排除"
 
 #. FLICS/15A.TXT frame 800 (14/23)
 msgctxt "movie 15A:800"
 msgid "from this threat, I should have little trouble insuring "
-msgstr ""
+msgstr "這項威脅，我應該就能輕易確保"
 
 #. FLICS/15A.TXT frame 860 (15/23)
 msgctxt "movie 15A:860"
 msgid "that no one seeks to liquidate any investments...  "
-msgstr ""
+msgstr "沒有人會想把這筆投資……"
 
 #. FLICS/15A.TXT frame 940 (16/23)
 msgctxt "movie 15A:940"
 msgid "prematurely."
-msgstr ""
+msgstr "提前清算掉。"
 
 #. FLICS/15A.TXT frame 980 (17/23)
 msgctxt "movie 15A:980"
 msgid "Do I make myself clear?"
-msgstr ""
+msgstr "我說得夠清楚了嗎？"
 
 #. FLICS/15A.TXT frame 1025 (18/23)
 msgctxt "movie 15A:1025"
 msgid "Crystal clear, Chairman Draygan. For the record, "
-msgstr ""
+msgstr "再清楚不過了，德雷根主席。鄭重聲明，"
 
 #. FLICS/15A.TXT frame 1085 (19/23)
 msgctxt "movie 15A:1085"
 msgid "I fully appreciate the patronage of the Consortium."
-msgstr ""
+msgstr "我非常感激經濟聯盟的提攜與資助。"
 
 #. FLICS/15A.TXT frame 1145 (20/23)
 msgctxt "movie 15A:1145"
 msgid "I can prove that it`s still economically feasible to "
-msgstr ""
+msgstr "我會證明，繼續支持您這筆投資"
 
 #. FLICS/15A.TXT frame 1205 (21/23)
 msgctxt "movie 15A:1205"
 msgid "support your investment. I shall not disappoint you "
-msgstr ""
+msgstr "依然極具經濟效益。我絕不會讓您"
 
 #. FLICS/15A.TXT frame 1265 (22/23)
 msgctxt "movie 15A:1265"
 msgid "a second time."
-msgstr ""
+msgstr "失望第二次。"
 
 #. FLICS/15A.TXT frame 1325 (23/23)
 msgctxt "movie 15A:1325"
 msgid "That's right, Major."
-msgstr ""
+msgstr "沒錯，少校。"
 
 #. FLICS/15B.TXT frame 50 (1/5)
 msgctxt "movie 15B:50"
 msgid "It is imperative that you make your way to the weapon "
-msgstr ""
+msgstr "你務必立刻趕往第七層的"
 
 #. FLICS/15B.TXT frame 110 (2/5)
 msgctxt "movie 15B:110"
 msgid "control system on level seven, Captain. The Consortium "
-msgstr ""
+msgstr "武器控制系統，上尉。經濟聯盟"
 
 #. FLICS/15B.TXT frame 170 (3/5)
 msgctxt "movie 15B:170"
 msgid "is commencing lock-on procedures for Kiev.  "
-msgstr ""
+msgstr "已經開始鎖定基輔的發射程序。"
 
 #. FLICS/15B.TXT frame 230 (4/5)
 msgctxt "movie 15B:230"
 msgid "Take out the control computers, thereby the satellites."
-msgstr ""
+msgstr "摧毀控制電腦，就能癱瘓整個衛星網。"
 
 #. FLICS/15B.TXT frame 290 (5/5)
 msgctxt "movie 15B:290"
 msgid "Time is of the essence.  Maxis, out."
-msgstr ""
+msgstr "十萬火急，分秒必爭。麥克西斯完畢。"
 
 #. FLICS/15C.TXT frame 60 (1/4)
 msgctxt "movie 15C:60"
 msgid "We miscalculated the Consortium's timetable, Captain."
-msgstr ""
+msgstr "我們誤判了經濟聯盟的時間表，上尉。"
 
 #. FLICS/15C.TXT frame 120 (2/4)
 msgctxt "movie 15C:120"
 msgid "Kiev... did not survive the Chairman's retribution.  "
-msgstr ""
+msgstr "基輔……沒能逃過主席的血腥報復。"
 
 #. FLICS/15C.TXT frame 200 (3/4)
 msgctxt "movie 15C:200"
 msgid "If our calculations are correct, you have little time"
-msgstr ""
+msgstr "如果我們的計算沒錯，在下一座城市遭殃前，"
 
 #. FLICS/15C.TXT frame 260 (4/4)
 msgctxt "movie 15C:260"
 msgid "to get there before we lose another city.  Maxis, out."
-msgstr ""
+msgstr "你剩下的時間不多了。麥克西斯完畢。"
 
 #. FLICS/15D.TXT frame 50 (1/11)
 msgctxt "movie 15D:50"
 msgid "Excellent work. We broke the Consortium stranglehold."
-msgstr ""
+msgstr "幹得好。我們打破了經濟聯盟的高壓鉗制。"
 
 #. FLICS/15D.TXT frame 110 (2/11)
 msgctxt "movie 15D:110"
 msgid "To insure that we bring their plans to a complete halt,"
-msgstr ""
+msgstr "為了徹底粉碎他們的計畫，"
 
 #. FLICS/15D.TXT frame 170 (3/11)
 msgctxt "movie 15D:170"
 msgid "you must destroy the entire Platform."
-msgstr ""
+msgstr "你必須摧毀整座軌道平台。"
 
 #. FLICS/15D.TXT frame 230 (4/11)
 msgctxt "movie 15D:230"
 msgid "According to our scientists, the weakest point is its"
-msgstr ""
+msgstr "根據我方科學家的分析，最脆弱的環節"
 
 #. FLICS/15D.TXT frame 290 (5/11)
 msgctxt "movie 15D:290"
 msgid "coolant system in the engineering section on level nine."
-msgstr ""
+msgstr "是第九層工程區的冷卻系統。"
 
 #. FLICS/15D.TXT frame 350 (6/11)
 msgctxt "movie 15D:350"
 msgid "With the coolant system damaged or destroyed, "
-msgstr ""
+msgstr "一旦冷卻系統受損或遭摧毀，"
 
 #. FLICS/15D.TXT frame 410 (7/11)
 msgctxt "movie 15D:410"
 msgid "the lithium power core will quickly go super-critical."
-msgstr ""
+msgstr "鋰能核心很快就會進入超臨界狀態。"
 
 #. FLICS/15D.TXT frame 470 (8/11)
 msgctxt "movie 15D:470"
 msgid "This will leave you only minutes to reach the life pods"
-msgstr ""
+msgstr "屆時你只剩幾分鐘能趕往第十二層的"
 
 #. FLICS/15D.TXT frame 530 (9/11)
 msgctxt "movie 15D:530"
 msgid "on level twelve. I wish there was another way to assure"
-msgstr ""
+msgstr "逃生艙。我真希望還有別的辦法能確保"
 
 #. FLICS/15D.TXT frame 590 (10/11)
 msgctxt "movie 15D:590"
 msgid "the Consortium's downfall, Captain. But there isn't.  "
-msgstr ""
+msgstr "經濟聯盟垮台，上尉。但別無他法。"
 
 #. FLICS/15D.TXT frame 650 (11/11)
 msgctxt "movie 15D:650"
 msgid "Good luck.  Maxis, out."
-msgstr ""
+msgstr "祝你好運。麥克西斯完畢。"
 
 #. FLICS/15E.TXT frame 50 (1/10)
 msgctxt "movie 15E:50"
 msgid "We just keep running into each other in strange places,"
-msgstr ""
+msgstr "我們還真愛在怪地方狹路相逢，"
 
 #. FLICS/15E.TXT frame 110 (2/10)
 msgctxt "movie 15E:110"
 msgid "don't we, Captain? You realize, that -- thanks to you --"
-msgstr ""
+msgstr "對吧，上尉？你該明白——拜你所賜——"
 
 #. FLICS/15E.TXT frame 170 (3/10)
 msgctxt "movie 15E:170"
 msgid "my future with the WEC and the Resistance is finished."
-msgstr ""
+msgstr "我在 WEC 和反抗軍的前途全都玩完了。"
 
 #. FLICS/15E.TXT frame 230 (4/10)
 msgctxt "movie 15E:230"
 msgid "However, I know of several out-of-the-way places"
-msgstr ""
+msgstr "不過，我知道幾個天高皇帝遠的地方，"
 
 #. FLICS/15E.TXT frame 290 (5/10)
 msgctxt "movie 15E:290"
 msgid "where a woman with money can live like a queen."
-msgstr ""
+msgstr "有錢的女人去那裡照樣能過得像女王一樣。"
 
 #. FLICS/15E.TXT frame 350 (6/10)
 msgctxt "movie 15E:350"
 msgid "And that's just exactly what I intend to do... "
-msgstr ""
+msgstr "而這正是我接下來的打算……"
 
 #. FLICS/15E.TXT frame 410 (7/10)
 msgctxt "movie 15E:410"
 msgid "after I get rid of you. There's just one "
-msgstr ""
+msgstr "等我先解決掉你再說。這裡只剩最後一具"
 
 #. FLICS/15E.TXT frame 470 (8/10)
 msgctxt "movie 15E:470"
 msgid "life pod left, Silencer, and I have "
-msgstr ""
+msgstr "逃生艙了，靜默者，而且"
 
 #. FLICS/15E.TXT frame 530 (9/10)
 msgctxt "movie 15E:530"
 msgid "the access card. So let's settle this, "
-msgstr ""
+msgstr "門禁卡在我手裡。我們就在這裡"
 
 #. FLICS/15E.TXT frame 590 (10/10)
 msgctxt "movie 15E:590"
 msgid "once and for all..."
-msgstr ""
+msgstr "做個徹底的了斷吧……"

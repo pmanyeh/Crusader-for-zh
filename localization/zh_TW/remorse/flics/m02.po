@@ -12,364 +12,364 @@ msgstr ""
 #. FLICS/02B.TXT frame 0 (1/11)
 msgctxt "movie 02B:0"
 msgid "I'm Colonel Ely, and this is my base."
-msgstr ""
+msgstr "我是伊萊上校，這裡是我的基地。"
 
 #. FLICS/02B.TXT frame 60 (2/11)
 msgctxt "movie 02B:60"
 msgid "Listen, Captain, I'm gonna level with you."
-msgstr ""
+msgstr "聽著，上尉，我就直說了吧。"
 
 #. FLICS/02B.TXT frame 120 (3/11)
 msgctxt "movie 02B:120"
 msgid "I don't like this arrangement any more than my troops do."
-msgstr ""
+msgstr "我跟我的部下一樣，完全不喜歡這個安排。"
 
 #. FLICS/02B.TXT frame 160 (4/11)
 msgctxt "movie 02B:160"
 msgid "They may not look like much, but they're a great team."
-msgstr ""
+msgstr "他們看起來或許不起眼，但卻是支頂尖隊伍。"
 
 #. FLICS/02B.TXT frame 220 (5/11)
 msgctxt "movie 02B:220"
 msgid "And, I won't accept anything that compromises my team.  "
-msgstr ""
+msgstr "我絕不容許任何事危及我的部下。"
 
 #. FLICS/02B.TXT frame 280 (6/11)
 msgctxt "movie 02B:280"
 msgid "Comprende?"
-msgstr ""
+msgstr "聽懂了嗎？"
 
 #. FLICS/02B.TXT frame 315 (7/11)
 msgctxt "movie 02B:315"
 msgid "You'll be quartered down the hall from here."
-msgstr ""
+msgstr "你的寢室就在走廊盡頭。"
 
 #. FLICS/02B.TXT frame 375 (8/11)
 msgctxt "movie 02B:375"
 msgid "It's not like what you're used to, "
-msgstr ""
+msgstr "條件肯定比不上你以前習慣的環境，"
 
 #. FLICS/02B.TXT frame 425 (9/11)
 msgctxt "movie 02B:425"
 msgid "but we have to make do with whatever we can get.  "
-msgstr ""
+msgstr "但我們有什麼就得湊合著用。"
 
 #. FLICS/02B.TXT frame 470 (10/11)
 msgctxt "movie 02B:470"
 msgid "Settle in quickly. We lost Philadelphia last night, "
-msgstr ""
+msgstr "快點安頓下來。我們昨晚丟了費城，"
 
 #. FLICS/02B.TXT frame 550 (11/11)
 msgctxt "movie 02B:550"
 msgid "and the next push is going to be in our Sector."
-msgstr ""
+msgstr "敵人下一波攻勢就會打到我們這區。"
 
 #. FLICS/02C.TXT frame 0 (1/8)
 msgctxt "movie 02C:0"
 msgid "So much for the loving welcome, right, Captain?"
-msgstr ""
+msgstr "這歡迎儀式還真熱情，對吧，上尉？"
 
 #. FLICS/02C.TXT frame 60 (2/8)
 msgctxt "movie 02C:60"
 msgid "They'll come around. They did for me. Most of them did."
-msgstr ""
+msgstr "他們會慢慢接受你的。當初對我也是……至少大部分人。"
 
 #. FLICS/02C.TXT frame 120 (3/8)
 msgctxt "movie 02C:120"
 msgid "I'm, Derrich Andrews, Private in the Resistance."
-msgstr ""
+msgstr "我是戴瑞克・安德魯斯，反抗軍一等兵。"
 
 #. FLICS/02C.TXT frame 180 (4/8)
 msgctxt "movie 02C:180"
 msgid "Formerly of the WEC's Revenue Assessment Division."
-msgstr ""
+msgstr "以前在 WEC 的稅務稽核局任職。"
 
 #. FLICS/02C.TXT frame 240 (5/8)
 msgctxt "movie 02C:240"
 msgid "For obvious reasons, most of the others call me Tax Man."
-msgstr ""
+msgstr "理由很明顯，大家都叫我「稅官」。"
 
 #. FLICS/02C.TXT frame 330 (6/8)
 msgctxt "movie 02C:330"
 msgid "Let me say it's a pleasure meeting "
-msgstr ""
+msgstr "容我說一句，能認識像您這樣"
 
 #. FLICS/02C.TXT frame 380 (7/8)
 msgctxt "movie 02C:380"
 msgid "a soldier of your caliber, sir.  "
-msgstr ""
+msgstr "身手不凡的戰士，真是我的榮幸，長官。"
 
 #. FLICS/02C.TXT frame 430 (8/8)
 msgctxt "movie 02C:430"
 msgid "Welcome aboard."
-msgstr ""
+msgstr "歡迎加入我們。"
 
 #. FLICS/02D.TXT frame 60 (1/4)
 msgctxt "movie 02D:60"
 msgid "I don't know who you are, but I know what you are. "
-msgstr ""
+msgstr "我不知道你是誰，但我清楚你是哪種貨色。"
 
 #. FLICS/02D.TXT frame 120 (2/4)
 msgctxt "movie 02D:120"
 msgid "So I'm only gonna say this once."
-msgstr ""
+msgstr "所以我只說這一次。"
 
 #. FLICS/02D.TXT frame 180 (3/4)
 msgctxt "movie 02D:180"
 msgid "You stay clear of me.  "
-msgstr ""
+msgstr "離我遠一點。"
 
 #. FLICS/02D.TXT frame 240 (4/4)
 msgctxt "movie 02D:240"
 msgid "I don't want anything to do with Consortium scum like you."
-msgstr ""
+msgstr "我不想跟你們這種經濟聯盟的敗類扯上任何關係。"
 
 #. FLICS/02E.TXT frame 60 (1/8)
 msgctxt "movie 02E:60"
 msgid "You're in the wrong place for a friendly drink.  "
-msgstr ""
+msgstr "想找人把酒言歡，你可來錯地方了。"
 
 #. FLICS/02E.TXT frame 120 (2/8)
 msgctxt "movie 02E:120"
 msgid "You won't find one here."
-msgstr ""
+msgstr "這裡沒人會陪你喝。"
 
 #. FLICS/02E.TXT frame 180 (3/8)
 msgctxt "movie 02E:180"
 msgid "I'm Cardova. They call me Yo-Yo.  "
-msgstr ""
+msgstr "我叫卡多瓦，大家叫我「溜溜球」。"
 
 #. FLICS/02E.TXT frame 240 (4/8)
 msgctxt "movie 02E:240"
 msgid "You can't. All you need to know about me is "
-msgstr ""
+msgstr "但你不准這麼叫。你只需要知道一件事："
 
 #. FLICS/02E.TXT frame 300 (5/8)
 msgctxt "movie 02E:300"
 msgid "that I don't care if you are in the special forces."
-msgstr ""
+msgstr "我才不管你以前是不是特種部隊，"
 
 #. FLICS/02E.TXT frame 360 (6/8)
 msgctxt "movie 02E:360"
 msgid "You bleed just like all the rest."
-msgstr ""
+msgstr "你一樣會流血。"
 
 #. FLICS/02E.TXT frame 400 (7/8)
 msgctxt "movie 02E:400"
 msgid "I should know... "
-msgstr ""
+msgstr "我再清楚不過了……"
 
 #. FLICS/02E.TXT frame 460 (8/8)
 msgctxt "movie 02E:460"
 msgid "I've killed enough of your kind to find out."
-msgstr ""
+msgstr "你們這種人，我可是殺得夠多了。"
 
 #. FLICS/02F.TXT frame 0 (1/11)
 msgctxt "movie 02F:0"
 msgid "Resistance over in Sector H-37 got hit this morning "
-msgstr ""
+msgstr "H-37 區的反抗軍今早遭到襲擊，"
 
 #. FLICS/02F.TXT frame 60 (2/11)
 msgctxt "movie 02F:60"
 msgid "by a full battalion of WEC troopers and Mechs."
-msgstr ""
+msgstr "敵軍出動了一整個營的 WEC 突擊兵和機甲。"
 
 #. FLICS/02F.TXT frame 120 (3/11)
 msgctxt "movie 02F:120"
 msgid "Word has it all the survivors from this morning's raid"
-msgstr ""
+msgstr "據傳今早那場突襲中的所有倖存者，"
 
 #. FLICS/02F.TXT frame 180 (4/11)
 msgctxt "movie 02F:180"
 msgid "are being held for interrogation and ... experimentation."
-msgstr ""
+msgstr "都被關起來進行審訊與……人體實驗。"
 
 #. FLICS/02F.TXT frame 240 (5/11)
 msgctxt "movie 02F:240"
 msgid "Andrews is up for Insertion Reconnaissance.  "
-msgstr ""
+msgstr "安德魯斯負責潛入偵察。"
 
 #. FLICS/02F.TXT frame 300 (6/11)
 msgctxt "movie 02F:300"
 msgid "The rest of the job falls to you, Captain.  "
-msgstr ""
+msgstr "剩下的任務就交給你了，上尉。"
 
 #. FLICS/02F.TXT frame 360 (7/11)
 msgctxt "movie 02F:360"
 msgid "Once Andrews confirms the coordinates, free the prisoners.  "
-msgstr ""
+msgstr "等安德魯斯確認座標後，立刻去營救俘虜。"
 
 #. FLICS/02F.TXT frame 420 (8/11)
 msgctxt "movie 02F:420"
 msgid "After you've freed the prisoners, "
-msgstr ""
+msgstr "救出俘虜之後，"
 
 #. FLICS/02F.TXT frame 480 (9/11)
 msgctxt "movie 02F:480"
 msgid "Corporal Reaves will give you the extraction coordinates.  "
-msgstr ""
+msgstr "里夫斯下士會提供你撤離座標。"
 
 #. FLICS/02F.TXT frame 540 (10/11)
 msgctxt "movie 02F:540"
 msgid "Consult your DataLink if you have any further questions.  "
-msgstr ""
+msgstr "若有任何疑問，請查閱你的資料連結器。"
 
 #. FLICS/02F.TXT frame 580 (11/11)
 msgctxt "movie 02F:580"
 msgid "We're counting on you, Captain. Good luck."
-msgstr ""
+msgstr "全靠你了，上尉。祝你好運。"
 
 #. FLICS/02G.TXT frame 20 (1/5)
 msgctxt "movie 02G:20"
 msgid "Insertion coordinates verified, Captain."
-msgstr ""
+msgstr "潛入座標已確認，上尉。"
 
 #. FLICS/02G.TXT frame 80 (2/5)
 msgctxt "movie 02G:80"
 msgid "You'll be dropping in the middle of maximum security zone. "
-msgstr ""
+msgstr "你的降落點正位於最高警戒區的中央。"
 
 #. FLICS/02G.TXT frame 140 (3/5)
 msgctxt "movie 02G:140"
 msgid "Presence of ... Presence of enemy troops detected. "
-msgstr ""
+msgstr "偵測到……偵測到敵軍部隊出沒。"
 
 #. FLICS/02G.TXT frame 200 (4/5)
 msgctxt "movie 02G:200"
 msgid "Scanners show security grids, but I can't access them."
-msgstr ""
+msgstr "掃描器顯示有安全防禦網，但我無法駭入。"
 
 #. FLICS/02G.TXT frame 260 (5/5)
 msgctxt "movie 02G:260"
 msgid "It's the best I can do, Sir, good luck. Andrews, out."
-msgstr ""
+msgstr "我只能幫到這裡了，長官，祝好運。安德魯斯結束通話。"
 
 #. FLICS/02H.TXT frame 30 (1/10)
 msgctxt "movie 02H:30"
 msgid "Should I send a thank you note to the Resistance for "
-msgstr ""
+msgstr "我是不是該寫張感謝函給反抗軍，"
 
 #. FLICS/02H.TXT frame 90 (2/10)
 msgctxt "movie 02H:90"
 msgid "their contribution to our work on the mind probe, Doyle?"
-msgstr ""
+msgstr "感謝他們為我們的心智探測研究做出貢獻啊，道爾？"
 
 #. FLICS/02H.TXT frame 150 (3/10)
 msgctxt "movie 02H:150"
 msgid "Wait, you're not Doyle. Where's Doyle?"
-msgstr ""
+msgstr "等等，你不是道爾。道爾去哪了？"
 
 #. FLICS/02H.TXT frame 210 (4/10)
 msgctxt "movie 02H:210"
 msgid "I'll have his head for allowing you in here to distract me.  "
-msgstr ""
+msgstr "他竟然放你進來打擾我，我非要了他的腦袋不可。"
 
 #. FLICS/02H.TXT frame 270 (5/10)
 msgctxt "movie 02H:270"
 msgid "Get out at once! Oh, I see it now."
-msgstr ""
+msgstr "立刻給我滾出去！喔，我明白了。"
 
 #. FLICS/02H.TXT frame 330 (6/10)
 msgctxt "movie 02H:330"
 msgid "You're part of the Resistance, aren't you? "
-msgstr ""
+msgstr "你是反抗軍的人，對吧？"
 
 #. FLICS/02H.TXT frame 390 (7/10)
 msgctxt "movie 02H:390"
 msgid "If you've come for the prisoners, take them."
-msgstr ""
+msgstr "如果是來救那些俘虜的，就帶走吧。"
 
 #. FLICS/02H.TXT frame 450 (8/10)
 msgctxt "movie 02H:450"
 msgid "You see they'll be of no use to anyone now."
-msgstr ""
+msgstr "你看，他們現在對誰都已經沒用了。"
 
 #. FLICS/02H.TXT frame 510 (9/10)
 msgctxt "movie 02H:510"
 msgid "Take them back to your pitiful comrades  "
-msgstr ""
+msgstr "把他們帶回去給你們那些可悲的同夥，"
 
 #. FLICS/02H.TXT frame 570 (10/10)
 msgctxt "movie 02H:570"
 msgid "as a promise of the future from Doctor Gregor Hoffman."
-msgstr ""
+msgstr "當作葛瑞格・霍夫曼博士獻給未來的見面禮吧。"
 
 #. FLICS/02I.TXT frame 40 (1/6)
 msgctxt "movie 02I:40"
 msgid "We're jazzin' now, Tin Man."
-msgstr ""
+msgstr "我們上軌道了，鐵皮人。"
 
 #. FLICS/02I.TXT frame 100 (2/6)
 msgctxt "movie 02I:100"
 msgid "I've established a link to a jump pad near "
-msgstr ""
+msgstr "我已經連上俘虜附近的一座傳送台，"
 
 #. FLICS/02I.TXT frame 160 (3/6)
 msgctxt "movie 02I:160"
 msgid "the prisoners, but the Consortium is hot on my tail. "
-msgstr ""
+msgstr "但經濟聯盟正緊咬著我不放。"
 
 #. FLICS/02I.TXT frame 220 (4/6)
 msgctxt "movie 02I:220"
 msgid "I've got a real limited set of cross-relays this time."
-msgstr ""
+msgstr "我這次能用的轉接中繼器少得可憐，"
 
 #. FLICS/02I.TXT frame 280 (5/6)
 msgctxt "movie 02I:280"
 msgid "Too little, and you aren't leaving. Too much, and you fry."
-msgstr ""
+msgstr "功率太低你走不了，太高你會被烤焦。"
 
 #. FLICS/02I.TXT frame 340 (6/6)
 msgctxt "movie 02I:340"
 msgid "Spring the prisoners fast. I'll stay on as long as I can.  "
-msgstr ""
+msgstr "快把俘虜救出來，我會盡量撐著線路。"
 
 #. FLICS/02J.TXT frame 0 (1/5)
 msgctxt "movie 02J:0"
 msgid "You're not going to shoot me? You must be with Central then."
-msgstr ""
+msgstr "你不打算開槍？那你肯定是中央司令部派來的。"
 
 #. FLICS/02J.TXT frame 100 (2/5)
 msgctxt "movie 02J:100"
 msgid "If you're here to rescue me, let's get the hell out of here."
-msgstr ""
+msgstr "要是你來救我的，咱們快離開這鬼地方。"
 
 #. FLICS/02J.TXT frame 150 (3/5)
 msgctxt "movie 02J:150"
 msgid "More guards are bound to show up soon."
-msgstr ""
+msgstr "馬上就會有更多警衛趕過來。"
 
 #. FLICS/02J.TXT frame 200 (4/5)
 msgctxt "movie 02J:200"
 msgid "Oh, by the way, nice idea to use the Silencer suit."
-msgstr ""
+msgstr "喔對了，穿這身靜默者裝甲真是妙計。"
 
 #. FLICS/02J.TXT frame 260 (5/5)
 msgctxt "movie 02J:260"
 msgid "You really had me worried..."
-msgstr ""
+msgstr "你剛才真的嚇了我一跳……"
 
 #. FLICS/02K.TXT frame 100 (1/5)
 msgctxt "movie 02K:100"
 msgid "Today the Resistance was struck a blow as they attempted"
-msgstr ""
+msgstr "反抗軍今日遭受重創，他們企圖"
 
 #. FLICS/02K.TXT frame 160 (2/5)
 msgctxt "movie 02K:160"
 msgid "to halt the production of vital medecines"
-msgstr ""
+msgstr "中斷關鍵藥物的生產作業，"
 
 #. FLICS/02K.TXT frame 220 (3/5)
 msgctxt "movie 02K:220"
 msgid "needed to stop an outbreak of Strebor Disease."
-msgstr ""
+msgstr "而這些藥物正是遏止史特雷伯疫病的救命關鍵。"
 
 #. FLICS/02K.TXT frame 280 (4/5)
 msgctxt "movie 02K:280"
 msgid "Twelve rebels were killed, and damage to the labs was heavy."
-msgstr ""
+msgstr "十二名叛軍遭到擊斃，實驗室也受創嚴重。"
 
 #. FLICS/02K.TXT frame 340 (5/5)
 msgctxt "movie 02K:340"
 msgid "We have been assured that the work has only been slowed."
-msgstr ""
+msgstr "官方已向我們保證，研發進度僅是暫時放緩。"

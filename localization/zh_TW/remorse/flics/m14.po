@@ -12,219 +12,219 @@ msgstr ""
 #. FLICS/14A.TXT frame 60 (1/15)
 msgctxt "movie 14A:60"
 msgid "Central confirmed that the Vigilance Platform is now "
-msgstr ""
+msgstr "中央司令部證實，警戒號軌道平台現在已經"
 
 #. FLICS/14A.TXT frame 120 (2/15)
 msgctxt "movie 14A:120"
 msgid "totally independent and fully operational.  "
-msgstr ""
+msgstr "完全獨立運作並進入全面戰備狀態。"
 
 #. FLICS/14A.TXT frame 180 (3/15)
 msgctxt "movie 14A:180"
 msgid "Draygan has informed all cities that they have 24 hours"
-msgstr ""
+msgstr "德雷根已經通告所有城市，限他們在 24 小時內"
 
 #. FLICS/14A.TXT frame 240 (4/15)
 msgctxt "movie 14A:240"
 msgid " in which to comply with Consortium strictures, "
-msgstr ""
+msgstr "全面服從經濟聯盟的禁令，"
 
 #. FLICS/14A.TXT frame 300 (5/15)
 msgctxt "movie 14A:300"
 msgid "or face total annihilation.  If we do not act now,"
-msgstr ""
+msgstr "否則將面臨徹底毀滅。若不立刻行動，"
 
 #. FLICS/14A.TXT frame 360 (6/15)
 msgctxt "movie 14A:360"
 msgid "the Resistance is doomed."
-msgstr ""
+msgstr "反抗軍就大勢已去了。"
 
 #. FLICS/14A.TXT frame 420 (7/15)
 msgctxt "movie 14A:420"
 msgid "All attempts to contact your unit directly have failed."
-msgstr ""
+msgstr "我們嘗試直接聯繫你的單位，但全都失敗。"
 
 #. FLICS/14A.TXT frame 480 (8/15)
 msgctxt "movie 14A:480"
 msgid "I am assuming that this is further work of the saboteur."
-msgstr ""
+msgstr "我研判這又是那名破壞分子搞的鬼。"
 
 #. FLICS/14A.TXT frame 540 (9/15)
 msgctxt "movie 14A:540"
 msgid "Our only chance to stop the Consortium's plans "
-msgstr ""
+msgstr "想阻止經濟聯盟的陰謀，唯一的機會"
 
 #. FLICS/14A.TXT frame 600 (10/15)
 msgctxt "movie 14A:600"
 msgid "is to attack the Platform directly."
-msgstr ""
+msgstr "就是直接突襲警戒號軌道平台。"
 
 #. FLICS/14A.TXT frame 660 (11/15)
 msgctxt "movie 14A:660"
 msgid "You are to teleport to the Hawking Space Center."
-msgstr ""
+msgstr "你必須傳送前往霍金太空中心。"
 
 #. FLICS/14A.TXT frame 720 (12/15)
 msgctxt "movie 14A:720"
 msgid "The final shuttle is to depart in less than two hours."
-msgstr ""
+msgstr "最後一班太空梭不到兩小時就要升空。"
 
 #. FLICS/14A.TXT frame 780 (13/15)
 msgctxt "movie 14A:780"
 msgid "Once you have secured the shuttle, we will transport "
-msgstr ""
+msgstr "只要你奪下太空梭，我們就會把"
 
 #. FLICS/14A.TXT frame 840 (14/15)
 msgctxt "movie 14A:840"
 msgid "soldiers to your location. You will be their leader"
-msgstr ""
+msgstr "部隊傳送到你的位置。由你率領他們"
 
 #. FLICS/14A.TXT frame 900 (15/15)
 msgctxt "movie 14A:900"
 msgid "during the assault.  Maxis, out."
-msgstr ""
+msgstr "展開突擊。麥克西斯完畢。"
 
 #. FLICS/14B.TXT frame 30 (1/13)
 msgctxt "movie 14B:30"
 msgid "The spy had to get out a signal with Wizard's gear."
-msgstr ""
+msgstr "間諜一定得用巫師的設備才發得出訊號。"
 
 #. FLICS/14B.TXT frame 90 (2/13)
 msgctxt "movie 14B:90"
 msgid "Staked out his station. Caught Vargas trying to contact"
-msgstr ""
+msgstr "我去他的崗位埋伏，當場抓到瓦加斯想聯絡"
 
 #. FLICS/14B.TXT frame 150 (3/13)
 msgctxt "movie 14B:150"
 msgid "her Consortium pals and she tried to make a break for it.  "
-msgstr ""
+msgstr "她在經濟聯盟的同夥，她見狀就想逃跑。"
 
 #. FLICS/14B.TXT frame 210 (4/13)
 msgctxt "movie 14B:210"
 msgid "She slammed me into that transporter beam.  "
-msgstr ""
+msgstr "她一把將我撞進了傳送光束裡。"
 
 #. FLICS/14B.TXT frame 270 (5/13)
 msgctxt "movie 14B:270"
 msgid "I'm coming to in their lock-up. The place is crawling "
-msgstr ""
+msgstr "我醒來人已經在敵方牢房，到處都是"
 
 #. FLICS/14B.TXT frame 330 (6/13)
 msgctxt "movie 14B:330"
 msgid "with Troopers. There`s no way out!"
-msgstr ""
+msgstr "突擊兵，根本無路可逃！"
 
 #. FLICS/14B.TXT frame 390 (7/13)
 msgctxt "movie 14B:390"
 msgid "But I should have been here!"
-msgstr ""
+msgstr "但我本該待在這裡的！"
 
 #. FLICS/14B.TXT frame 450 (8/13)
 msgctxt "movie 14B:450"
 msgid "These people were my, my friends,..."
-msgstr ""
+msgstr "這些人是我的、我的朋友……"
 
 #. FLICS/14B.TXT frame 510 (9/13)
 msgctxt "movie 14B:510"
 msgid "...my family.  "
-msgstr ""
+msgstr "……是我的家人。"
 
 #. FLICS/14B.TXT frame 570 (10/13)
 msgctxt "movie 14B:570"
 msgid "See, they were all I had left after the Consortium"
-msgstr ""
+msgstr "他們是我僅剩的一切，自從經濟聯盟"
 
 #. FLICS/14B.TXT frame 630 (11/13)
 msgctxt "movie 14B:630"
 msgid "made Petra a paperweight. "
-msgstr ""
+msgstr "把佩特拉炸成一片焦土之後。"
 
 #. FLICS/14B.TXT frame 690 (12/13)
 msgctxt "movie 14B:690"
 msgid "I'd figured it out quicker!  "
-msgstr ""
+msgstr "我要是能早點看穿就好了！"
 
 #. FLICS/14B.TXT frame 750 (13/13)
 msgctxt "movie 14B:750"
 msgid "I should have been with my people..."
-msgstr ""
+msgstr "我本該跟我的夥伴們在一起的……"
 
 #. FLICS/14D.TXT frame 50 (1/8)
 msgctxt "movie 14D:50"
 msgid "Captain, the Consortium has shut down the power grid"
-msgstr ""
+msgstr "上尉，經濟聯盟已經切斷了你所在區域的"
 
 #. FLICS/14D.TXT frame 110 (2/8)
 msgctxt "movie 14D:110"
 msgid "in your area. We cannot complete the troop transfer, "
-msgstr ""
+msgstr "供電網。我們無法完成部隊傳送，"
 
 #. FLICS/14D.TXT frame 170 (3/8)
 msgctxt "movie 14D:170"
 msgid "nor can we extract you. Worse, that entire Sector has "
-msgstr ""
+msgstr "也無法將你撤離。更糟的是，整個分區"
 
 #. FLICS/14D.TXT frame 230 (4/8)
 msgctxt "movie 14D:230"
 msgid "also been taken off-line. Your only avenue of escape is "
-msgstr ""
+msgstr "都已被切斷離線。你唯一的退路"
 
 #. FLICS/14D.TXT frame 290 (5/8)
 msgctxt "movie 14D:290"
 msgid "in the shuttle. There's no turning back. "
-msgstr ""
+msgstr "就是搭上太空梭。已經沒有回頭路了。"
 
 #. FLICS/14D.TXT frame 350 (6/8)
 msgctxt "movie 14D:350"
 msgid "Central will feed mission objectives to your DataLink."
-msgstr ""
+msgstr "中央司令部會把任務目標傳到你的資料連結器。"
 
 #. FLICS/14D.TXT frame 410 (7/8)
 msgctxt "movie 14D:410"
 msgid "Take out the Vigilance Platform, Captain; "
-msgstr ""
+msgstr "摧毀警戒號軌道平台吧，上尉；"
 
 #. FLICS/14D.TXT frame 470 (8/8)
 msgctxt "movie 14D:470"
 msgid "you're the only chance we have.  Maxis, out."
-msgstr ""
+msgstr "你是我們唯一的希望。麥克西斯完畢。"
 
 #. FLICS/14E.TXT frame 50 (1/8)
 msgctxt "movie 14E:50"
 msgid "I've patched this unit to get a ComLink, Captain."
-msgstr ""
+msgstr "我把這台機器接上了通訊連結，上尉。"
 
 #. FLICS/14E.TXT frame 110 (2/8)
 msgctxt "movie 14E:110"
 msgid "Wizard hit Vargas with a tracker before she shot him."
-msgstr ""
+msgstr "巫師被瓦加斯槍殺前，在她身上裝了追蹤器。"
 
 #. FLICS/14E.TXT frame 170 (3/8)
 msgctxt "movie 14E:170"
 msgid "Central confirms the tracker's location.  "
-msgstr ""
+msgstr "中央司令部已確認追蹤器的位置。"
 
 #. FLICS/14E.TXT frame 230 (4/8)
 msgctxt "movie 14E:230"
 msgid "It looks like she caught a shuttle out. Now she's...  "
-msgstr ""
+msgstr "看來她搭太空梭逃走了。她現在就在……"
 
 #. FLICS/14E.TXT frame 290 (5/8)
 msgctxt "movie 14E:290"
 msgid "...on the Vigilance Platform.  "
-msgstr ""
+msgstr "……警戒號軌道平台上。"
 
 #. FLICS/14E.TXT frame 350 (6/8)
 msgctxt "movie 14E:350"
 msgid "When you see her, put a bullet between her eyes for me."
-msgstr ""
+msgstr "見到她時，替我一槍貫穿她的眉心。"
 
 #. FLICS/14E.TXT frame 410 (7/8)
 msgctxt "movie 14E:410"
 msgid "And, eh.. by the way... "
-msgstr ""
+msgstr "還有，呃……順便說一句……"
 
 #. FLICS/14E.TXT frame 470 (8/8)
 msgctxt "movie 14E:470"
 msgid "Thanks.  Brooks, out."
-msgstr ""
+msgstr "謝了。布魯克斯完畢。"

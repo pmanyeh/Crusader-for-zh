@@ -12,249 +12,249 @@ msgstr ""
 #. FLICS/07A.TXT frame 100 (1/8)
 msgctxt "movie 07A:100"
 msgid "We detected another message while you were on your mission."
-msgstr ""
+msgstr "你出任務期間，我們又偵測到另一則加密訊息。"
 
 #. FLICS/07A.TXT frame 160 (2/8)
 msgctxt "movie 07A:160"
 msgid "Its point of origin was somewhere within your base."
-msgstr ""
+msgstr "發送地點就在你們基地內部的某處。"
 
 #. FLICS/07A.TXT frame 220 (3/8)
 msgctxt "movie 07A:220"
 msgid "We are still unable to determine the termination point."
-msgstr ""
+msgstr "但我們依然無法追蹤到接收端的位置。"
 
 #. FLICS/07A.TXT frame 280 (4/8)
 msgctxt "movie 07A:280"
 msgid "Hoping to find the equipment used to send the message,"
-msgstr ""
+msgstr "為了找出用來發送訊息的裝置，"
 
 #. FLICS/07A.TXT frame 340 (5/8)
 msgctxt "movie 07A:340"
 msgid "I dispatched a Security team to do a sweep of your base."
-msgstr ""
+msgstr "我派了一支安全小組徹底搜查你們基地。"
 
 #. FLICS/07A.TXT frame 400 (6/8)
 msgctxt "movie 07A:400"
 msgid "Unfortunately, they were unable to come up with anything."
-msgstr ""
+msgstr "可惜的是，他們一無所獲。"
 
 #. FLICS/07A.TXT frame 490 (7/8)
 msgctxt "movie 07A:490"
 msgid "Keep looking, Captain. It's only a matter of time before "
-msgstr ""
+msgstr "繼續追查下去，上尉。我們的目標早晚會"
 
 #. FLICS/07A.TXT frame 550 (8/8)
 msgctxt "movie 07A:550"
 msgid "our quarry gets complacent and slips up. Maxis, out."
-msgstr ""
+msgstr "因掉以輕心而露出馬腳。麥克西斯，完畢。"
 
 #. FLICS/07B.TXT frame 40 (1/7)
 msgctxt "movie 07B:40"
 msgid "And here I thought administrative work would be boring. "
-msgstr ""
+msgstr "我原本還以為行政工作會很無聊，"
 
 #. FLICS/07B.TXT frame 100 (2/7)
 msgctxt "movie 07B:100"
 msgid "But I'll tell you, it never seems to be boring around here."
-msgstr ""
+msgstr "但老實說，這裡的日子還真是一刻都不得閒。"
 
 #. FLICS/07B.TXT frame 230 (3/7)
 msgctxt "movie 07B:230"
 msgid "While you were on your mission, Central sent a Security team "
-msgstr ""
+msgstr "你出任務的時候，中央司令部派了支安全小組，"
 
 #. FLICS/07B.TXT frame 290 (4/7)
 msgctxt "movie 07B:290"
 msgid "to scan the entire base. And they never said word one about "
-msgstr ""
+msgstr "把整座基地掃描了一遍，而且連一句"
 
 #. FLICS/07B.TXT frame 350 (5/7)
 msgctxt "movie 07B:350"
 msgid "why they were here, either."
-msgstr ""
+msgstr "為什麼來都沒跟我們交代。"
 
 #. FLICS/07B.TXT frame 410 (6/7)
 msgctxt "movie 07B:410"
 msgid "But whatever they were looking for, they didn't find it."
-msgstr ""
+msgstr "不過不管他們在找什麼，顯然都沒找到。"
 
 #. FLICS/07B.TXT frame 470 (7/7)
 msgctxt "movie 07B:470"
 msgid "I really hate being kept outside the loop."
-msgstr ""
+msgstr "我最討厭被蒙在鼓裡的感覺了。"
 
 #. FLICS/07C.TXT frame 0 (1/9)
 msgctxt "movie 07C:0"
 msgid "Sorry about the problems at the end of the last mission.  "
-msgstr ""
+msgstr "抱歉啊，上次任務收尾出了點狀況。"
 
 #. FLICS/07C.TXT frame 60 (2/9)
 msgctxt "movie 07C:60"
 msgid "The Colonel insisted I bring you straight back here.  "
-msgstr ""
+msgstr "上校堅持要我直接把你傳回這裡。"
 
 #. FLICS/07C.TXT frame 120 (3/9)
 msgctxt "movie 07C:120"
 msgid "Just do as you're told, Wizard. Thank you very much."
-msgstr ""
+msgstr "「叫你做什麼就做什麼，巫師。」真是謝謝他喔。"
 
 #. FLICS/07C.TXT frame 180 (4/9)
 msgctxt "movie 07C:180"
 msgid "I'd complain. You're entitled to a little R and R."
-msgstr ""
+msgstr "換作是我早就抗議了，你理應休息一下的。"
 
 #. FLICS/07C.TXT frame 240 (5/9)
 msgctxt "movie 07C:240"
 msgid "Don't think I didn't warn him that sniffers were on my trail.  "
-msgstr ""
+msgstr "別以為我沒警告過他，有訊號追蹤員咬著我不放。"
 
 #. FLICS/07C.TXT frame 300 (6/9)
 msgctxt "movie 07C:300"
 msgid "They grabbed your signal. But there was never a sniffer"
-msgstr ""
+msgstr "他們一度抓住了你的訊號，但世上還沒哪個追蹤員"
 
 #. FLICS/07C.TXT frame 360 (7/9)
 msgctxt "movie 07C:360"
 msgid "who could re-weave electrons faster than me.  "
-msgstr ""
+msgstr "重組電子束的速度能快得過我。"
 
 #. FLICS/07C.TXT frame 420 (8/9)
 msgctxt "movie 07C:420"
 msgid "I pulled you back in before they knew what was going on.  "
-msgstr ""
+msgstr "他們還沒搞清楚狀況，我就把你拉回來了。"
 
 #. FLICS/07C.TXT frame 480 (9/9)
 msgctxt "movie 07C:480"
 msgid "Am I the \"extraction specialist\" or what?"
-msgstr ""
+msgstr "我簡直就是名副其實的「撤離專家」吧？"
 
 #. FLICS/07D.TXT frame 10 (1/10)
 msgctxt "movie 07D:10"
 msgid "We'll be making a preemptive strike on the WEC stockpile "
-msgstr ""
+msgstr "這次我們要對 WEC 的神經毒氣庫存"
 
 #. FLICS/07D.TXT frame 70 (2/10)
 msgctxt "movie 07D:70"
 msgid "of nerve gas this time, Captain. Reaves will insert you"
-msgstr ""
+msgstr "發動先制打擊，上尉。里夫斯會把你"
 
 #. FLICS/07D.TXT frame 130 (3/10)
 msgctxt "movie 07D:130"
 msgid "you into the main storage facility with a Fusion PAC."
-msgstr ""
+msgstr "帶著核融合炸藥包，直接傳送進主儲存設施。"
 
 #. FLICS/07D.TXT frame 180 (4/10)
 msgctxt "movie 07D:180"
 msgid "Plant it on the containment unit, and everything will blow."
-msgstr ""
+msgstr "把它裝在儲氣槽上，就能把整座設施夷為平地。"
 
 #. FLICS/07D.TXT frame 240 (5/10)
 msgctxt "movie 07D:240"
 msgid "Our scientists assure us that the ensuing fireball will "
-msgstr ""
+msgstr "我們的科學家保證，爆炸產生的火球會"
 
 #. FLICS/07D.TXT frame 300 (6/10)
 msgctxt "movie 07D:300"
 msgid "totally combust the toxin, rendering it harmless."
-msgstr ""
+msgstr "將所有毒氣徹底燃燒殆盡，不留任何危害。"
 
 #. FLICS/07D.TXT frame 360 (7/10)
 msgctxt "movie 07D:360"
 msgid "However, we won't detonate the PAC until all our units"
-msgstr ""
+msgstr "不過，我們不會引爆炸藥包，直到所有部隊"
 
 #. FLICS/07D.TXT frame 420 (8/10)
 msgctxt "movie 07D:420"
 msgid "have evacuated the area."
-msgstr ""
+msgstr "都安全撤離該區域為止。"
 
 #. FLICS/07D.TXT frame 480 (9/10)
 msgctxt "movie 07D:480"
 msgid "They'll assume that Snell has talked. They expect us."
-msgstr ""
+msgstr "敵人會料到史奈爾已經招供，勢必有所防備。"
 
 #. FLICS/07D.TXT frame 540 (10/10)
 msgctxt "movie 07D:540"
 msgid "We get one shot at this, Captain. Make it count."
-msgstr ""
+msgstr "我們只有一次機會，上尉，千萬別失手。"
 
 #. FLICS/07E.TXT frame 60 (1/6)
 msgctxt "movie 07E:60"
 msgid "We're in trouble! They've figured out my hocus pocus."
-msgstr ""
+msgstr "出大事了！他們識破我的把戲了！"
 
 #. FLICS/07E.TXT frame 120 (2/6)
 msgctxt "movie 07E:120"
 msgid "They've cut the access lines to almost all jump pads."
-msgstr ""
+msgstr "他們幾乎切斷了所有傳送台的連接線路。"
 
 #. FLICS/07E.TXT frame 180 (3/6)
 msgctxt "movie 07E:180"
 msgid "I've managed to convince them that your insertion jump pad`s"
-msgstr ""
+msgstr "我好不容易騙過他們，讓他們以為你潛入用的傳送台"
 
 #. FLICS/07E.TXT frame 240 (4/6)
 msgctxt "movie 07E:240"
 msgid "already been taken care of. I'm juicing it now. "
-msgstr ""
+msgstr "已經處理掉了。我現在正幫它重新供電。"
 
 #. FLICS/07E.TXT frame 300 (5/6)
 msgctxt "movie 07E:300"
 msgid "The Colonel has sent the Fall Back signal to our troops."
-msgstr ""
+msgstr "上校已經對我方部隊發出撤退訊號。"
 
 #. FLICS/07E.TXT frame 360 (6/6)
 msgctxt "movie 07E:360"
 msgid "It's all I can do. Get over there now! Wizard, out."
-msgstr ""
+msgstr "我只能幫到這了，快趕過去！巫師，完畢。"
 
 #. FLICS/07F.TXT frame 100 (1/10)
 msgctxt "movie 07F:100"
 msgid "Though many citizens have reported seeing a bright flash "
-msgstr ""
+msgstr "儘管許多公民通報目擊一道強光，"
 
 #. FLICS/07F.TXT frame 160 (2/10)
 msgctxt "movie 07F:160"
 msgid "in the vicinity of Powell Military Base, the government"
-msgstr ""
+msgstr "出現在鮑威爾軍事基地附近，但政府"
 
 #. FLICS/07F.TXT frame 220 (3/10)
 msgctxt "movie 07F:220"
 msgid "has issued a statement that nothing serious happened."
-msgstr ""
+msgstr "已發表聲明，強調並無重大事故發生。"
 
 #. FLICS/07F.TXT frame 280 (4/10)
 msgctxt "movie 07F:280"
 msgid "Early reports by alarmists claiming to have witnessed a"
-msgstr ""
+msgstr "先前有危言聳聽者聲稱在基地上空"
 
 #. FLICS/07F.TXT frame 340 (5/10)
 msgctxt "movie 07F:340"
 msgid "small mushroom cloud over the base were wholly inaccurate,"
-msgstr ""
+msgstr "目擊小型蕈狀雲，此說法純屬子虛烏有，"
 
 #. FLICS/07F.TXT frame 400 (6/10)
 msgctxt "movie 07F:400"
 msgid "as our spokesperson has confirmed that it was actually "
-msgstr ""
+msgstr "本台發言人已證實，那其實只是"
 
 #. FLICS/07F.TXT frame 460 (7/10)
 msgctxt "movie 07F:460"
 msgid "the remnants of the fireworks display the base was hosting "
-msgstr ""
+msgstr "基地主辦的煙火秀所殘留的煙霧，"
 
 #. FLICS/07F.TXT frame 520 (8/10)
 msgctxt "movie 07F:520"
 msgid "to celebrate recent Consortium victories over the Resistance."
-msgstr ""
+msgstr "該活動原為慶祝經濟聯盟近期戰勝反抗軍。"
 
 #. FLICS/07F.TXT frame 560 (9/10)
 msgctxt "movie 07F:560"
 msgid "Unfortunately, due to a small accident, the base will be "
-msgstr ""
+msgstr "遺憾的是，因一場小意外，該基地將"
 
 #. FLICS/07F.TXT frame 620 (10/10)
 msgctxt "movie 07F:620"
 msgid "closed to the public for the next two years."
-msgstr ""
+msgstr "暫停對公眾開放兩年。"

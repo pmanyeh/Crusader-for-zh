@@ -65,6 +65,12 @@
 - 引擎分支 `crusader-zh-tw-dev` @ `8316cc8808` 完成 `CruMenuGump`、`DifficultyGump`（含高解析置中修正）、`QuitGump`（含 Regret 按鈕座標修正）、`WeaselGump` 按鈕之程式中文覆蓋與 `MovieGump::loadIFFSubs` IFF 2-byte 對齊修復（零修改 `GUMPS.FLX`）。
 - 雙作 `ui/ui.po` 與 `ui/weapons.po` 100% 填入並通過 `cru_catalog.py check both --strict-terms`（0 error / 0 warning）與使用者雙作實機驗收。
 
+## v1.7 — 2026-12-01（Phase 6A 完成 — 待實機試玩驗收）
+
+- 依據：[docs/reports/P6A-remorse-translation.md](docs/reports/P6A-remorse-translation.md)
+- 完成 *Crusader: No Remorse* 全部 25 檔、**1,288 / 1,288 條（100.0%）** 正體中文翻譯（FMV 字幕 1,003 + 終端機／DataLink／VMAIL 221 + UI／武器 64）。
+- 通過 `cru_catalog.py check remorse`（0 error）、`font_coverage.py`（1,595 字元、0 缺字）、`po_compile.py`（`remorse_zh_TW.mo` 180,759 B）與 ScummVM 實機載入（1,288 entries loaded, 0 skipped）。
+
 ---
 
 # 0. Project Mission

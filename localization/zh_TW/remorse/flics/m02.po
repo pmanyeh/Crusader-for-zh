@@ -1,0 +1,375 @@
+# Crusader: No Remorse — zh_TW (flics/m02.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/02B.TXT frame 0 (1/11)
+msgctxt "movie 02B:0"
+msgid "I'm Colonel Ely, and this is my base."
+msgstr ""
+
+#. FLICS/02B.TXT frame 60 (2/11)
+msgctxt "movie 02B:60"
+msgid "Listen, Captain, I'm gonna level with you."
+msgstr ""
+
+#. FLICS/02B.TXT frame 120 (3/11)
+msgctxt "movie 02B:120"
+msgid "I don't like this arrangement any more than my troops do."
+msgstr ""
+
+#. FLICS/02B.TXT frame 160 (4/11)
+msgctxt "movie 02B:160"
+msgid "They may not look like much, but they're a great team."
+msgstr ""
+
+#. FLICS/02B.TXT frame 220 (5/11)
+msgctxt "movie 02B:220"
+msgid "And, I won't accept anything that compromises my team.  "
+msgstr ""
+
+#. FLICS/02B.TXT frame 280 (6/11)
+msgctxt "movie 02B:280"
+msgid "Comprende?"
+msgstr ""
+
+#. FLICS/02B.TXT frame 315 (7/11)
+msgctxt "movie 02B:315"
+msgid "You'll be quartered down the hall from here."
+msgstr ""
+
+#. FLICS/02B.TXT frame 375 (8/11)
+msgctxt "movie 02B:375"
+msgid "It's not like what you're used to, "
+msgstr ""
+
+#. FLICS/02B.TXT frame 425 (9/11)
+msgctxt "movie 02B:425"
+msgid "but we have to make do with whatever we can get.  "
+msgstr ""
+
+#. FLICS/02B.TXT frame 470 (10/11)
+msgctxt "movie 02B:470"
+msgid "Settle in quickly. We lost Philadelphia last night, "
+msgstr ""
+
+#. FLICS/02B.TXT frame 550 (11/11)
+msgctxt "movie 02B:550"
+msgid "and the next push is going to be in our Sector."
+msgstr ""
+
+#. FLICS/02C.TXT frame 0 (1/8)
+msgctxt "movie 02C:0"
+msgid "So much for the loving welcome, right, Captain?"
+msgstr ""
+
+#. FLICS/02C.TXT frame 60 (2/8)
+msgctxt "movie 02C:60"
+msgid "They'll come around. They did for me. Most of them did."
+msgstr ""
+
+#. FLICS/02C.TXT frame 120 (3/8)
+msgctxt "movie 02C:120"
+msgid "I'm, Derrich Andrews, Private in the Resistance."
+msgstr ""
+
+#. FLICS/02C.TXT frame 180 (4/8)
+msgctxt "movie 02C:180"
+msgid "Formerly of the WEC's Revenue Assessment Division."
+msgstr ""
+
+#. FLICS/02C.TXT frame 240 (5/8)
+msgctxt "movie 02C:240"
+msgid "For obvious reasons, most of the others call me Tax Man."
+msgstr ""
+
+#. FLICS/02C.TXT frame 330 (6/8)
+msgctxt "movie 02C:330"
+msgid "Let me say it's a pleasure meeting "
+msgstr ""
+
+#. FLICS/02C.TXT frame 380 (7/8)
+msgctxt "movie 02C:380"
+msgid "a soldier of your caliber, sir.  "
+msgstr ""
+
+#. FLICS/02C.TXT frame 430 (8/8)
+msgctxt "movie 02C:430"
+msgid "Welcome aboard."
+msgstr ""
+
+#. FLICS/02D.TXT frame 60 (1/4)
+msgctxt "movie 02D:60"
+msgid "I don't know who you are, but I know what you are. "
+msgstr ""
+
+#. FLICS/02D.TXT frame 120 (2/4)
+msgctxt "movie 02D:120"
+msgid "So I'm only gonna say this once."
+msgstr ""
+
+#. FLICS/02D.TXT frame 180 (3/4)
+msgctxt "movie 02D:180"
+msgid "You stay clear of me.  "
+msgstr ""
+
+#. FLICS/02D.TXT frame 240 (4/4)
+msgctxt "movie 02D:240"
+msgid "I don't want anything to do with Consortium scum like you."
+msgstr ""
+
+#. FLICS/02E.TXT frame 60 (1/8)
+msgctxt "movie 02E:60"
+msgid "You're in the wrong place for a friendly drink.  "
+msgstr ""
+
+#. FLICS/02E.TXT frame 120 (2/8)
+msgctxt "movie 02E:120"
+msgid "You won't find one here."
+msgstr ""
+
+#. FLICS/02E.TXT frame 180 (3/8)
+msgctxt "movie 02E:180"
+msgid "I'm Cardova. They call me Yo-Yo.  "
+msgstr ""
+
+#. FLICS/02E.TXT frame 240 (4/8)
+msgctxt "movie 02E:240"
+msgid "You can't. All you need to know about me is "
+msgstr ""
+
+#. FLICS/02E.TXT frame 300 (5/8)
+msgctxt "movie 02E:300"
+msgid "that I don't care if you are in the special forces."
+msgstr ""
+
+#. FLICS/02E.TXT frame 360 (6/8)
+msgctxt "movie 02E:360"
+msgid "You bleed just like all the rest."
+msgstr ""
+
+#. FLICS/02E.TXT frame 400 (7/8)
+msgctxt "movie 02E:400"
+msgid "I should know... "
+msgstr ""
+
+#. FLICS/02E.TXT frame 460 (8/8)
+msgctxt "movie 02E:460"
+msgid "I've killed enough of your kind to find out."
+msgstr ""
+
+#. FLICS/02F.TXT frame 0 (1/11)
+msgctxt "movie 02F:0"
+msgid "Resistance over in Sector H-37 got hit this morning "
+msgstr ""
+
+#. FLICS/02F.TXT frame 60 (2/11)
+msgctxt "movie 02F:60"
+msgid "by a full battalion of WEC troopers and Mechs."
+msgstr ""
+
+#. FLICS/02F.TXT frame 120 (3/11)
+msgctxt "movie 02F:120"
+msgid "Word has it all the survivors from this morning's raid"
+msgstr ""
+
+#. FLICS/02F.TXT frame 180 (4/11)
+msgctxt "movie 02F:180"
+msgid "are being held for interrogation and ... experimentation."
+msgstr ""
+
+#. FLICS/02F.TXT frame 240 (5/11)
+msgctxt "movie 02F:240"
+msgid "Andrews is up for Insertion Reconnaissance.  "
+msgstr ""
+
+#. FLICS/02F.TXT frame 300 (6/11)
+msgctxt "movie 02F:300"
+msgid "The rest of the job falls to you, Captain.  "
+msgstr ""
+
+#. FLICS/02F.TXT frame 360 (7/11)
+msgctxt "movie 02F:360"
+msgid "Once Andrews confirms the coordinates, free the prisoners.  "
+msgstr ""
+
+#. FLICS/02F.TXT frame 420 (8/11)
+msgctxt "movie 02F:420"
+msgid "After you've freed the prisoners, "
+msgstr ""
+
+#. FLICS/02F.TXT frame 480 (9/11)
+msgctxt "movie 02F:480"
+msgid "Corporal Reaves will give you the extraction coordinates.  "
+msgstr ""
+
+#. FLICS/02F.TXT frame 540 (10/11)
+msgctxt "movie 02F:540"
+msgid "Consult your DataLink if you have any further questions.  "
+msgstr ""
+
+#. FLICS/02F.TXT frame 580 (11/11)
+msgctxt "movie 02F:580"
+msgid "We're counting on you, Captain. Good luck."
+msgstr ""
+
+#. FLICS/02G.TXT frame 20 (1/5)
+msgctxt "movie 02G:20"
+msgid "Insertion coordinates verified, Captain."
+msgstr ""
+
+#. FLICS/02G.TXT frame 80 (2/5)
+msgctxt "movie 02G:80"
+msgid "You'll be dropping in the middle of maximum security zone. "
+msgstr ""
+
+#. FLICS/02G.TXT frame 140 (3/5)
+msgctxt "movie 02G:140"
+msgid "Presence of ... Presence of enemy troops detected. "
+msgstr ""
+
+#. FLICS/02G.TXT frame 200 (4/5)
+msgctxt "movie 02G:200"
+msgid "Scanners show security grids, but I can't access them."
+msgstr ""
+
+#. FLICS/02G.TXT frame 260 (5/5)
+msgctxt "movie 02G:260"
+msgid "It's the best I can do, Sir, good luck. Andrews, out."
+msgstr ""
+
+#. FLICS/02H.TXT frame 30 (1/10)
+msgctxt "movie 02H:30"
+msgid "Should I send a thank you note to the Resistance for "
+msgstr ""
+
+#. FLICS/02H.TXT frame 90 (2/10)
+msgctxt "movie 02H:90"
+msgid "their contribution to our work on the mind probe, Doyle?"
+msgstr ""
+
+#. FLICS/02H.TXT frame 150 (3/10)
+msgctxt "movie 02H:150"
+msgid "Wait, you're not Doyle. Where's Doyle?"
+msgstr ""
+
+#. FLICS/02H.TXT frame 210 (4/10)
+msgctxt "movie 02H:210"
+msgid "I'll have his head for allowing you in here to distract me.  "
+msgstr ""
+
+#. FLICS/02H.TXT frame 270 (5/10)
+msgctxt "movie 02H:270"
+msgid "Get out at once! Oh, I see it now."
+msgstr ""
+
+#. FLICS/02H.TXT frame 330 (6/10)
+msgctxt "movie 02H:330"
+msgid "You're part of the Resistance, aren't you? "
+msgstr ""
+
+#. FLICS/02H.TXT frame 390 (7/10)
+msgctxt "movie 02H:390"
+msgid "If you've come for the prisoners, take them."
+msgstr ""
+
+#. FLICS/02H.TXT frame 450 (8/10)
+msgctxt "movie 02H:450"
+msgid "You see they'll be of no use to anyone now."
+msgstr ""
+
+#. FLICS/02H.TXT frame 510 (9/10)
+msgctxt "movie 02H:510"
+msgid "Take them back to your pitiful comrades  "
+msgstr ""
+
+#. FLICS/02H.TXT frame 570 (10/10)
+msgctxt "movie 02H:570"
+msgid "as a promise of the future from Doctor Gregor Hoffman."
+msgstr ""
+
+#. FLICS/02I.TXT frame 40 (1/6)
+msgctxt "movie 02I:40"
+msgid "We're jazzin' now, Tin Man."
+msgstr ""
+
+#. FLICS/02I.TXT frame 100 (2/6)
+msgctxt "movie 02I:100"
+msgid "I've established a link to a jump pad near "
+msgstr ""
+
+#. FLICS/02I.TXT frame 160 (3/6)
+msgctxt "movie 02I:160"
+msgid "the prisoners, but the Consortium is hot on my tail. "
+msgstr ""
+
+#. FLICS/02I.TXT frame 220 (4/6)
+msgctxt "movie 02I:220"
+msgid "I've got a real limited set of cross-relays this time."
+msgstr ""
+
+#. FLICS/02I.TXT frame 280 (5/6)
+msgctxt "movie 02I:280"
+msgid "Too little, and you aren't leaving. Too much, and you fry."
+msgstr ""
+
+#. FLICS/02I.TXT frame 340 (6/6)
+msgctxt "movie 02I:340"
+msgid "Spring the prisoners fast. I'll stay on as long as I can.  "
+msgstr ""
+
+#. FLICS/02J.TXT frame 0 (1/5)
+msgctxt "movie 02J:0"
+msgid "You're not going to shoot me? You must be with Central then."
+msgstr ""
+
+#. FLICS/02J.TXT frame 100 (2/5)
+msgctxt "movie 02J:100"
+msgid "If you're here to rescue me, let's get the hell out of here."
+msgstr ""
+
+#. FLICS/02J.TXT frame 150 (3/5)
+msgctxt "movie 02J:150"
+msgid "More guards are bound to show up soon."
+msgstr ""
+
+#. FLICS/02J.TXT frame 200 (4/5)
+msgctxt "movie 02J:200"
+msgid "Oh, by the way, nice idea to use the Silencer suit."
+msgstr ""
+
+#. FLICS/02J.TXT frame 260 (5/5)
+msgctxt "movie 02J:260"
+msgid "You really had me worried..."
+msgstr ""
+
+#. FLICS/02K.TXT frame 100 (1/5)
+msgctxt "movie 02K:100"
+msgid "Today the Resistance was struck a blow as they attempted"
+msgstr ""
+
+#. FLICS/02K.TXT frame 160 (2/5)
+msgctxt "movie 02K:160"
+msgid "to halt the production of vital medecines"
+msgstr ""
+
+#. FLICS/02K.TXT frame 220 (3/5)
+msgctxt "movie 02K:220"
+msgid "needed to stop an outbreak of Strebor Disease."
+msgstr ""
+
+#. FLICS/02K.TXT frame 280 (4/5)
+msgctxt "movie 02K:280"
+msgid "Twelve rebels were killed, and damage to the labs was heavy."
+msgstr ""
+
+#. FLICS/02K.TXT frame 340 (5/5)
+msgctxt "movie 02K:340"
+msgid "We have been assured that the work has only been slowed."
+msgstr ""

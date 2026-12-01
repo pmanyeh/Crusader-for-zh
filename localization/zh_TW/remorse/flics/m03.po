@@ -1,0 +1,300 @@
+# Crusader: No Remorse — zh_TW (flics/m03.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/03A.TXT frame 30 (1/2)
+msgctxt "movie 03A:30"
+msgid "Heard you botched the job, Captain. What happened?"
+msgstr ""
+
+#. FLICS/03A.TXT frame 90 (2/2)
+msgctxt "movie 03A:90"
+msgid "You get sloppy? Or did it go exactly like you planned, hm?"
+msgstr ""
+
+#. FLICS/03C.TXT frame 0 (1/10)
+msgctxt "movie 03C:0"
+msgid "We haven't been formally introduced, Captain."
+msgstr ""
+
+#. FLICS/03C.TXT frame 60 (2/10)
+msgctxt "movie 03C:60"
+msgid "Though after our first meeting, that's hardly surprising."
+msgstr ""
+
+#. FLICS/03C.TXT frame 130 (3/10)
+msgctxt "movie 03C:130"
+msgid "I'm Major Jo Anne Vargas."
+msgstr ""
+
+#. FLICS/03C.TXT frame 180 (4/10)
+msgctxt "movie 03C:180"
+msgid "I don't know how you got past the Doctor and his guards,"
+msgstr ""
+
+#. FLICS/03C.TXT frame 240 (5/10)
+msgctxt "movie 03C:240"
+msgid "but I hope he's on a slow shuttle to hell right now."
+msgstr ""
+
+#. FLICS/03C.TXT frame 320 (6/10)
+msgctxt "movie 03C:320"
+msgid "Anyway, thanks for getting me out of there."
+msgstr ""
+
+#. FLICS/03C.TXT frame 380 (7/10)
+msgctxt "movie 03C:380"
+msgid "And, even if no one else believes you, "
+msgstr ""
+
+#. FLICS/03C.TXT frame 440 (8/10)
+msgctxt "movie 03C:440"
+msgid "I know that you could not have saved the others.  "
+msgstr ""
+
+#. FLICS/03C.TXT frame 500 (9/10)
+msgctxt "movie 03C:500"
+msgid "To be honest, once Hoffman was done with them,"
+msgstr ""
+
+#. FLICS/03C.TXT frame 560 (10/10)
+msgctxt "movie 03C:560"
+msgid "there wasn't that much left to save anyway."
+msgstr ""
+
+#. FLICS/03D.TXT frame 0 (1/6)
+msgctxt "movie 03D:0"
+msgid "Glad to see that you're still in one piece, Tin Man.  "
+msgstr ""
+
+#. FLICS/03D.TXT frame 60 (2/6)
+msgctxt "movie 03D:60"
+msgid "My name's Troy Reaves. Most folks here call me Wizard, "
+msgstr ""
+
+#. FLICS/03D.TXT frame 120 (3/6)
+msgctxt "movie 03D:120"
+msgid "'cause I spend my time out-running Consortium gadget jockeys."
+msgstr ""
+
+#. FLICS/03D.TXT frame 180 (4/6)
+msgctxt "movie 03D:180"
+msgid "I'm what they call an extraction specialist."
+msgstr ""
+
+#. FLICS/03D.TXT frame 240 (5/6)
+msgctxt "movie 03D:240"
+msgid "I'm the one who's responsible for bringing you back..."
+msgstr ""
+
+#. FLICS/03D.TXT frame 300 (6/6)
+msgctxt "movie 03D:300"
+msgid "You might say your life rests in my hands. Remember that."
+msgstr ""
+
+#. FLICS/03E.TXT frame 0 (1/4)
+msgctxt "movie 03E:0"
+msgid "Hello Captain. "
+msgstr ""
+
+#. FLICS/03E.TXT frame 60 (2/4)
+msgctxt "movie 03E:60"
+msgid "I`m sorry about your last mission."
+msgstr ""
+
+#. FLICS/03E.TXT frame 120 (3/4)
+msgctxt "movie 03E:120"
+msgid "I`m sure you did everything you could. "
+msgstr ""
+
+#. FLICS/03E.TXT frame 210 (4/4)
+msgctxt "movie 03E:210"
+msgid "Don`t worry about Reaves and Cardova.  You can trust them."
+msgstr ""
+
+#. FLICS/03F.TXT frame 0 (1/11)
+msgctxt "movie 03F:0"
+msgid "The Resistance lost a lot of good people in that prison."
+msgstr ""
+
+#. FLICS/03F.TXT frame 60 (2/11)
+msgctxt "movie 03F:60"
+msgid "You're lucky that Major Vargas' report to Central "
+msgstr ""
+
+#. FLICS/03F.TXT frame 120 (3/11)
+msgctxt "movie 03F:120"
+msgid "cleared you of any complicity in the death of the others.  "
+msgstr ""
+
+#. FLICS/03F.TXT frame 180 (4/11)
+msgctxt "movie 03F:180"
+msgid "But that won't change some of the opinions around here."
+msgstr ""
+
+#. FLICS/03F.TXT frame 240 (5/11)
+msgctxt "movie 03F:240"
+msgid "While Reaves was waiting for you, he went skating their nets."
+msgstr ""
+
+#. FLICS/03F.TXT frame 300 (6/11)
+msgctxt "movie 03F:300"
+msgid "It seems that one of the WEC's new Mechs is being developed"
+msgstr ""
+
+#. FLICS/03F.TXT frame 380 (7/11)
+msgctxt "movie 03F:380"
+msgid "at an industrial complex near here."
+msgstr ""
+
+#. FLICS/03F.TXT frame 440 (8/11)
+msgctxt "movie 03F:440"
+msgid "Central would very much like to see the specs for it."
+msgstr ""
+
+#. FLICS/03F.TXT frame 510 (9/11)
+msgctxt "movie 03F:510"
+msgid "Cardova will handle the Insertion Reconnaissance."
+msgstr ""
+
+#. FLICS/03F.TXT frame 570 (10/11)
+msgctxt "movie 03F:570"
+msgid "After Reaves has the data, he'll power up the teleport pad."
+msgstr ""
+
+#. FLICS/03F.TXT frame 630 (11/11)
+msgctxt "movie 03F:630"
+msgid "I hope you have better luck this time. Dismissed, Captain."
+msgstr ""
+
+#. FLICS/03G.TXT frame 40 (1/6)
+msgctxt "movie 03G:40"
+msgid "Good news and bad news, Trooper."
+msgstr ""
+
+#. FLICS/03G.TXT frame 100 (2/6)
+msgctxt "movie 03G:100"
+msgid "The good news is that insertion coordinates are confirmed."
+msgstr ""
+
+#. FLICS/03G.TXT frame 160 (3/6)
+msgctxt "movie 03G:160"
+msgid "Bad news is that there's more security than I've ever seen."
+msgstr ""
+
+#. FLICS/03G.TXT frame 220 (4/6)
+msgctxt "movie 03G:220"
+msgid "Almost smells like a set up. Anyway, it's up to you now."
+msgstr ""
+
+#. FLICS/03G.TXT frame 280 (5/6)
+msgctxt "movie 03G:280"
+msgid "Let's see if you can pull this one off. "
+msgstr ""
+
+#. FLICS/03G.TXT frame 340 (6/6)
+msgctxt "movie 03G:340"
+msgid "Cardova, out."
+msgstr ""
+
+#. FLICS/03H.TXT frame 60 (1/11)
+msgctxt "movie 03H:60"
+msgid "What took you so long? I was getting tired of waiting on you."
+msgstr ""
+
+#. FLICS/03H.TXT frame 120 (2/11)
+msgctxt "movie 03H:120"
+msgid "Receiving the file now."
+msgstr ""
+
+#. FLICS/03H.TXT frame 180 (3/11)
+msgctxt "movie 03H:180"
+msgid "Wait, I'm losing signal strength! "
+msgstr ""
+
+#. FLICS/03H.TXT frame 240 (4/11)
+msgctxt "movie 03H:240"
+msgid "All right! Switching filters to patch in an amplifier..."
+msgstr ""
+
+#. FLICS/03H.TXT frame 320 (5/11)
+msgctxt "movie 03H:320"
+msgid "And... that's it!"
+msgstr ""
+
+#. FLICS/03H.TXT frame 370 (6/11)
+msgctxt "movie 03H:370"
+msgid "File transfer complete."
+msgstr ""
+
+#. FLICS/03H.TXT frame 420 (7/11)
+msgctxt "movie 03H:420"
+msgid "You might have a future in this business after all, Tin Man."
+msgstr ""
+
+#. FLICS/03H.TXT frame 480 (8/11)
+msgctxt "movie 03H:480"
+msgid "I don't know what that was, but you'd better get out of there.  "
+msgstr ""
+
+#. FLICS/03H.TXT frame 540 (9/11)
+msgctxt "movie 03H:540"
+msgid "Could mean that the sniffers have locked on to your position."
+msgstr ""
+
+#. FLICS/03H.TXT frame 600 (10/11)
+msgctxt "movie 03H:600"
+msgid "So hot foot it to the jump pad... "
+msgstr ""
+
+#. FLICS/03H.TXT frame 640 (11/11)
+msgctxt "movie 03H:640"
+msgid "on level 1. If you don't get there fast, you're a pedestrian."
+msgstr ""
+
+#. FLICS/03I.TXT frame 40 (1/3)
+msgctxt "movie 03I:40"
+msgid "What's going on, Tin Man? Where's the file?  "
+msgstr ""
+
+#. FLICS/03I.TXT frame 100 (2/3)
+msgctxt "movie 03I:100"
+msgid "No clue what happened, but without the files, we're history."
+msgstr ""
+
+#. FLICS/03I.TXT frame 160 (3/3)
+msgctxt "movie 03I:160"
+msgid "Just like you. No data, no extraction, Tin Man. Wizard, out."
+msgstr ""
+
+#. FLICS/03J.TXT frame 100 (1/5)
+msgctxt "movie 03J:100"
+msgid "In a press release issued from the WEC information bureau,"
+msgstr ""
+
+#. FLICS/03J.TXT frame 160 (2/5)
+msgctxt "movie 03J:160"
+msgid "the Consortium is proud that the Senate unanimously voted"
+msgstr ""
+
+#. FLICS/03J.TXT frame 220 (3/5)
+msgctxt "movie 03J:220"
+msgid "in favor of Chairman Draygan's Zero Tolerance policy."
+msgstr ""
+
+#. FLICS/03J.TXT frame 300 (4/5)
+msgctxt "movie 03J:300"
+msgid "Give up, rebels, there's nowhere to hide now.  "
+msgstr ""
+
+#. FLICS/03J.TXT frame 350 (5/5)
+msgctxt "movie 03J:350"
+msgid "Back to you, Trina..."
+msgstr ""

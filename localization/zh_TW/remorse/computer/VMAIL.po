@@ -1,0 +1,15 @@
+# Crusader: No Remorse — zh_TW (computer/VMAIL.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. VMAIL (0367:0065)
+msgctxt "computer"
+msgid "KILL BOARD:^-----------^Guards: {num1}^Soldiers: {num2}^Storm troopers: {num3}^Elite troopers: {num4}^Enforcers: {num5}^^Androids: {num6}^Thermatrons: {num7}^Vetrons: {num8}^Solartrons: {num9}"
+msgstr ""

@@ -1,0 +1,335 @@
+# Crusader: No Remorse — zh_TW (flics/m06.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/06A.TXT frame 100 (1/10)
+msgctxt "movie 06A:100"
+msgid "The Consortium was tipped off about the raid on the center."
+msgstr ""
+
+#. FLICS/06A.TXT frame 160 (2/10)
+msgctxt "movie 06A:160"
+msgid "Our sensors detected a brief burst of electronic activity,"
+msgstr ""
+
+#. FLICS/06A.TXT frame 230 (3/10)
+msgctxt "movie 06A:230"
+msgid "now determined to be a high-speed encrypted message,"
+msgstr ""
+
+#. FLICS/06A.TXT frame 290 (4/10)
+msgctxt "movie 06A:290"
+msgid "only minutes before your insertion into the area."
+msgstr ""
+
+#. FLICS/06A.TXT frame 350 (5/10)
+msgctxt "movie 06A:350"
+msgid "The message was so short that we couldn't get a fix on it."
+msgstr ""
+
+#. FLICS/06A.TXT frame 430 (6/10)
+msgctxt "movie 06A:430"
+msgid "We are getting much closer to breaking the Cypher chip."
+msgstr ""
+
+#. FLICS/06A.TXT frame 490 (7/10)
+msgctxt "movie 06A:490"
+msgid "Our one advantage in doing so relies on our ability to "
+msgstr ""
+
+#. FLICS/06A.TXT frame 550 (8/10)
+msgctxt "movie 06A:550"
+msgid "keep them from learning that we can decipher their messages. "
+msgstr ""
+
+#. FLICS/06A.TXT frame 630 (9/10)
+msgctxt "movie 06A:630"
+msgid "It is imperative that you discover the identity "
+msgstr ""
+
+#. FLICS/06A.TXT frame 690 (10/10)
+msgctxt "movie 06A:690"
+msgid "of the Consortium mole. Maxis, out."
+msgstr ""
+
+#. FLICS/06B.TXT frame 80 (1/8)
+msgctxt "movie 06B:80"
+msgid "I heard about what happened to the communications center. "
+msgstr ""
+
+#. FLICS/06B.TXT frame 140 (2/8)
+msgctxt "movie 06B:140"
+msgid "I'm sorry."
+msgstr ""
+
+#. FLICS/06B.TXT frame 200 (3/8)
+msgctxt "movie 06B:200"
+msgid "It's really hard to lose good people..."
+msgstr ""
+
+#. FLICS/06B.TXT frame 310 (4/8)
+msgctxt "movie 06B:310"
+msgid "There`s talk that it was a set up, "
+msgstr ""
+
+#. FLICS/06B.TXT frame 370 (5/8)
+msgctxt "movie 06B:370"
+msgid "but nobody seems to be considering the possibility that"
+msgstr ""
+
+#. FLICS/06B.TXT frame 430 (6/8)
+msgctxt "movie 06B:430"
+msgid "maybe the leak isn't here at the base."
+msgstr ""
+
+#. FLICS/06B.TXT frame 490 (7/8)
+msgctxt "movie 06B:490"
+msgid "What if the Consortium has a mole deep inside Central?"
+msgstr ""
+
+#. FLICS/06B.TXT frame 550 (8/8)
+msgctxt "movie 06B:550"
+msgid "Where would we be then?"
+msgstr ""
+
+#. FLICS/06D.TXT frame 0 (1/6)
+msgctxt "movie 06D:0"
+msgid "You know, the more I think about it, Tin Man,"
+msgstr ""
+
+#. FLICS/06D.TXT frame 60 (2/6)
+msgctxt "movie 06D:60"
+msgid "the more I've got to wonder why all the secrecy on that last mission."
+msgstr ""
+
+#. FLICS/06D.TXT frame 120 (3/6)
+msgctxt "movie 06D:120"
+msgid "Why did the Colonel come in and give me such grief?"
+msgstr ""
+
+#. FLICS/06D.TXT frame 180 (4/6)
+msgctxt "movie 06D:180"
+msgid "Usually it's the Sergeant looking over my shoulder.  "
+msgstr ""
+
+#. FLICS/06D.TXT frame 240 (5/6)
+msgctxt "movie 06D:240"
+msgid "But at least she lets me do my work my way...  "
+msgstr ""
+
+#. FLICS/06D.TXT frame 300 (6/6)
+msgctxt "movie 06D:300"
+msgid "Makes you wonder who you can trust."
+msgstr ""
+
+#. FLICS/06E.TXT frame 0 (1/12)
+msgctxt "movie 06E:0"
+msgid "The WEC is stockpiling large amounts of nerve gas, with"
+msgstr ""
+
+#. FLICS/06E.TXT frame 60 (2/12)
+msgctxt "movie 06E:60"
+msgid "which they intend to eradicate the Resistance in our Sector.  "
+msgstr ""
+
+#. FLICS/06E.TXT frame 120 (3/12)
+msgctxt "movie 06E:120"
+msgid "Thousands of innocent Civilians will die as well."
+msgstr ""
+
+#. FLICS/06E.TXT frame 200 (4/12)
+msgctxt "movie 06E:200"
+msgid "According to the analysis of the data from the last missions,"
+msgstr ""
+
+#. FLICS/06E.TXT frame 260 (5/12)
+msgctxt "movie 06E:260"
+msgid "Senator Snell knows the location of this stockpile.  "
+msgstr ""
+
+#. FLICS/06E.TXT frame 320 (6/12)
+msgctxt "movie 06E:320"
+msgid "It's up to you to escort the Senator out of that nice, "
+msgstr ""
+
+#. FLICS/06E.TXT frame 380 (7/12)
+msgctxt "movie 06E:380"
+msgid "safe, government complex he's holed up in, and"
+msgstr ""
+
+#. FLICS/06E.TXT frame 440 (8/12)
+msgctxt "movie 06E:440"
+msgid "bring him to the high-tech comforts that we have to offer."
+msgstr ""
+
+#. FLICS/06E.TXT frame 500 (9/12)
+msgctxt "movie 06E:500"
+msgid "Brooks will handle the Insertion Reconnaissance on this one."
+msgstr ""
+
+#. FLICS/06E.TXT frame 560 (10/12)
+msgctxt "movie 06E:560"
+msgid "Once you've got the Senator, Reaves will arrange extraction."
+msgstr ""
+
+#. FLICS/06E.TXT frame 620 (11/12)
+msgctxt "movie 06E:620"
+msgid "Consult your DataLink, if you have any further questions.  "
+msgstr ""
+
+#. FLICS/06E.TXT frame 680 (12/12)
+msgctxt "movie 06E:680"
+msgid "Dismissed."
+msgstr ""
+
+#. FLICS/06F.TXT frame 60 (1/4)
+msgctxt "movie 06F:60"
+msgid "Insertion coordinates verified. Directly into target complex.  "
+msgstr ""
+
+#. FLICS/06F.TXT frame 120 (2/4)
+msgctxt "movie 06F:120"
+msgid "Snell's presence on level two verified."
+msgstr ""
+
+#. FLICS/06F.TXT frame 180 (3/4)
+msgctxt "movie 06F:180"
+msgid "One more thing - I'm gonna be monitoring everything you do."
+msgstr ""
+
+#. FLICS/06F.TXT frame 240 (4/4)
+msgctxt "movie 06F:240"
+msgid "Brooks, out."
+msgstr ""
+
+#. FLICS/06G.TXT frame 0 (1/9)
+msgctxt "movie 06G:0"
+msgid "I suppose you're the one I've been hearing rumors about."
+msgstr ""
+
+#. FLICS/06G.TXT frame 60 (2/9)
+msgctxt "movie 06G:60"
+msgid "Gone to the Resistance, or something like that, I believe?"
+msgstr ""
+
+#. FLICS/06G.TXT frame 120 (3/9)
+msgctxt "movie 06G:120"
+msgid "I don't suppose you'd care to negotiate about this."
+msgstr ""
+
+#. FLICS/06G.TXT frame 180 (4/9)
+msgctxt "movie 06G:180"
+msgid "They must pay you a lot to turn you against the Consortium. "
+msgstr ""
+
+#. FLICS/06G.TXT frame 240 (5/9)
+msgctxt "movie 06G:240"
+msgid "But name a figure. I can afford it."
+msgstr ""
+
+#. FLICS/06G.TXT frame 300 (6/9)
+msgctxt "movie 06G:300"
+msgid "Come on, name your price and you can walk out of here,"
+msgstr ""
+
+#. FLICS/06G.TXT frame 360 (7/9)
+msgctxt "movie 06G:360"
+msgid "do whatever you want. Buy yourself a seat on the Senate. "
+msgstr ""
+
+#. FLICS/06G.TXT frame 420 (8/9)
+msgctxt "movie 06G:420"
+msgid "Or maybe a quiet position as a "
+msgstr ""
+
+#. FLICS/06G.TXT frame 480 (9/9)
+msgctxt "movie 06G:480"
+msgid "corporate CEO somewhere exotic..."
+msgstr ""
+
+#. FLICS/06H.TXT frame 50 (1/4)
+msgctxt "movie 06H:50"
+msgid "He could talk an old man out of his dentures, couldn't he?"
+msgstr ""
+
+#. FLICS/06H.TXT frame 110 (2/4)
+msgctxt "movie 06H:110"
+msgid "The Wizard's here to help. Shove the Senator onto that "
+msgstr ""
+
+#. FLICS/06H.TXT frame 170 (3/4)
+msgctxt "movie 06H:170"
+msgid "teleport pad and he's Central's problem, not ours.  "
+msgstr ""
+
+#. FLICS/06H.TXT frame 230 (4/4)
+msgctxt "movie 06H:230"
+msgid "Wizard, out."
+msgstr ""
+
+#. FLICS/06I.TXT frame 0 (1/3)
+msgctxt "movie 06I:0"
+msgid "Fine, I'll go along with you, if I must."
+msgstr ""
+
+#. FLICS/06I.TXT frame 60 (2/3)
+msgctxt "movie 06I:60"
+msgid "But I can promise you I'll be out within a matter of days. "
+msgstr ""
+
+#. FLICS/06I.TXT frame 120 (3/3)
+msgctxt "movie 06I:120"
+msgid "But you know who they'll blame for that, Silencer?"
+msgstr ""
+
+#. FLICS/06J.TXT frame 100 (1/9)
+msgctxt "movie 06J:100"
+msgid "The Department of Global Health and Education announced that "
+msgstr ""
+
+#. FLICS/06J.TXT frame 160 (2/9)
+msgctxt "movie 06J:160"
+msgid "construction of the John Enders Orbital Facility is complete."
+msgstr ""
+
+#. FLICS/06J.TXT frame 220 (3/9)
+msgctxt "movie 06J:220"
+msgid "Once it is fully on-line, this laboratory will be used "
+msgstr ""
+
+#. FLICS/06J.TXT frame 280 (4/9)
+msgctxt "movie 06J:280"
+msgid "to test new serums used to combat virulent diseases. "
+msgstr ""
+
+#. FLICS/06J.TXT frame 340 (5/9)
+msgctxt "movie 06J:340"
+msgid "According to Dr. Beal, supervisor of the Department "
+msgstr ""
+
+#. FLICS/06J.TXT frame 400 (6/9)
+msgctxt "movie 06J:400"
+msgid "of Global Health and Education, the orbital platform makes  "
+msgstr ""
+
+#. FLICS/06J.TXT frame 460 (7/9)
+msgctxt "movie 06J:460"
+msgid "an excellent quarantine facility. What a wonderful way of "
+msgstr ""
+
+#. FLICS/06J.TXT frame 520 (8/9)
+msgctxt "movie 06J:520"
+msgid "advancing the welfare of Citizens everywhere. "
+msgstr ""
+
+#. FLICS/06J.TXT frame 580 (9/9)
+msgctxt "movie 06J:580"
+msgid "Back to you, Josh..."
+msgstr ""

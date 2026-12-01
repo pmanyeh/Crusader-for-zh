@@ -1,0 +1,85 @@
+# Crusader: No Regret — zh_TW (ui/ui.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Regret zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. ComputerGump: bottom pagination prompt
+msgctxt "ui"
+msgid "<MORE>"
+msgstr ""
+
+#. CruMenuGump: main menu button
+msgctxt "ui"
+msgid "NEW GAME"
+msgstr ""
+
+#. CruMenuGump: main menu button
+msgctxt "ui"
+msgid "LOAD GAME"
+msgstr ""
+
+#. CruMenuGump: main menu button
+msgctxt "ui"
+msgid "SAVE GAME"
+msgstr ""
+
+#. CruMenuGump: main menu button
+msgctxt "ui"
+msgid "OPTIONS"
+msgstr ""
+
+#. CruMenuGump: main menu button
+msgctxt "ui"
+msgid "CREDITS"
+msgstr ""
+
+#. CruMenuGump: main menu button
+msgctxt "ui"
+msgid "QUIT"
+msgstr ""
+
+#. DifficultyGump: header banner
+msgctxt "ui"
+msgid "SELECT DIFFICULTY"
+msgstr ""
+
+#. DifficultyGump: difficulty 1 (easiest)
+msgctxt "ui"
+msgid "NO SWEAT"
+msgstr ""
+
+#. DifficultyGump: difficulty 2 (normal)
+msgctxt "ui"
+msgid "WEEKEND WARRIOR"
+msgstr ""
+
+#. DifficultyGump: difficulty 3 (hard)
+msgctxt "ui"
+msgid "LOOSE CANNON"
+msgstr ""
+
+#. QuitGump: quit confirmation prompt
+msgctxt "ui"
+msgid "QUIT TO DOS?"
+msgstr ""
+
+#. QuitGump / WeaselGump: confirm button
+msgctxt "ui"
+msgid "YES"
+msgstr ""
+
+#. QuitGump / WeaselGump: cancel button
+msgctxt "ui"
+msgid "NO"
+msgstr ""
+
+#. DifficultyGump: difficulty 4 (Regret hardest)
+msgctxt "ui"
+msgid "NO REGRET"
+msgstr ""

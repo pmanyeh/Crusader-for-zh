@@ -1,0 +1,255 @@
+# Crusader: No Remorse — zh_TW (flics/m01.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/01A.TXT frame 105 (1/14)
+msgctxt "movie 01A:105"
+msgid "First, let me say welcome to the Resistance, Captain."
+msgstr ""
+
+#. FLICS/01A.TXT frame 170 (2/14)
+msgctxt "movie 01A:170"
+msgid "I'm sure you realize that Central thinks you're a spy. "
+msgstr ""
+
+#. FLICS/01A.TXT frame 230 (3/14)
+msgctxt "movie 01A:230"
+msgid "but I've reviewed your tapes and I think I understand you.   "
+msgstr ""
+
+#. FLICS/01A.TXT frame 320 (4/14)
+msgctxt "movie 01A:320"
+msgid "Enough so that I've persuaded Central to give you a chance."
+msgstr ""
+
+#. FLICS/01A.TXT frame 380 (5/14)
+msgctxt "movie 01A:380"
+msgid "One shot, to prove your sudden change of heart."
+msgstr ""
+
+#. FLICS/01A.TXT frame 440 (6/14)
+msgctxt "movie 01A:440"
+msgid "You will lead an attack to take a Consortium refinery off-line,"
+msgstr ""
+
+#. FLICS/01A.TXT frame 500 (7/14)
+msgctxt "movie 01A:500"
+msgid "Permanently!"
+msgstr ""
+
+#. FLICS/01A.TXT frame 530 (8/14)
+msgctxt "movie 01A:530"
+msgid "An informant will provide you with a security card"
+msgstr ""
+
+#. FLICS/01A.TXT frame 590 (9/14)
+msgctxt "movie 01A:590"
+msgid "that will allow you entrance into the facility."
+msgstr ""
+
+#. FLICS/01A.TXT frame 650 (10/14)
+msgctxt "movie 01A:650"
+msgid "Your main objective is the thermal coupler on level 4.  "
+msgstr ""
+
+#. FLICS/01A.TXT frame 710 (11/14)
+msgctxt "movie 01A:710"
+msgid "Once you have placed the PAC, our extraction specialist "
+msgstr ""
+
+#. FLICS/01A.TXT frame 770 (12/14)
+msgctxt "movie 01A:770"
+msgid "will give you the coordinates of the nearest teleport pad.  "
+msgstr ""
+
+#. FLICS/01A.TXT frame 830 (13/14)
+msgctxt "movie 01A:830"
+msgid "Consult your DataLink if you have any further questions.  "
+msgstr ""
+
+#. FLICS/01A.TXT frame 890 (14/14)
+msgctxt "movie 01A:890"
+msgid "Good luck. Maxis, out."
+msgstr ""
+
+#. FLICS/01B.TXT frame 0 (1/7)
+msgctxt "movie 01B:0"
+msgid "Here's a security card to get you past level three.  "
+msgstr ""
+
+#. FLICS/01B.TXT frame 60 (2/7)
+msgctxt "movie 01B:60"
+msgid "Watch out on level four though, there are a lot of Mechs. "
+msgstr ""
+
+#. FLICS/01B.TXT frame 120 (3/7)
+msgctxt "movie 01B:120"
+msgid "Tell Central to find someone else to handle the meetings.  "
+msgstr ""
+
+#. FLICS/01B.TXT frame 195 (4/7)
+msgctxt "movie 01B:195"
+msgid "I'm jeopardizing my cover by being here.  "
+msgstr ""
+
+#. FLICS/01B.TXT frame 250 (5/7)
+msgctxt "movie 01B:250"
+msgid "I'm just a scientist."
+msgstr ""
+
+#. FLICS/01B.TXT frame 280 (6/7)
+msgctxt "movie 01B:280"
+msgid "People are getting suspicious back at the lab."
+msgstr ""
+
+#. FLICS/01B.TXT frame 340 (7/7)
+msgctxt "movie 01B:340"
+msgid "Hurry! The guards are coming!"
+msgstr ""
+
+#. FLICS/01C.TXT frame 50 (1/6)
+msgctxt "movie 01C:50"
+msgid "Mission accomplished. Nice job, Tin Man!"
+msgstr ""
+
+#. FLICS/01C.TXT frame 110 (2/6)
+msgctxt "movie 01C:110"
+msgid "I'm the Wizard, with your ticket out of here. "
+msgstr ""
+
+#. FLICS/01C.TXT frame 170 (3/6)
+msgctxt "movie 01C:170"
+msgid "Fire up your servos and get to the teleport pad on level 4.  "
+msgstr ""
+
+#. FLICS/01C.TXT frame 230 (4/6)
+msgctxt "movie 01C:230"
+msgid "I had to rewire transport grids for three whole Sectors. "
+msgstr ""
+
+#. FLICS/01C.TXT frame 290 (5/6)
+msgctxt "movie 01C:290"
+msgid "I can't guarantee if I'll be able to hold it for long."
+msgstr ""
+
+#. FLICS/01C.TXT frame 350 (6/6)
+msgctxt "movie 01C:350"
+msgid "So you'd best be quick. Wizard, out."
+msgstr ""
+
+#. FLICS/01D.TXT frame 50 (1/17)
+msgctxt "movie 01D:50"
+msgid "The Vigilance Program is a very risky proposition."
+msgstr ""
+
+#. FLICS/01D.TXT frame 110 (2/17)
+msgctxt "movie 01D:110"
+msgid "Even for something as admirable as "
+msgstr ""
+
+#. FLICS/01D.TXT frame 170 (3/17)
+msgctxt "movie 01D:170"
+msgid "helping to rid us of the Resistance nuisance."
+msgstr ""
+
+#. FLICS/01D.TXT frame 228 (4/17)
+msgctxt "movie 01D:228"
+msgid "Politics is a risky business, Senator Snell."
+msgstr ""
+
+#. FLICS/01D.TXT frame 281 (5/17)
+msgctxt "movie 01D:281"
+msgid "You shouldn't be in it if you don't want to take chances."
+msgstr ""
+
+#. FLICS/01D.TXT frame 370 (6/17)
+msgctxt "movie 01D:370"
+msgid "Besides, everything is already in place."
+msgstr ""
+
+#. FLICS/01D.TXT frame 441 (7/17)
+msgctxt "movie 01D:441"
+msgid "Once the public sees the significant... breakthroughs "
+msgstr ""
+
+#. FLICS/01D.TXT frame 490 (8/17)
+msgctxt "movie 01D:490"
+msgid "that the Vigilance Program can provide, Mr. Chairman,"
+msgstr ""
+
+#. FLICS/01D.TXT frame 530 (9/17)
+msgctxt "movie 01D:530"
+msgid "I'm certain that no one will object to keeping the, uh..."
+msgstr ""
+
+#. FLICS/01D.TXT frame 580 (10/17)
+msgctxt "movie 01D:580"
+msgid "Status quo, Doctor? Exactly. "
+msgstr ""
+
+#. FLICS/01D.TXT frame 661 (11/17)
+msgctxt "movie 01D:661"
+msgid "And once the Resistance has been crushed, who would not "
+msgstr ""
+
+#. FLICS/01D.TXT frame 715 (12/17)
+msgctxt "movie 01D:715"
+msgid "vote for the visionary leaders who brought world peace?"
+msgstr ""
+
+#. FLICS/01D.TXT frame 841 (13/17)
+msgctxt "movie 01D:841"
+msgid "Make sure that the other Senators approve the funding, "
+msgstr ""
+
+#. FLICS/01D.TXT frame 910 (14/17)
+msgctxt "movie 01D:910"
+msgid "and I'll see that Vigilance's first use targets "
+msgstr ""
+
+#. FLICS/01D.TXT frame 960 (15/17)
+msgctxt "movie 01D:960"
+msgid "your concerns."
+msgstr ""
+
+#. FLICS/01D.TXT frame 1000 (16/17)
+msgctxt "movie 01D:1000"
+msgid "Providing, of course, that Doctor Hoffman's experiments "
+msgstr ""
+
+#. FLICS/01D.TXT frame 1095 (17/17)
+msgctxt "movie 01D:1095"
+msgid "prove more successful than some of his others..."
+msgstr ""
+
+#. FLICS/01E.TXT frame 100 (1/5)
+msgctxt "movie 01E:100"
+msgid "The Resistance firebombed an Allotment Center in Sector A-17."
+msgstr ""
+
+#. FLICS/01E.TXT frame 180 (2/5)
+msgctxt "movie 01E:180"
+msgid "Thousands of innocent Citizens will have no food for weeks.  "
+msgstr ""
+
+#. FLICS/01E.TXT frame 260 (3/5)
+msgctxt "movie 01E:260"
+msgid "Firefighters are struggling to put out the blaze."
+msgstr ""
+
+#. FLICS/01E.TXT frame 340 (4/5)
+msgctxt "movie 01E:340"
+msgid "There has been no word yet on the number of casualties. "
+msgstr ""
+
+#. FLICS/01E.TXT frame 400 (5/5)
+msgctxt "movie 01E:400"
+msgid "Officials speculate that several hundred were killed in the attack."
+msgstr ""

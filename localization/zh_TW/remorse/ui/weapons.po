@@ -1,0 +1,205 @@
+# Crusader: No Remorse — zh_TW (ui/weapons.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. remorseweapons.ini [BA-40]
+msgctxt "weapon"
+msgid "BA-40"
+msgstr ""
+
+#. remorseweapons.ini [BA-41]
+msgctxt "weapon"
+msgid "BA-41"
+msgstr ""
+
+#. remorseweapons.ini [PA-21]
+msgctxt "weapon"
+msgid "PA-21"
+msgstr ""
+
+#. remorseweapons.ini [EM-4]
+msgctxt "weapon"
+msgid "EM-4"
+msgstr ""
+
+#. remorseweapons.ini [SG-A1]
+msgctxt "weapon"
+msgid "SG-A1"
+msgstr ""
+
+#. remorseweapons.ini [RP-22]
+msgctxt "weapon"
+msgid "RP-22"
+msgstr ""
+
+#. remorseweapons.ini [RP-32]
+msgctxt "weapon"
+msgid "RP-32"
+msgstr ""
+
+#. remorseweapons.ini [AR-7]
+msgctxt "weapon"
+msgid "AR-7"
+msgstr ""
+
+#. remorseweapons.ini [GL-303]
+msgctxt "weapon"
+msgid "GL-303"
+msgstr ""
+
+#. remorseweapons.ini [PA-31]
+msgctxt "weapon"
+msgid "PA-31"
+msgstr ""
+
+#. remorseweapons.ini [PL-1]
+msgctxt "weapon"
+msgid "PL-1"
+msgstr ""
+
+#. remorseweapons.ini [AC-88]
+msgctxt "weapon"
+msgid "AC-88"
+msgstr ""
+
+#. remorseweapons.ini [UV-9]
+msgctxt "weapon"
+msgid "UV-9"
+msgstr ""
+
+#. remorseweapons.ini [BA-41 CLIP]
+msgctxt "weapon"
+msgid "BA-41 CLIP"
+msgstr ""
+
+#. remorseweapons.ini [SG-A1 CLIP]
+msgctxt "weapon"
+msgid "SG-A1 CLIP"
+msgstr ""
+
+#. remorseweapons.ini [RP-22 CLIP]
+msgctxt "weapon"
+msgid "RP-22 CLIP"
+msgstr ""
+
+#. remorseweapons.ini [AR-7 CLIP]
+msgctxt "weapon"
+msgid "AR-7 CLIP"
+msgstr ""
+
+#. remorseweapons.ini [GL-303 CLIP]
+msgctxt "weapon"
+msgid "GL-303 CLIP"
+msgstr ""
+
+#. remorseweapons.ini [GRENADE]
+msgctxt "weapon"
+msgid "GRENADE"
+msgstr ""
+
+#. remorseweapons.ini [CONCUSSION GRENADE]
+msgctxt "weapon"
+msgid "CONCUSSION GRENADE"
+msgstr ""
+
+#. remorseweapons.ini [NERVE GAS GRENADE]
+msgctxt "weapon"
+msgid "NERVE GAS GRENADE"
+msgstr ""
+
+#. remorseweapons.ini [EMP GRENADE]
+msgctxt "weapon"
+msgid "EMP GRENADE"
+msgstr ""
+
+#. remorseweapons.ini [SPIDER BOMB]
+msgctxt "weapon"
+msgid "SPIDER BOMB"
+msgstr ""
+
+#. remorseweapons.ini [LAND MINE]
+msgctxt "weapon"
+msgid "LAND MINE"
+msgstr ""
+
+#. remorseweapons.ini [BLAST PAC]
+msgctxt "weapon"
+msgid "BLAST PAC"
+msgstr ""
+
+#. remorseweapons.ini [FUSION PAC]
+msgctxt "weapon"
+msgid "FUSION PAC"
+msgstr ""
+
+#. remorseweapons.ini [MEDICAL KIT]
+msgctxt "weapon"
+msgid "MEDICAL KIT"
+msgstr ""
+
+#. remorseweapons.ini [DATA LINK]
+msgctxt "weapon"
+msgid "DATA LINK"
+msgstr ""
+
+#. remorseweapons.ini [INHIBITOR]
+msgctxt "weapon"
+msgid "INHIBITOR"
+msgstr ""
+
+#. remorseweapons.ini [IONIC GENERATOR]
+msgctxt "weapon"
+msgid "IONIC GENERATOR"
+msgstr ""
+
+#. remorseweapons.ini [ENERGY CUBE]
+msgctxt "weapon"
+msgid "ENERGY CUBE"
+msgstr ""
+
+#. remorseweapons.ini [PLASMA GENERATOR]
+msgctxt "weapon"
+msgid "PLASMA GENERATOR"
+msgstr ""
+
+#. remorseweapons.ini [DET PAC]
+msgctxt "weapon"
+msgid "DET PAC"
+msgstr ""
+
+#. remorseweapons.ini [GRAVITON GENERATOR]
+msgctxt "weapon"
+msgid "GRAVITON GENERATOR"
+msgstr ""
+
+#. remorseweapons.ini [CHEMICAL BATTERY]
+msgctxt "weapon"
+msgid "CHEMICAL BATTERY"
+msgstr ""
+
+#. remorseweapons.ini [FUSION BATTERY]
+msgctxt "weapon"
+msgid "FUSION BATTERY"
+msgstr ""
+
+#. remorseweapons.ini [FISSION BATTERY]
+msgctxt "weapon"
+msgid "FISSION BATTERY"
+msgstr ""
+
+#. remorseweapons.ini [CREDITS]
+msgctxt "weapon"
+msgid "CREDITS"
+msgstr ""
+
+#. remorseweapons.ini [KEYCARD]
+msgctxt "weapon"
+msgid "KEYCARD"
+msgstr ""

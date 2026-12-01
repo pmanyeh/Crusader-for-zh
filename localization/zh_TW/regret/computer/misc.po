@@ -1,0 +1,80 @@
+# Crusader: No Regret — zh_TW (computer/misc.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Regret zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. MONITNS (0102:0039)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM-----------------^^Unable to Access Monitor^Red Alert in Progress"
+msgstr ""
+
+#. MONITNS (0102:01CA)
+msgctxt "computer"
+msgid "There is more than one Value box in range with the same link"
+msgstr ""
+
+#. ELEVATOR (0190:0087)
+msgctxt "computer"
+msgid "Quality is less than 100!"
+msgstr ""
+
+#. TELEPAD (01DB:0228)
+msgctxt "computer"
+msgid "SORRY, NO CODE!"
+msgstr ""
+
+#. SECURNS (03FB:0302)
+msgctxt "computer"
+msgid "NETLINK BUSY. ^^Attempt to connect at a later time."
+msgstr ""
+
+#. SECURNS (03FB:0385)
+msgctxt "computer"
+msgid "OUT OF ORDER"
+msgstr ""
+
+#. SECUREW (043D:0302)
+msgctxt "computer"
+msgid "NETLIMK BUSY. ^^Attempt to connect at a later time."
+msgstr ""
+
+#. KEYPADNS (044B:00BB)
+msgctxt "computer"
+msgid "Cheaters Menu^_____________^^Select a mission^number (1-10)^and Col. Shepherd^will assign it to you."
+msgstr ""
+
+#. KEYPADNS (044B:0157)
+msgctxt "computer"
+msgid "Wow! Mission {num} sounds fun. Good luck!"
+msgstr ""
+
+#. KEYPADNS (044B:0308)
+msgctxt "computer"
+msgid "VIDEO PLAYER^_____________^^Mission video 0-72^Mission MVAs 73-89^Game Flicks  90-102"
+msgstr ""
+
+#. WATCHNS (04C6:00FB)
+msgctxt "computer"
+msgid "SECURITY OPS^_____________^^CODE RED IN PROGRESS.^UNABLE TO ACCESS CENTRAL SECURITY."
+msgstr ""
+
+#. WATCHEW (04DE:00FB)
+msgctxt "computer"
+msgid "SECURITY OPS^_____________^^^CODE RED IN PROGRESS.^UNABLE TO ACCESS CENTRAL SECURITY."
+msgstr ""
+
+#. MORPH_5 (0605:0171)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^^ ^You have now activated the Morphing Security System.^ ^Have a nice day!"
+msgstr ""
+
+#. DOOR3 (0A06:24AE)
+msgctxt "computer"
+msgid "MISSING DOOR EDGE"
+msgstr ""

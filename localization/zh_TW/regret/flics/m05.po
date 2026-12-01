@@ -1,0 +1,295 @@
+# Crusader: No Regret — zh_TW (flics/m05.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Regret zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/05A.IFF frame 22 (1/9)
+msgctxt "movie 05A:22"
+msgid "We've analyzed the data that you downloaded."
+msgstr ""
+
+#. FLICS/05A.IFF frame 59 (2/9)
+msgctxt "movie 05A:59"
+msgid "The prisoners are located on level 4."
+msgstr ""
+
+#. FLICS/05A.IFF frame 113 (3/9)
+msgctxt "movie 05A:113"
+msgid "I'll program the tram to get you as close as possible."
+msgstr ""
+
+#. FLICS/05A.IFF frame 160 (4/9)
+msgctxt "movie 05A:160"
+msgid "There are some hard-core defense measures "
+msgstr ""
+
+#. FLICS/05A.IFF frame 183 (5/9)
+msgctxt "movie 05A:183"
+msgid "waiting for you in that area."
+msgstr ""
+
+#. FLICS/05A.IFF frame 205 (6/9)
+msgctxt "movie 05A:205"
+msgid "It's a high security section, Captain, "
+msgstr ""
+
+#. FLICS/05A.IFF frame 227 (7/9)
+msgctxt "movie 05A:227"
+msgid "so expect heavy resistance."
+msgstr ""
+
+#. FLICS/05A.IFF frame 258 (8/9)
+msgctxt "movie 05A:258"
+msgid "Denning will assist you as much as he can."
+msgstr ""
+
+#. FLICS/05A.IFF frame 299 (9/9)
+msgctxt "movie 05A:299"
+msgid "Good luck."
+msgstr ""
+
+#. FLICS/05B.IFF frame 80 (1/6)
+msgctxt "movie 05B:80"
+msgid "There's a massive radiation leak in the next room."
+msgstr ""
+
+#. FLICS/05B.IFF frame 123 (2/6)
+msgctxt "movie 05B:123"
+msgid "You can bypass it by taking the north passage."
+msgstr ""
+
+#. FLICS/05B.IFF frame 165 (3/6)
+msgctxt "movie 05B:165"
+msgid "But that doesn't look much better either. "
+msgstr ""
+
+#. FLICS/05B.IFF frame 200 (4/6)
+msgctxt "movie 05B:200"
+msgid "They've got a rack of floating mines hung up there."
+msgstr ""
+
+#. FLICS/05B.IFF frame 244 (5/6)
+msgctxt "movie 05B:244"
+msgid "Roll under them if you know what's good for you."
+msgstr ""
+
+#. FLICS/05B.IFF frame 278 (6/6)
+msgctxt "movie 05B:278"
+msgid "Denning out."
+msgstr ""
+
+#. FLICS/05C.IFF frame 76 (1/7)
+msgctxt "movie 05C:76"
+msgid "Well, I see you've decided to risk the radiation."
+msgstr ""
+
+#. FLICS/05C.IFF frame 124 (2/7)
+msgctxt "movie 05C:124"
+msgid "Not the choice I would've made, but hey, "
+msgstr ""
+
+#. FLICS/05C.IFF frame 157 (3/7)
+msgctxt "movie 05C:157"
+msgid "I'm no Silencer."
+msgstr ""
+
+#. FLICS/05C.IFF frame 186 (4/7)
+msgctxt "movie 05C:186"
+msgid "There's a radiation shield stashed "
+msgstr ""
+
+#. FLICS/05C.IFF frame 209 (5/7)
+msgctxt "movie 05C:209"
+msgid "in a safe just west of you."
+msgstr ""
+
+#. FLICS/05C.IFF frame 230 (6/7)
+msgctxt "movie 05C:230"
+msgid "Get to it quick, or fry."
+msgstr ""
+
+#. FLICS/05C.IFF frame 259 (7/7)
+msgctxt "movie 05C:259"
+msgid "Denning out."
+msgstr ""
+
+#. FLICS/05D.IFF frame 81 (1/8)
+msgctxt "movie 05D:81"
+msgid "Damn lasers!"
+msgstr ""
+
+#. FLICS/05D.IFF frame 107 (2/8)
+msgctxt "movie 05D:107"
+msgid "Hang in there, Silencer."
+msgstr ""
+
+#. FLICS/05D.IFF frame 170 (3/8)
+msgctxt "movie 05D:170"
+msgid "Well, I can't shut them down from here,"
+msgstr ""
+
+#. FLICS/05D.IFF frame 210 (4/8)
+msgctxt "movie 05D:210"
+msgid "but it looks like there's a door on "
+msgstr ""
+
+#. FLICS/05D.IFF frame 233 (5/8)
+msgctxt "movie 05D:233"
+msgid "this holo-map that leads to a maintenance tunnel."
+msgstr ""
+
+#. FLICS/05D.IFF frame 266 (6/8)
+msgctxt "movie 05D:266"
+msgid "It should be to your east."
+msgstr ""
+
+#. FLICS/05D.IFF frame 299 (7/8)
+msgctxt "movie 05D:299"
+msgid "Hope that'll help ya out, friend."
+msgstr ""
+
+#. FLICS/05D.IFF frame 322 (8/8)
+msgctxt "movie 05D:322"
+msgid "Denning out."
+msgstr ""
+
+#. FLICS/05E.IFF frame 127 (1/7)
+msgctxt "movie 05E:127"
+msgid "Captain! Is that you?"
+msgstr ""
+
+#. FLICS/05E.IFF frame 171 (2/7)
+msgctxt "movie 05E:171"
+msgid "Thank god! We have to get out of here fast."
+msgstr ""
+
+#. FLICS/05E.IFF frame 226 (3/7)
+msgctxt "movie 05E:226"
+msgid "This is Professor Sekada."
+msgstr ""
+
+#. FLICS/05E.IFF frame 243 (4/7)
+msgctxt "movie 05E:243"
+msgid "She knows her way around here."
+msgstr ""
+
+#. FLICS/05E.IFF frame 261 (5/7)
+msgctxt "movie 05E:261"
+msgid "I think there's a panel over there, that'll open our cell."
+msgstr ""
+
+#. FLICS/05E.IFF frame 302 (6/7)
+msgctxt "movie 05E:302"
+msgid "But I have no idea how to take down this force field."
+msgstr ""
+
+#. FLICS/05E.IFF frame 335 (7/7)
+msgctxt "movie 05E:335"
+msgid "You'd better hurry before the guards come, Captain. "
+msgstr ""
+
+#. FLICS/05F.IFF frame 73 (1/11)
+msgctxt "movie 05F:73"
+msgid "You're gonna be getting some pretty"
+msgstr ""
+
+#. FLICS/05F.IFF frame 89 (2/11)
+msgctxt "movie 05F:89"
+msgid "heavy company very soon."
+msgstr ""
+
+#. FLICS/05F.IFF frame 163 (3/11)
+msgctxt "movie 05F:163"
+msgid "Well, I can't take down the forcefield, "
+msgstr ""
+
+#. FLICS/05F.IFF frame 205 (4/11)
+msgctxt "movie 05F:205"
+msgid "but I can reroute the telepad near Ely and Sekada "
+msgstr ""
+
+#. FLICS/05F.IFF frame 247 (5/11)
+msgctxt "movie 05F:247"
+msgid "to get them outta there."
+msgstr ""
+
+#. FLICS/05F.IFF frame 349 (6/11)
+msgctxt "movie 05F:349"
+msgid "My net-tap shows another telepad just south of you."
+msgstr ""
+
+#. FLICS/05F.IFF frame 394 (7/11)
+msgctxt "movie 05F:394"
+msgid "I can reprogram its coordinates to send you"
+msgstr ""
+
+#. FLICS/05F.IFF frame 423 (8/11)
+msgctxt "movie 05F:423"
+msgid "to the nearest Tubeway."
+msgstr ""
+
+#. FLICS/05F.IFF frame 478 (9/11)
+msgctxt "movie 05F:478"
+msgid "Damn!"
+msgstr ""
+
+#. FLICS/05F.IFF frame 497 (10/11)
+msgctxt "movie 05F:497"
+msgid "Power keeps cutting out. "
+msgstr ""
+
+#. FLICS/05F.IFF frame 577 (11/11)
+msgctxt "movie 05F:577"
+msgid "Hurry! Denning out."
+msgstr ""
+
+#. FLICS/05G.IFF frame 169 (1/9)
+msgctxt "movie 05G:169"
+msgid "Colonel Ely poses a serious threat to the Consortium!"
+msgstr ""
+
+#. FLICS/05G.IFF frame 237 (2/9)
+msgctxt "movie 05G:237"
+msgid "And you have allowed him to escape!"
+msgstr ""
+
+#. FLICS/05G.IFF frame 275 (3/9)
+msgctxt "movie 05G:275"
+msgid "Your constant interference in this matter has caused this problem."
+msgstr ""
+
+#. FLICS/05G.IFF frame 333 (4/9)
+msgctxt "movie 05G:333"
+msgid "I cannot be held responsible."
+msgstr ""
+
+#. FLICS/05G.IFF frame 360 (5/9)
+msgctxt "movie 05G:360"
+msgid "You certainly can ... and you will."
+msgstr ""
+
+#. FLICS/05G.IFF frame 462 (6/9)
+msgctxt "movie 05G:462"
+msgid "Alert the Elite Corps."
+msgstr ""
+
+#. FLICS/05G.IFF frame 507 (7/9)
+msgctxt "movie 05G:507"
+msgid "I want a squadron of Enforcers dispatched here immediately."
+msgstr ""
+
+#. FLICS/05G.IFF frame 588 (8/9)
+msgctxt "movie 05G:588"
+msgid "I know that they would relish the opportunity to meet the only traitor "
+msgstr ""
+
+#. FLICS/05G.IFF frame 646 (9/9)
+msgctxt "movie 05G:646"
+msgid "the Corps has ever known."
+msgstr ""

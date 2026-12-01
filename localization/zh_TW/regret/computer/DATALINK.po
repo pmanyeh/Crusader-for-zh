@@ -1,0 +1,120 @@
+# Crusader: No Regret — zh_TW (computer/DATALINK.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Regret zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. DATALINK (04D4:012E) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate and make contact with any possible operatives.^Secure transport back to Earth and make contact with General Maxis."
+msgstr ""
+
+#. DATALINK (04D4:01E1) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Destroy Plasma Turbine on level 5."
+msgstr ""
+
+#. DATALINK (04D4:0219) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate telepad on level 5 to transport to the LMC Lunar Mining Base."
+msgstr ""
+
+#. DATALINK (04D4:0296) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate elevator on level 4 to rendezvous with the rebels' colonel."
+msgstr ""
+
+#. DATALINK (04D4:032A) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate Tubeway Guidance Terminal on level 3.^^Insert Trojan Horse program into TGT system."
+msgstr ""
+
+#. DATALINK (04D4:039F) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate transit station and take next available tram.^Take the tram to rebels' rendezvous point."
+msgstr ""
+
+#. DATALINK (04D4:0456) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate Network Access Terminal^on level 2.^^Download rebel prisoner files from LMC security system."
+msgstr ""
+
+#. DATALINK (04D4:04D4) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate closest transit station.^Tram has been programmed to return to the rebel meeting area."
+msgstr ""
+
+#. DATALINK (04D4:0589) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate rebel prisoners^on level 4^and liberate them."
+msgstr ""
+
+#. DATALINK (04D4:05D3) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate transit station on level 4.^Tram has been programmed to return to rebel meeting area."
+msgstr ""
+
+#. DATALINK (04D4:0687) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate the Ore Separator^on level 6.^^Place FusionPac on conveyor.^^Exit area quickly."
+msgstr ""
+
+#. DATALINK (04D4:06F8) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Quickly locate nearest transit station.^FusionPac will detonate shortly."
+msgstr ""
+
+#. DATALINK (04D4:0796) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate the MFH canister in the north sector.^Disarm nerve gas^canister before it^contaminates O2^regeneration system."
+msgstr ""
+
+#. DATALINK (04D4:0826) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate nearest transit station and enter the next available tram.^Tram has been programmed to return to rebel meeting area."
+msgstr ""
+
+#. DATALINK (04D4:08F9) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate the^Lunar Defence^Battery on^level 4.^^Destroy WEC troop transport before it lands at Lunar Base."
+msgstr ""
+
+#. DATALINK (04D4:097C) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate transit station on level 4.^Tram has been programmed to return to rebel camp."
+msgstr ""
+
+#. DATALINK (04D4:0A28) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate the Central Computer Core on level 1.^^Disarm self-destruction system before Lunar Base is destroyed."
+msgstr ""
+
+#. DATALINK (04D4:0AAF) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate transit station on 4.^Tram has been programmed to take you to LMC Headquarters."
+msgstr ""
+
+#. DATALINK (04D4:0B79) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate the Fusion Reactor on level 4.^Destroy objective with any means available."
+msgstr ""
+
+#. DATALINK (04D4:0BE5) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate transit station on level 5.^Tram has been programmed to return to Rebel Headquarters."
+msgstr ""
+
+#. DATALINK (04D4:0C6A) complete mission screen
+msgctxt "computer"
+msgid "^REBEL CAMP^__________^^Replenish supplies.^^Talk to officer in charge for next mission."
+msgstr ""
+
+#. DATALINK (04D4:0CD7) complete mission screen
+msgctxt "computer"
+msgid "MISSION OBJECTIVE:^------------------^^Locate Chuck Denning a destroy his bald head.^^Head can only be destroyed by securing DetPacs to his ears."
+msgstr ""

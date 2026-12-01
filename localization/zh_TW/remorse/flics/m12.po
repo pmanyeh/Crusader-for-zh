@@ -1,0 +1,265 @@
+# Crusader: No Remorse — zh_TW (flics/m12.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/12A.TXT frame 90 (1/10)
+msgctxt "movie 12A:90"
+msgid "Excellent work on that last mission, Captain.  "
+msgstr ""
+
+#. FLICS/12A.TXT frame 145 (2/10)
+msgctxt "movie 12A:145"
+msgid "The schematics help us find a weakness in their plans,  "
+msgstr ""
+
+#. FLICS/12A.TXT frame 200 (3/10)
+msgctxt "movie 12A:200"
+msgid "or help us sway the leadership of the cities "
+msgstr ""
+
+#. FLICS/12A.TXT frame 250 (4/10)
+msgctxt "movie 12A:250"
+msgid "that were on Draygan's hit list."
+msgstr ""
+
+#. FLICS/12A.TXT frame 300 (5/10)
+msgctxt "movie 12A:300"
+msgid "Central confirmed that security was stepped up shortly"
+msgstr ""
+
+#. FLICS/12A.TXT frame 360 (6/10)
+msgctxt "movie 12A:360"
+msgid "before your insertion. We have been unable to determine "
+msgstr ""
+
+#. FLICS/12A.TXT frame 420 (7/10)
+msgctxt "movie 12A:420"
+msgid "if this was because of information by Sergeant Brooks, "
+msgstr ""
+
+#. FLICS/12A.TXT frame 480 (8/10)
+msgctxt "movie 12A:480"
+msgid "or whether there is still a leak within your unit.  "
+msgstr ""
+
+#. FLICS/12A.TXT frame 540 (9/10)
+msgctxt "movie 12A:540"
+msgid "Continue assuming that security has been breached.  "
+msgstr ""
+
+#. FLICS/12A.TXT frame 600 (10/10)
+msgctxt "movie 12A:600"
+msgid "Maxis, out."
+msgstr ""
+
+#. FLICS/12B.TXT frame 30 (1/5)
+msgctxt "movie 12B:30"
+msgid "I tell you they were waiting on us! Damn the Sergeant!  "
+msgstr ""
+
+#. FLICS/12B.TXT frame 90 (2/5)
+msgctxt "movie 12B:90"
+msgid "She must have tipped them."
+msgstr ""
+
+#. FLICS/12B.TXT frame 150 (3/5)
+msgctxt "movie 12B:150"
+msgid "I nearly got killed out there because of her, "
+msgstr ""
+
+#. FLICS/12B.TXT frame 210 (4/5)
+msgctxt "movie 12B:210"
+msgid "I hope I get the chance to meet up with her again..."
+msgstr ""
+
+#. FLICS/12B.TXT frame 270 (5/5)
+msgctxt "movie 12B:270"
+msgid "for the last time!"
+msgstr ""
+
+#. FLICS/12C.TXT frame 20 (1/4)
+msgctxt "movie 12C:20"
+msgid "I haven't had that much trouble with the sniffers."
+msgstr ""
+
+#. FLICS/12C.TXT frame 120 (2/4)
+msgctxt "movie 12C:120"
+msgid "My boards were so hot, I thought they were melting."
+msgstr ""
+
+#. FLICS/12C.TXT frame 180 (3/4)
+msgctxt "movie 12C:180"
+msgid "It looks like the Sergeant had one last gift for us.  "
+msgstr ""
+
+#. FLICS/12C.TXT frame 240 (4/4)
+msgctxt "movie 12C:240"
+msgid "But it can only get better, right?"
+msgstr ""
+
+#. FLICS/12D.TXT frame 10 (1/12)
+msgctxt "movie 12D:10"
+msgid "According to the data, the Vigilance Platform is not "
+msgstr ""
+
+#. FLICS/12D.TXT frame 70 (2/12)
+msgctxt "movie 12D:70"
+msgid "totally independent of ground control yet... but soon.  "
+msgstr ""
+
+#. FLICS/12D.TXT frame 160 (3/12)
+msgctxt "movie 12D:160"
+msgid "Chairman Draygan has delivered an ultimatum to New York.  "
+msgstr ""
+
+#. FLICS/12D.TXT frame 220 (4/12)
+msgctxt "movie 12D:220"
+msgid "Cease all dealings with us and hand over rebel leaders."
+msgstr ""
+
+#. FLICS/12D.TXT frame 280 (5/12)
+msgctxt "movie 12D:280"
+msgid "in two days time... or be history!"
+msgstr ""
+
+#. FLICS/12D.TXT frame 340 (6/12)
+msgctxt "movie 12D:340"
+msgid "Central believes that whether New York complies or not, "
+msgstr ""
+
+#. FLICS/12D.TXT frame 400 (7/12)
+msgctxt "movie 12D:400"
+msgid "it will be used as an example..."
+msgstr ""
+
+#. FLICS/12D.TXT frame 470 (8/12)
+msgctxt "movie 12D:470"
+msgid "Our chance to keep them from slagging another city "
+msgstr ""
+
+#. FLICS/12D.TXT frame 530 (9/12)
+msgctxt "movie 12D:530"
+msgid "is to drop you into the data bank.  "
+msgstr ""
+
+#. FLICS/12D.TXT frame 590 (10/12)
+msgctxt "movie 12D:590"
+msgid "Once you're inside, use your DataLink to download "
+msgstr ""
+
+#. FLICS/12D.TXT frame 640 (11/12)
+msgctxt "movie 12D:640"
+msgid "new coordinates for the Chairman's demonstration.  "
+msgstr ""
+
+#. FLICS/12D.TXT frame 700 (12/12)
+msgctxt "movie 12D:700"
+msgid "Reaves will arrange your extraction. Good luck."
+msgstr ""
+
+#. FLICS/12E.TXT frame 70 (1/6)
+msgctxt "movie 12E:70"
+msgid "You're hard to find. Even without a teleport screen, "
+msgstr ""
+
+#. FLICS/12E.TXT frame 130 (2/6)
+msgctxt "movie 12E:130"
+msgid "you wouldn't believe how distorted your signal is.  "
+msgstr ""
+
+#. FLICS/12E.TXT frame 180 (3/6)
+msgctxt "movie 12E:180"
+msgid "I've got a new hazing filter, which should keep sniffers "
+msgstr ""
+
+#. FLICS/12E.TXT frame 240 (4/6)
+msgctxt "movie 12E:240"
+msgid "off my tail. I`m applying juice to the jump pad..."
+msgstr ""
+
+#. FLICS/12E.TXT frame 300 (5/6)
+msgctxt "movie 12E:300"
+msgid "on level three now!  "
+msgstr ""
+
+#. FLICS/12E.TXT frame 360 (6/6)
+msgctxt "movie 12E:360"
+msgid "So move it. It won't hold up for long.  Wizard, out."
+msgstr ""
+
+#. FLICS/12F.TXT frame 100 (1/7)
+msgctxt "movie 12F:100"
+msgid "And to recap our lead story, in the largest act of "
+msgstr ""
+
+#. FLICS/12F.TXT frame 160 (2/7)
+msgctxt "movie 12F:160"
+msgid "Resistance terrorism to date, the entire Reilly Military "
+msgstr ""
+
+#. FLICS/12F.TXT frame 220 (3/7)
+msgctxt "movie 12F:220"
+msgid "Info Installation was obliterated by a nuclear bomb. "
+msgstr ""
+
+#. FLICS/12F.TXT frame 280 (4/7)
+msgctxt "movie 12F:280"
+msgid "Key government sources confirm that radiation levels "
+msgstr ""
+
+#. FLICS/12F.TXT frame 340 (5/7)
+msgctxt "movie 12F:340"
+msgid "are slightly elevated, but they predict the danger will"
+msgstr ""
+
+#. FLICS/12F.TXT frame 400 (6/7)
+msgctxt "movie 12F:400"
+msgid "pass quickly. Citizens living near the installation are"
+msgstr ""
+
+#. FLICS/12F.TXT frame 460 (7/7)
+msgctxt "movie 12F:460"
+msgid "urged to remain indoors for a week. Stay tuned..."
+msgstr ""
+
+#. FLICS/12G.TXT frame 100 (1/7)
+msgctxt "movie 12G:100"
+msgid "And to recap our lead story, in the largest act of "
+msgstr ""
+
+#. FLICS/12G.TXT frame 160 (2/7)
+msgctxt "movie 12G:160"
+msgid "terrorism to date, the entire city of New York was"
+msgstr ""
+
+#. FLICS/12G.TXT frame 220 (3/7)
+msgctxt "movie 12G:220"
+msgid "obliterated by a small nuclear bomb."
+msgstr ""
+
+#. FLICS/12G.TXT frame 280 (4/7)
+msgctxt "movie 12G:280"
+msgid "Government sources confirm that radiation levels "
+msgstr ""
+
+#. FLICS/12G.TXT frame 340 (5/7)
+msgctxt "movie 12G:340"
+msgid "are slightly elevated, but they predict the danger "
+msgstr ""
+
+#. FLICS/12G.TXT frame 400 (6/7)
+msgctxt "movie 12G:400"
+msgid "should pass quickly. Citizens are urged to remain"
+msgstr ""
+
+#. FLICS/12G.TXT frame 460 (7/7)
+msgctxt "movie 12G:460"
+msgid "indoors for a few weeks. Stay tuned...."
+msgstr ""

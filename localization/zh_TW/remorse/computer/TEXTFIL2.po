@@ -1,0 +1,345 @@
+# Crusader: No Remorse — zh_TW (computer/TEXTFIL2.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. TEXTFIL2 (0A1F:001D)
+msgctxt "computer"
+msgid "WARNING:^The laser field has been deactivated for thirty seconds. ^*End of Message <"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:00A4)
+msgctxt "computer"
+msgid "ALERT:^Code to deactivate laser barrier in quadrant two:^ {num}^Priority Yellow alert issued. ^*End of Message <"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:013A)
+msgctxt "computer"
+msgid "Kimball Research Facility"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0189)
+msgctxt "computer"
+msgid "Code to deactivate Laser barrier in quadrant one: {num}*^WARNING, WARNING: ^Access to facility unimpeded. Priority RED alert issued. "
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0282)
+msgctxt "computer"
+msgid "The code to the force fields has been changed. The new code is:^ {num}"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0316)
+msgctxt "computer"
+msgid "The access code to the computer storage room has been changed to: {num}.^*End of Message <"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:039F)
+msgctxt "computer"
+msgid "^** dleckl... code to security safe is: {num}.^**Message <"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0405)
+msgctxt "computer"
+msgid "From: Marcus Watten, ^Chief of Security To: Bleys Ochoa We've had to restructure the whole system.  As of 0530 today, the new passcode to the security room is: {num}"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:04E8)
+msgctxt "computer"
+msgid "Dr. Tyrell, I have finished for the night and have locked up the lab. I changed the code to {num} keep the other employees from pilfering..^^J.F.S"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:05A0)
+msgctxt "computer"
+msgid "Kimball Research Facility^"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:05D3)
+msgctxt "computer"
+msgid "Force field^blocking access^to telepad 5 ^has been deactivated. "
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0629)
+msgctxt "computer"
+msgid "Access to^restricted area^has been granted. "
+msgstr ""
+
+#. TEXTFIL2 (0A1F:06C4)
+msgctxt "computer"
+msgid "To: All Employees^From: OWP Security^The OWP Research Facility is under a maximum security threat from rebel forces.Take note, the newest security code is {num}.^This message will be deleted in 24 hours <.^*End of Message <"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:07C9)
+msgctxt "computer"
+msgid "The OWP Research Facility^"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:07FC)
+msgctxt "computer"
+msgid "OWP Operations:^____________________^Now interfacing with remote service droid...*^Unit ZC90201^^Now *-ONLINE-."
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0884)
+msgctxt "computer"
+msgid "OWP Operations:^____________________^Now interfacing with remote service droid...*^Unit MXZ2391^^Now *-ONLINE-."
+msgstr ""
+
+#. TEXTFIL2 (0A1F:093F)
+msgctxt "computer"
+msgid "Maximum Security Systems:^*Activated."
+msgstr ""
+
+#. TEXTFIL2 (0A1F:09AB)
+msgctxt "computer"
+msgid "To: All Employees^From: OWP Security^The OWP Research Facility is under a maximum security threat from rebel forces. Take note, the newest security code is {num}.^This message will be deleted in 24 hours ^<.*End of Message <"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0AE2)
+msgctxt "computer"
+msgid "Draygan Correctional Institution^"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0B1A)
+msgctxt "computer"
+msgid "Surveillance Central^"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0B49)
+msgctxt "computer"
+msgid "Maximum Security Surveillance Tower^Open Access"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0B92)
+msgctxt "computer"
+msgid "Enforcer Barracks^Open Access"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0BC9)
+msgctxt "computer"
+msgid "Draygan Correctional Institution^Maximum Security Cell: 1^*Secure"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0C21)
+msgctxt "computer"
+msgid "Lift: *^ACTIVATED^"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0C4A)
+msgctxt "computer"
+msgid "Force Wall De-activated^"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0C7C)
+msgctxt "computer"
+msgid "Draygan Correctional Institution^Maximum Security Cell: 1^*Security deactivated"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0CE5)
+msgctxt "computer"
+msgid "Receiving WEC transmision^Establishing vid-link**"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0D68)
+msgctxt "computer"
+msgid "Door is now ajar.^ Have a nice day.^*End of Message <"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0DB7)
+msgctxt "computer"
+msgid "Welcome to:^ The Asylum BBS^^      ///^      o o^  --m--U--m--^ |Your Sysop:|^ |   E---    |^  ----------- ^      / &^     ~   ~^"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0E4F)
+msgctxt "computer"
+msgid "The power to the electric walls is now off."
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0E91)
+msgctxt "computer"
+msgid "Electric walls re-activated."
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0ECA)
+msgctxt "computer"
+msgid "ATTENTION ALL GUARDS:^The passcode to the office area has been changed to: {num}.^*End of Message <"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:0F5D)
+msgctxt "computer"
+msgid "Professor T. Rooney:^I need to talk to you right away. Come to my office.^The code is:{num}^Signed:^Senator J.W. Gault III^^*End of Message <"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:101F)
+msgctxt "computer"
+msgid "NOTICE:^The impassable laser field has been activated. All guards needing to get through can use passcode: {num}.^*End of Message <"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:10CC)
+msgctxt "computer"
+msgid "WARNING:^Computer Security Failure.^Alerting all guards and security systems.^^*End of Message <"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1149)
+msgctxt "computer"
+msgid "The New Extra-Special Super Secret passcode is now :{num}.^*End of Message <"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:11BC)
+msgctxt "computer"
+msgid "Welcome to Hell.^Here comes the Cheese!"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1200)
+msgctxt "computer"
+msgid "From: Station Security:*^Due to a possible infiltrator, the passcode to the Enforcers' quarters has been changed to {num} to prevent disloyal workers from gaining weapons! ^<EOM>"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:12E4)
+msgctxt "computer"
+msgid "From: Station Security:*^Due to a possible saboteur, the passcode to the senators' conference room has been changed to {num} to prevent possible assassins from gaining access!"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:13C2)
+msgctxt "computer"
+msgid "Security Cartel ^Droid Manual Overide:*^Networking to *<XHT1138>*Overide of servomech confirmed...^*^*Happy Hunting..."
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1452)
+msgctxt "computer"
+msgid "Security Cartel Network Base:^^Alpha Alarm Overide...Alarms triggered in this area were a result of a substandard networking interface.^Area is secured. No threats or breaches reported.*"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1526)
+msgctxt "computer"
+msgid "Though there is no need for panic, everyone must head for the nearest life pod by which to evacuate the space station.^Obey WEC protocol. Congressmen and Senators first!"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:15E9)
+msgctxt "computer"
+msgid "Security Cartel: ^Auxiliary Command Terminal.^Force field control system.^Field will remain intact, unless auxiliary code is *NOT re-entered via Primary Command terminal."
+msgstr ""
+
+#. TEXTFIL2 (0A1F:16AD)
+msgctxt "computer"
+msgid "Command Terminal:^Due to Security Level Alpha ^the engineering defenses are now active.^*For safety, keep a 10 meter distance from blast area."
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1755)
+msgctxt "computer"
+msgid "^Auxiliary Command Terminal.^*Netlink connected to barracks 1029-B.^*Accessing connecting passage..."
+msgstr ""
+
+#. TEXTFIL2 (0A1F:17D3)
+msgctxt "computer"
+msgid "^Auxiliary Command Terminal.^*Netlink connected to Engineering Nine.^*Passcode: 512-555-2788...^*Accessing connecting passage..."
+msgstr ""
+
+#. TEXTFIL2 (0A1F:186D)
+msgctxt "computer"
+msgid "^Auxiliary Command Terminal:^Due to high levels of radioactive output, excessive durations within the containment room are not advisable."
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1910)
+msgctxt "computer"
+msgid "WEC SECURITY SYSTEM:^Alternate^Security^System^^Remote Vetron:*.*.*. ALL SYSTEMS ACTIVE"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1998)
+msgctxt "computer"
+msgid "The passcode for the North Entrance Incubation Room #3A is now {num}, because too many people were sharing passcodes. Remember, keep it to yourself!"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1A5A)
+msgctxt "computer"
+msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Incubation Room #3A"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1ACB)
+msgctxt "computer"
+msgid "Earl - The new passcode reader for the East Entrance to Incubation Room #3A isn't working well. I know it's {num}, but I can't get it to open all the time. Could you fix it? Norma"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1BAC)
+msgctxt "computer"
+msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Incubation Room #4A"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1C06)
+msgctxt "computer"
+msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^BioWaste Reclamation Center"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1C6B)
+msgctxt "computer"
+msgid "^Doyle, this new breed of Silencer does not have any of the 'morality' problems of the previous generation. Soon the WEC will be able to crush the pitiful resistance! *^*Oh, due to a possible rebel invasion the passcode is changed to {num}."
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1D82)
+msgctxt "computer"
+msgid "Audrey, Please come to my private chamber. I've got a new, larger specimen to show you. You will be most pleased! - Greggy"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1E16)
+msgctxt "computer"
+msgid "Accessing Security Com 2341 ^*Please Wait ^Security Shields Down ^*Chrysalis Chambers Now Open "
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1E8F)
+msgctxt "computer"
+msgid "From: M. Galway^To: R. Renteria^You're not cool enough to to have Sonex panels. Return them immediately! Or else!"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1F1A)
+msgctxt "computer"
+msgid "From: DSNELL^______________^*You're Fired!^*^*^Turn in your badge and collect your things!"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:1F8E)
+msgctxt "computer"
+msgid "Security Cartel:^______________^Due to a possible infiltrator in the refinery, Alpha level will remain in effect.All high clearance areas will only be accessible via the network. ^<End of Message>"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:2072)
+msgctxt "computer"
+msgid "From: HSMITH^______________^I think some one at the head office has screwed up again.^{num} is still this week's passcode.^It would serve them right if the rebels got in here..."
+msgstr ""
+
+#. TEXTFIL2 (0A1F:2155)
+msgctxt "computer"
+msgid "WEC Central Co*mma*@^#$%.*.*.*^^RESISTNET: *^Welcome, Rebel...^We have hidden some items for you in the safe.^Keep up the good work...^     The Designers"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:2208)
+msgctxt "computer"
+msgid "Refinery Operations:^____________________^Now interfacing with remote service droid...*^<Roaming Susan>^^Unit is now *-ONLINE-."
+msgstr ""
+
+#. TEXTFIL2 (0A1F:22A1)
+msgctxt "computer"
+msgid "Security Operations:^____________________^Lithium Power Core*^Level Nine"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:2303)
+msgctxt "computer"
+msgid "SATELLITE TARGETING:^____________________<SATARG>*^^Weapons Operations^Level Seven"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:236F)
+msgctxt "computer"
+msgid "Security Cartel:^________________^*Production Line^*<ACTIVATED>"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:23C8)
+msgctxt "computer"
+msgid "Security Cartel:^________________^*Production Line Force Barrier^*<DEACTIVATED>"
+msgstr ""
+
+#. TEXTFIL2 (0A1F:2431)
+msgctxt "computer"
+msgid "NOTICE:^The impassable laser field has been activated. The laser fields must be reactivated after use.^*End of Message"
+msgstr ""

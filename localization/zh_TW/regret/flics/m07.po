@@ -1,0 +1,385 @@
+# Crusader: No Regret — zh_TW (flics/m07.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Regret zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/07A.IFF frame 26 (1/21)
+msgctxt "movie 07A:26"
+msgid "Captain, your success has given us more "
+msgstr ""
+
+#. FLICS/07A.IFF frame 57 (2/21)
+msgctxt "movie 07A:57"
+msgid "than we bargained for."
+msgstr ""
+
+#. FLICS/07A.IFF frame 79 (3/21)
+msgctxt "movie 07A:79"
+msgid "It seems as though Leach was in a much"
+msgstr ""
+
+#. FLICS/07A.IFF frame 105 (4/21)
+msgctxt "movie 07A:105"
+msgid "more desperate situation than we expected. "
+msgstr ""
+
+#. FLICS/07A.IFF frame 144 (5/21)
+msgctxt "movie 07A:144"
+msgid "We intercepted this transmission a few minutes ago."
+msgstr ""
+
+#. FLICS/07A.IFF frame 230 (6/21)
+msgctxt "movie 07A:230"
+msgid "Lieutenant, in exactly one hour I'll introduce MFH "
+msgstr ""
+
+#. FLICS/07A.IFF frame 285 (7/21)
+msgctxt "movie 07A:285"
+msgid "nerve gas to the oxygen supply."
+msgstr ""
+
+#. FLICS/07A.IFF frame 321 (8/21)
+msgctxt "movie 07A:321"
+msgid "Remove all essential personnel "
+msgstr ""
+
+#. FLICS/07A.IFF frame 342 (9/21)
+msgctxt "movie 07A:342"
+msgid "from the area before I seal it off."
+msgstr ""
+
+#. FLICS/07A.IFF frame 375 (10/21)
+msgctxt "movie 07A:375"
+msgid "Inform MilOps we'll need a new batch of prisoners."
+msgstr ""
+
+#. FLICS/07A.IFF frame 460 (11/21)
+msgctxt "movie 07A:460"
+msgid "We must locate that nerve gas before"
+msgstr ""
+
+#. FLICS/07A.IFF frame 490 (12/21)
+msgctxt "movie 07A:490"
+msgid "it's entered into the oxygen supply."
+msgstr ""
+
+#. FLICS/07A.IFF frame 521 (13/21)
+msgctxt "movie 07A:521"
+msgid "She must have rigged a canister to release the gas"
+msgstr ""
+
+#. FLICS/07A.IFF frame 562 (14/21)
+msgctxt "movie 07A:562"
+msgid "in one of the 3 Oxygen Regenerators in this area."
+msgstr ""
+
+#. FLICS/07A.IFF frame 606 (15/21)
+msgctxt "movie 07A:606"
+msgid "Colonel Shepherd and I will take Regenerator #1."
+msgstr ""
+
+#. FLICS/07A.IFF frame 642 (16/21)
+msgctxt "movie 07A:642"
+msgid "That's in the north sector."
+msgstr ""
+
+#. FLICS/07A.IFF frame 666 (17/21)
+msgctxt "movie 07A:666"
+msgid "Denning will take #2 in the east sector. "
+msgstr ""
+
+#. FLICS/07A.IFF frame 709 (18/21)
+msgctxt "movie 07A:709"
+msgid "That leaves #3 for you, Captain."
+msgstr ""
+
+#. FLICS/07A.IFF frame 753 (19/21)
+msgctxt "movie 07A:753"
+msgid "Okay, we don't have much time. "
+msgstr ""
+
+#. FLICS/07A.IFF frame 780 (20/21)
+msgctxt "movie 07A:780"
+msgid "Professor Sekada will stay in Camp"
+msgstr ""
+
+#. FLICS/07A.IFF frame 805 (21/21)
+msgctxt "movie 07A:805"
+msgid "and direct us from here."
+msgstr ""
+
+#. FLICS/07B.IFF frame 33 (1/20)
+msgctxt "movie 07B:33"
+msgid "Captain, it seems your mission was not only "
+msgstr ""
+
+#. FLICS/07B.IFF frame 72 (2/20)
+msgctxt "movie 07B:72"
+msgid "a failure but also enough reason for Leach "
+msgstr ""
+
+#. FLICS/07B.IFF frame 112 (3/20)
+msgctxt "movie 07B:112"
+msgid "to attack us in full force now."
+msgstr ""
+
+#. FLICS/07B.IFF frame 147 (4/20)
+msgctxt "movie 07B:147"
+msgid "We intercepted this transmission a few minutes ago."
+msgstr ""
+
+#. FLICS/07B.IFF frame 235 (5/20)
+msgctxt "movie 07B:235"
+msgid "Lieutenant, in exactly one hour I'll introduce MFH "
+msgstr ""
+
+#. FLICS/07B.IFF frame 290 (6/20)
+msgctxt "movie 07B:290"
+msgid "nerve gas to the oxygen supply."
+msgstr ""
+
+#. FLICS/07B.IFF frame 326 (7/20)
+msgctxt "movie 07B:326"
+msgid "Remove all essentiell personnel from the area "
+msgstr ""
+
+#. FLICS/07B.IFF frame 356 (8/20)
+msgctxt "movie 07B:356"
+msgid "before I seal it off."
+msgstr ""
+
+#. FLICS/07B.IFF frame 380 (9/20)
+msgctxt "movie 07B:380"
+msgid "Inform MilOps we'll need a new batch of prisoners."
+msgstr ""
+
+#. FLICS/07B.IFF frame 463 (10/20)
+msgctxt "movie 07B:463"
+msgid "We must locate the nerve gas before"
+msgstr ""
+
+#. FLICS/07B.IFF frame 491 (11/20)
+msgctxt "movie 07B:491"
+msgid "it's entered into the oxygen supply."
+msgstr ""
+
+#. FLICS/07B.IFF frame 524 (12/20)
+msgctxt "movie 07B:524"
+msgid "She must have rigged a canister to release the gas"
+msgstr ""
+
+#. FLICS/07B.IFF frame 563 (13/20)
+msgctxt "movie 07B:563"
+msgid "in one of the 3 Oxygen Regenerators in this area."
+msgstr ""
+
+#. FLICS/07B.IFF frame 608 (14/20)
+msgctxt "movie 07B:608"
+msgid "Colonel Shepherd and I will take Regenerator #1."
+msgstr ""
+
+#. FLICS/07B.IFF frame 645 (15/20)
+msgctxt "movie 07B:645"
+msgid "That's in the north sector."
+msgstr ""
+
+#. FLICS/07B.IFF frame 668 (16/20)
+msgctxt "movie 07B:668"
+msgid "Denning will take #2 in the east sector. "
+msgstr ""
+
+#. FLICS/07B.IFF frame 711 (17/20)
+msgctxt "movie 07B:711"
+msgid "That leaves #3 for you, Captain."
+msgstr ""
+
+#. FLICS/07B.IFF frame 756 (18/20)
+msgctxt "movie 07B:756"
+msgid "Okay, we don't have much time. "
+msgstr ""
+
+#. FLICS/07B.IFF frame 783 (19/20)
+msgctxt "movie 07B:783"
+msgid "Professor Sekada will stay in camp"
+msgstr ""
+
+#. FLICS/07B.IFF frame 809 (20/20)
+msgctxt "movie 07B:809"
+msgid "and direct us from here."
+msgstr ""
+
+#. FLICS/07C.IFF frame 76 (1/6)
+msgctxt "movie 07C:76"
+msgid "Captain, the next sector contains Solartrons."
+msgstr ""
+
+#. FLICS/07C.IFF frame 120 (2/6)
+msgctxt "movie 07C:120"
+msgid "Go slow and steady, they're sensitive to motion."
+msgstr ""
+
+#. FLICS/07C.IFF frame 165 (3/6)
+msgctxt "movie 07C:165"
+msgid "I think I can activate the nearest teleporter "
+msgstr ""
+
+#. FLICS/07C.IFF frame 203 (4/6)
+msgctxt "movie 07C:203"
+msgid "to jump you past the area, but you gonna have to"
+msgstr ""
+
+#. FLICS/07C.IFF frame 235 (5/6)
+msgctxt "movie 07C:235"
+msgid "back-track to find the telepad. "
+msgstr ""
+
+#. FLICS/07C.IFF frame 262 (6/6)
+msgctxt "movie 07C:262"
+msgid "Sekada out."
+msgstr ""
+
+#. FLICS/07D.IFF frame 74 (1/6)
+msgctxt "movie 07D:74"
+msgid "You'll have to shut that alarm off quickly. "
+msgstr ""
+
+#. FLICS/07D.IFF frame 105 (2/6)
+msgctxt "movie 07D:105"
+msgid "There is a watch station one room to your north "
+msgstr ""
+
+#. FLICS/07D.IFF frame 145 (3/6)
+msgctxt "movie 07D:145"
+msgid "from which you can control a turret gun. "
+msgstr ""
+
+#. FLICS/07D.IFF frame 180 (4/6)
+msgctxt "movie 07D:180"
+msgid "Quickly now, Captain! "
+msgstr ""
+
+#. FLICS/07D.IFF frame 195 (5/6)
+msgctxt "movie 07D:195"
+msgid "There are Mechs approaching from the rear."
+msgstr ""
+
+#. FLICS/07D.IFF frame 221 (6/6)
+msgctxt "movie 07D:221"
+msgid "Sekada out."
+msgstr ""
+
+#. FLICS/07E.IFF frame 80 (1/13)
+msgctxt "movie 07E:80"
+msgid "Yeah, we got a no-go at the east regenerator."
+msgstr ""
+
+#. FLICS/07E.IFF frame 187 (2/13)
+msgctxt "movie 07E:187"
+msgid "There's nothing here, repeat, negatory at number 2."
+msgstr ""
+
+#. FLICS/07E.IFF frame 276 (3/13)
+msgctxt "movie 07E:276"
+msgid "Denning! Do you copy? Denning, do you read?"
+msgstr ""
+
+#. FLICS/07E.IFF frame 380 (4/13)
+msgctxt "movie 07E:380"
+msgid "Everybody back to the base! LMC! "
+msgstr ""
+
+#. FLICS/07E.IFF frame 409 (5/13)
+msgctxt "movie 07E:409"
+msgid "It's a trap! All units, fall back! "
+msgstr ""
+
+#. FLICS/07E.IFF frame 468 (6/13)
+msgctxt "movie 07E:468"
+msgid "It's no good. They've got me cornered. "
+msgstr ""
+
+#. FLICS/07E.IFF frame 520 (7/13)
+msgctxt "movie 07E:520"
+msgid "I'm not going down without a fight, man!"
+msgstr ""
+
+#. FLICS/07E.IFF frame 670 (8/13)
+msgctxt "movie 07E:670"
+msgid "Captain, you gotta get outta there!"
+msgstr ""
+
+#. FLICS/07E.IFF frame 702 (9/13)
+msgctxt "movie 07E:702"
+msgid "There is a Tubeway station only a few rooms"
+msgstr ""
+
+#. FLICS/07E.IFF frame 731 (10/13)
+msgctxt "movie 07E:731"
+msgid "north of your current location."
+msgstr ""
+
+#. FLICS/07E.IFF frame 758 (11/13)
+msgctxt "movie 07E:758"
+msgid "Try to get there as fast as possible, "
+msgstr ""
+
+#. FLICS/07E.IFF frame 789 (12/13)
+msgctxt "movie 07E:789"
+msgid "I'll reprogram the tram to get you back to the base."
+msgstr ""
+
+#. FLICS/07E.IFF frame 832 (13/13)
+msgctxt "movie 07E:832"
+msgid "Sekada out!"
+msgstr ""
+
+#. FLICS/07G.IFF frame 160 (1/9)
+msgctxt "movie 07G:160"
+msgid "A clever trap, Director."
+msgstr ""
+
+#. FLICS/07G.IFF frame 215 (2/9)
+msgctxt "movie 07G:215"
+msgid "Thank you."
+msgstr ""
+
+#. FLICS/07G.IFF frame 266 (3/9)
+msgctxt "movie 07G:266"
+msgid "However ineffective."
+msgstr ""
+
+#. FLICS/07G.IFF frame 324 (4/9)
+msgctxt "movie 07G:324"
+msgid "This was found on the body. "
+msgstr ""
+
+#. FLICS/07G.IFF frame 360 (5/9)
+msgctxt "movie 07G:360"
+msgid "A prisoner wearing a Datalink?"
+msgstr ""
+
+#. FLICS/07G.IFF frame 420 (6/9)
+msgctxt "movie 07G:420"
+msgid "Is it possible the rebels have gained a stronghold"
+msgstr ""
+
+#. FLICS/07G.IFF frame 461 (7/9)
+msgctxt "movie 07G:461"
+msgid "on the moon, despite your assurances that they have not?"
+msgstr ""
+
+#. FLICS/07G.IFF frame 615 (8/9)
+msgctxt "movie 07G:615"
+msgid "If you're watching, rebel scum, hear this ... "
+msgstr ""
+
+#. FLICS/07G.IFF frame 685 (9/9)
+msgctxt "movie 07G:685"
+msgid "time to die!"
+msgstr ""

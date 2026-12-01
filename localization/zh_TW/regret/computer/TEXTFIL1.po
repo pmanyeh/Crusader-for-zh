@@ -1,0 +1,320 @@
+# Crusader: No Regret — zh_TW (computer/TEXTFIL1.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Regret zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. TEXTFIL1 (0A1F:0013)
+msgctxt "computer"
+msgid "ATTENTION:         ^The telepads have  ^been temporarily   ^disabled. In case  ^of an emergency,   ^use passcode:     ^^{num}.                  ^Thank you.         "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:00D1)
+msgctxt "computer"
+msgid "The laser barriers ^have now been      ^deactivated.       "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0127)
+msgctxt "computer"
+msgid "The mining doors   ^have been locked   ^due to an intruder ^that has been      ^sighted.          ^^The access number  ^was changed to: **^^{num}."
+msgstr ""
+
+#. TEXTFIL1 (0A1F:01CE)
+msgctxt "computer"
+msgid "61 Generic -       ^No Passcode        "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0210)
+msgctxt "computer"
+msgid "To activate the    ^additional telepad,^use passcode:      ^{num}.                  "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0279)
+msgctxt "computer"
+msgid "62 Generic -       ^No Passcode        "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:02B3)
+msgctxt "computer"
+msgid "Vetron is unable to^comply to control  ^request.           "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0301)
+msgctxt "computer"
+msgid "Vetron Status: Busy"
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0327)
+msgctxt "computer"
+msgid "Taking control of ^Vetron            "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:035F)
+msgctxt "computer"
+msgid "Retaking control of^Vetron             "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0399)
+msgctxt "computer"
+msgid "Now in phase 1 of  ^laser deactivation."
+msgstr ""
+
+#. TEXTFIL1 (0A1F:03D3)
+msgctxt "computer"
+msgid "Phase 2 of laser   ^deactivation is now^entered.           "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0421)
+msgctxt "computer"
+msgid "The lasers have    ^been temporarily   ^deactivated.       "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:046F)
+msgctxt "computer"
+msgid "SECURITY ACCESS NOW^DENIED *.*.*.*    ^^Anti-saboteur      ^precautions now in ^effect.            "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:04E5)
+msgctxt "computer"
+msgid "Alan,              ^please remember to ^lock the safe      ^tonight.          ^^You know as well as^I do that Leach    ^will have our heads^if those security  ^cards disappear.  ^^Chuck"
+msgstr ""
+
+#. TEXTFIL1 (0A1F:05B1)
+msgctxt "computer"
+msgid "LMC SECURITY       ^DIVISION:         ^^------------      ^^ACCESSING DATABASE:^^Permission to     ^activate CAMETRON  ^534A *.*.*.*      ^^<<APPROVED>>       "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0663)
+msgctxt "computer"
+msgid "LMC SECURITY       ^DIVISION:         ^^------------      ^^ACCESSING DATABASE:^^Permission to     ^activate CAMETRON  ^534A *.*.*.*      ^^<<UNIT OFFLINE>>   "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0715)
+msgctxt "computer"
+msgid "Alright, Isaac,    ^I solved your      ^little puzzle.    ^^Now I've changed   ^the passcode to the^closet. I hope you ^know the exact     ^temperature at     ^which paper burns.^^Bradbury."
+msgstr ""
+
+#. TEXTFIL1 (0A1F:07E5)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^NETLINK ACCESS:*.*^^Now resetting the  ^anti-saboteur      ^precautions.       "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0863)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Unable to access   ^PG445 *.*.*.*     ^^Red Alert is in    ^progress           "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:08D1)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing PG445    ^Please wait *.*.*.*^Electric bridge    ^is now extended    "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0947)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^LMCKP1153 code is  ^currently listed at^204. *.*.*.*       ^This code expires  ^upon use, and will ^no longer be valid ^at this site.      "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0A01)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Due to breaches in ^LMC Security, we   ^now enforce keypad ^usage to enable all^security systems. ^^LMCSS151 is set at ^105.               "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0AC7)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing SEC0     ^{num}.^^Please wait .*.*^Access complete.  *^Thresher Cannon    ^shields 1 and 3 now^<DEACTIVATED>      "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0B80)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing SEC0730  ^Please wait .*.*.* ^Access complete.  *^Thresher Cannon    ^shields 1 and 3 now^<DEACTIVATED>      "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0C26)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Barrier wall is now^<DEACTIVATED>      "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0C6C)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Current status:    ^TC1217             "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0CC2)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Power generator has^been destroyed.   ^^Barrier wall is no ^longer operational."
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0D40)
+msgctxt "computer"
+msgid "Tutley,            ^your telepad is now^working. It can be ^manually shut off, ^or turned on if you^wish to teleport.  ^The code is:  ***  ^{num}^Enjoy! Jym        "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0E09)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Medichamber now    ^open.             ^^<ACCESS GRANTED>   "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0E7B)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Unable to access   ^PG295.            ^^Red Alert in now   ^progress.          "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0EE9)
+msgctxt "computer"
+msgid "Generic text here  "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0F07)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing PG295    ^Please wait *.*.*. ^Door is now open.  "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0F71)
+msgctxt "computer"
+msgid "Mr. Gump,          ^You can now access ^the security panel ^on level 6. The    ^code is 153.       ^P. Zimber          "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:0FF3)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Solartron ID #MAR26^<ONLINE>           "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1041)
+msgctxt "computer"
+msgid "Security door 14J  ^has been activated."
+msgstr ""
+
+#. TEXTFIL1 (0A1F:107B)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Attempted interface^with remote droid *^Unit has been:    *^<DESTROYED>        "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1105)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid *^BKA1710C. Unit is:*^<ONLINE>           "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1197)
+msgctxt "computer"
+msgid "FROM: Marcus Shaltz^Karen,             ^I realize you're   ^getting married    ^soon, but that's no^excuse for shoddy  ^security procedures.^^I would like the ^elevator passcode  ^changed to:       ^^{num}*^Just remember to ^follow protocol or ^you'll wind up     ^digging Di-Cor for ^a living...        "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:12F0)
+msgctxt "computer"
+msgid "LMC: SECURED AREA  "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1316)
+msgctxt "computer"
+msgid "Denise,            ^I put a few things ^in the floor safe  ^for good measure.  ^Reset the code to  ^247 and let's get  ^out of here ASAFP! "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:13B4)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Attempting to      ^interface with     ^remote droid *.*.*.^Unit has been      ^<DESTROYED>        "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1452)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Lowering power for ^security gun *...* ^Shield is now      ^<DEACTIVATED>.     "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:14DC)
+msgctxt "computer"
+msgid "Heather,           ^don't wait for the ^signal! Get out of ^the base as soon as^you can!          ^^Upper management is^going berserk.     ^Something's        ^definitely wrong.  ^Take the supplies  ^from the floor safe^and leave now!    ^^Kevin              "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:15F2)
+msgctxt "computer"
+msgid "Safe is empty...   "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1618)
+msgctxt "computer"
+msgid "LMC SECURITY       ^OPERATIONS:       ^^Terminating power  ^to Radix shields.**^Power now has been ^rerouted to field  ^containment.      ^^Radix units K35    ^through K41 still  ^operational.       "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:16FA)
+msgctxt "computer"
+msgid "The new code is:   ^{num}.                 ^Have a nice day.  "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1752)
+msgctxt "computer"
+msgid "Secured door is now^open.              "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1794)
+msgctxt "computer"
+msgid "Mr. Homey,         ^The repairs to the ^upstairs safe have ^been completed. The^code has been      ^reprogrammed to:   ^{num}.                  ^Have a nice day.   "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1852)
+msgctxt "computer"
+msgid "No passcode is     ^available.         "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1894)
+msgctxt "computer"
+msgid "To conserve energy,^the telepads in    ^this area have been^disabled. To enable^them, use passcode:^{num}.^                 ^Thank you.         "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:193E)
+msgctxt "computer"
+msgid "Null message 102.  "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1964)
+msgctxt "computer"
+msgid "The mining door    ^ahead of you has   ^the passcode 22.   "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:19BA)
+msgctxt "computer"
+msgid "<<WARNING>>      **^An intruder has    ^been sighted. All  ^alarm systems are  ^<ACTIVE>           "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1A28)
+msgctxt "computer"
+msgid "Currently, all     ^systems are normal.^Alarm systems are  ^<OFFLINE>          "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1A8A)
+msgctxt "computer"
+msgid "Mr. Wantaburger,** ^in memory of you, I^set the combination^to 011, your IQ. **^I also locked a    ^computer security  ^system with the    ^number 022, just   ^because I can.     "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1B50)
+msgctxt "computer"
+msgid "Access accepted.   ^Now opening the    ^doors.             "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1B9E)
+msgctxt "computer"
+msgid "Access denied      ^--------------    ^^Terminal lockout   ^is effective.     ^^Further attempts to^access the terminal^without proper     ^authorization will ^result in immediate^termination.       "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1C78)
+msgctxt "computer"
+msgid "Access accepted    ^---------------   ^^Code Red: Engaged  "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1CC6)
+msgctxt "computer"
+msgid "Access Accepted    ^---------------   ^^Code Red: Disabled ^Generator shields  ^are now INACTIVE   "
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1D34)
+msgctxt "computer"
+msgid "Bad command or file name...^Message is out of range."
+msgstr ""
+
+#. TEXTFIL1 (0A1F:1D7A)
+msgctxt "computer"
+msgid "Bad command or file name...^File is out of range."
+msgstr ""

@@ -1,0 +1,150 @@
+# Crusader: No Regret — zh_TW (flics/anim.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Regret zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/ANIM01.IFF frame 476 (1/22)
+msgctxt "movie ANIM01:476"
+msgid "Lifepod! Nothing can survive for very long in one of those."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 530 (2/22)
+msgctxt "movie ANIM01:530"
+msgid "What's Command looking for, anyway?"
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 560 (3/22)
+msgctxt "movie ANIM01:560"
+msgid "Don't know! Draygan must want it pretty bad, though."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 600 (4/22)
+msgctxt "movie ANIM01:600"
+msgid "Every ship in the area has been ordered to assist."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 662 (5/22)
+msgctxt "movie ANIM01:662"
+msgid "Radiation yields ... nominal. Tractor crews: please stand by."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 757 (6/22)
+msgctxt "movie ANIM01:757"
+msgid "Okay! Shut it down!"
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 793 (7/22)
+msgctxt "movie ANIM01:793"
+msgid "The hull seems intact. Let's open her up."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 864 (8/22)
+msgctxt "movie ANIM01:864"
+msgid "Attention! Plasma Talon has been activated. Please stand clear."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 1039 (9/22)
+msgctxt "movie ANIM01:1039"
+msgid "Lifepod hull integrity has been compromised. Material disintegrated."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 1125 (10/22)
+msgctxt "movie ANIM01:1125"
+msgid "Alright, let's move in and have a look."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 1169 (11/22)
+msgctxt "movie ANIM01:1169"
+msgid "I hope it's not a mess like the last one."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 1223 (12/22)
+msgctxt "movie ANIM01:1223"
+msgid "It's one of those Silencers."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 1258 (13/22)
+msgctxt "movie ANIM01:1258"
+msgid "He's not moving, either."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 1287 (14/22)
+msgctxt "movie ANIM01:1287"
+msgid "You better notify control. They'll wanna know about this one."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 1343 (15/22)
+msgctxt "movie ANIM01:1343"
+msgid "OPs! This is cargo bay 13. We found something!"
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 1399 (16/22)
+msgctxt "movie ANIM01:1399"
+msgid "We'll need medical personnel."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 1423 (17/22)
+msgctxt "movie ANIM01:1423"
+msgid "I don't think medics are gonna help this one."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 1488 (18/22)
+msgctxt "movie ANIM01:1488"
+msgid "OPs! We have a man down in cargo bay 13."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 1527 (19/22)
+msgctxt "movie ANIM01:1527"
+msgid "Requesting immediate assistance!"
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 1563 (20/22)
+msgctxt "movie ANIM01:1563"
+msgid "Attention! Attention! Intruder located in cargo bay 13."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 1648 (21/22)
+msgctxt "movie ANIM01:1648"
+msgid "Immediate assistance is required."
+msgstr ""
+
+#. FLICS/ANIM01.IFF frame 1856 (22/22)
+msgctxt "movie ANIM01:1856"
+msgid "Attention! Attention! Defense Condition Alpha is in effect."
+msgstr ""
+
+#. FLICS/ANIM13.IFF frame 391 (1/6)
+msgctxt "movie ANIM13:391"
+msgid "You are a hell of a one man army, Silencer."
+msgstr ""
+
+#. FLICS/ANIM13.IFF frame 426 (2/6)
+msgctxt "movie ANIM13:426"
+msgid "Captain, all these people are finally free - thanks to you."
+msgstr ""
+
+#. FLICS/ANIM13.IFF frame 470 (3/6)
+msgctxt "movie ANIM13:470"
+msgid "But we still have a lot of work ahead of us, "
+msgstr ""
+
+#. FLICS/ANIM13.IFF frame 505 (4/6)
+msgctxt "movie ANIM13:505"
+msgid "and I'm sure that President Gauthier will not sit idly by"
+msgstr ""
+
+#. FLICS/ANIM13.IFF frame 549 (5/6)
+msgctxt "movie ANIM13:549"
+msgid "while we're dismantling the WEC. "
+msgstr ""
+
+#. FLICS/ANIM13.IFF frame 596 (6/6)
+msgctxt "movie ANIM13:596"
+msgid "Ely out."
+msgstr ""

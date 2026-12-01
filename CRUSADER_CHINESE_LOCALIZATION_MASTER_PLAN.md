@@ -53,6 +53,12 @@
 - 引擎分支 `crusader-zh-tw-dev` @ `c05b828274` 完成四大核心顯示掛點（`MovieGump`、`ComputerGump`、`CruPickupGump`、`WeaselGump`）與實機缺陷修復（無框字型渲染、150% DPI HD 文字層、DataLink 分段迴圈、CRT HD 遮蔽順序、拾取橫幅垂直置中）。
 - `tools/validate/save_text_check.py` 驗證 `remorse.000`、`regret.001`、`regret.002` 全部 11 個 `8UMV` 引擎存檔區段均為 0 CJK；雙作實機 POC 獲使用者驗收通過。
 
+## v1.5 — 2026-12-01（Phase 4 Toolchain PASS — 待 `authority.tsv` 審核定案）
+
+- 依據：[docs/reports/P4-toolchain-and-authority.md](docs/reports/P4-toolchain-and-authority.md)
+- 完成純 Python 抽取／編譯／檢查／進度／字型覆蓋工具鏈，決定性產出雙作初始 PO（Remorse 1,288 條 / 25 檔；Regret 1,014 條 / 19 檔；合計 2,302 條）與共用權威術語檔 `localization/zh_TW/authority.tsv`（152 條，經 `jf-openhuninn-2.1.ttf` 驗證 0 缺字）。
+- 發現上游 ScummVM `MovieGump::loadIFFSubs` 漏掉 IFF 奇數長度 chunk 2-byte 對齊（影響 Regret 107 句字幕），列入 Phase 5 一併修正。
+
 ---
 
 # 0. Project Mission

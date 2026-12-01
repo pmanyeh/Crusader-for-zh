@@ -1,0 +1,240 @@
+# Crusader: No Regret — zh_TW (computer/TEXTFIL2.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Regret zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. TEXTFIL2 (0A21:0013)
+msgctxt "computer"
+msgid "LMC SECURITY:     ^^Accessing telepad  ^13. Powering up the^grid. *.*.*.*      ^<TELEPAD ACTIVE>   "
+msgstr ""
+
+#. TEXTFIL2 (0A21:0094)
+msgctxt "computer"
+msgid "Delos,             ^I would like that  ^security code      ^changed to:       ^^{num}*^Thanks! You're a ^real pal *...*     ^And one more thing,^if you ever spill  ^hot coffee on me   ^again, you'll wind ^up in the mines.  ^^Steven             "
+msgstr ""
+
+#. TEXTFIL2 (0A21:0202)
+msgctxt "computer"
+msgid "ALERT:             ^----------------- ^^Deactivating laser ^barrier *.*.*.*    ^LASER TERMINATED  ^^Yellow alert issued"
+msgstr ""
+
+#. TEXTFIL2 (0A21:02BE)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Vetron BKA735Z     ^Unit is now *.*.*. ^<ONLINE>.          "
+msgstr ""
+
+#. TEXTFIL2 (0A21:035C)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Force bridge now   ^extended *.*.*.*  ^^WARNING! *         ^Security delay is  ^in effect!         "
+msgstr ""
+
+#. TEXTFIL2 (0A21:03E6)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Electric grid *...*^Powering down *...*^Grid is now *.*.*.*^<OFFLINE>.          "
+msgstr ""
+
+#. TEXTFIL2 (0A21:0479)
+msgctxt "computer"
+msgid "Dmitri,            ^have you seen the  ^new security regs? ^We need to change  ^the damn passcode  ^every hour now!    ^Director Leach is  ^going nuts with    ^with that Silencer^running loose *...*^So anyway, the^latest code is:^{num}^Alexis"
+msgstr ""
+
+#. TEXTFIL2 (0A21:05BA)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Elevator F23 *...* ^Security override. ^Destination: Prison^cellblock J12 *...*^Door is now <OPEN>."
+msgstr ""
+
+#. TEXTFIL2 (0A21:0658)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Roaming Susan      ^STA428Y  *.*.*.*   ^Unit is <ONLINE>   "
+msgstr ""
+
+#. TEXTFIL2 (0A21:06F6)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Laser barrier *...*^Powering down *...*^Lasers are now ... ^<DEACTIVATED>      "
+msgstr ""
+
+#. TEXTFIL2 (0A21:0778)
+msgctxt "computer"
+msgid "Bad command or file^name *.*.*.*      ^^File is out of     ^range.             "
+msgstr ""
+
+#. TEXTFIL2 (0A21:07D7)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^LEVEL 3J:         ^^Bypassing computer ^controls *.*.*.    ^Checking diagnostic^system  *.*.*.     ^Diagnostic COMPLETE^Rerouting internal ^parameters *.*.*.* ^Monitor KX-234 is  ^now available.     "
+msgstr ""
+
+#. TEXTFIL2 (0A21:08CD)
+msgctxt "computer"
+msgid "LMC DETENTION LEVEL^J3:               ^^{num}^: Security code to^access prison door ^KX-3.              "
+msgstr ""
+
+#. TEXTFIL2 (0A21:098E)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^LEVEL 3J:         ^^ACCESS <DENIED>    ^Monitor KX-234 is  ^unavailable.       "
+msgstr ""
+
+#. TEXTFIL2 (0A21:0A0C)
+msgctxt "computer"
+msgid "Henry,             ^we've changed the  ^wall safe passcode ^to: {num}^These new security ^measures are now   ^getting very boring^^As if a rebel is  ^going to show up!  "
+msgstr ""
+
+#. TEXTFIL2 (0A21:0B18)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Vetron UEB429C     ^Unit is now *.*.*.*^<ONLINE>           "
+msgstr ""
+
+#. TEXTFIL2 (0A21:0BBE)
+msgctxt "computer"
+msgid "Per Mark's         ^instructions,      ^I've changed the   ^wall safe code to: ^{num}^I went ahead and  ^put a full Fusion  ^Battery in the safe^just in case *...* "
+msgstr ""
+
+#. TEXTFIL2 (0A21:0CC0)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Vetron JEB173D     ^Unit is <ONLINE>   "
+msgstr ""
+
+#. TEXTFIL2 (0A21:0D4A)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Now attempting to  ^interface with     ^remote droid.  *   ^Vetron JEB173D     ^Unit is <DESTROYED>"
+msgstr ""
+
+#. TEXTFIL2 (0A21:0DE9)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Avatron XTC6723D   ^Unit is <ONLINE>   "
+msgstr ""
+
+#. TEXTFIL2 (0A21:0E7C)
+msgctxt "computer"
+msgid "To: All Employees  ^From: LMC Security^^The LMC Research   ^Facility is under a^maximum security   ^threat from rebel  ^forces. Take note, ^the newest security^code is:           ^{num}.^This message will^be deleted in 24   ^hours.             ^End of Message.    "
+msgstr ""
+
+#. TEXTFIL2 (0A21:0FA8)
+msgctxt "computer"
+msgid "LMC Research       ^Facility           "
+msgstr ""
+
+#. TEXTFIL2 (0A21:0FE3)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Reflector is now   ^operational *...*  ^Unit is <ONLINE>   "
+msgstr ""
+
+#. TEXTFIL2 (0A21:105A)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Now attempt to     ^interface with     ^remote droid.  *   ^Avatron XTC6723D   ^Unit is <DESTROYED>"
+msgstr ""
+
+#. TEXTFIL2 (0A21:1101)
+msgctxt "computer"
+msgid "Erich,             ^I've changed the   ^blast door security^code to :          ^{num}^The captain really^does not want      ^anybody accessing  ^the engineering    ^level.             "
+msgstr ""
+
+#. TEXTFIL2 (0A21:121D)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Now attempting     ^interface with     ^remote droid.  *   ^Unit is <DESTROYED>"
+msgstr ""
+
+#. TEXTFIL2 (0A21:12B0)
+msgctxt "computer"
+msgid "The Captain has    ^requested that all ^valuables be kept  ^in the floor safe  ^just in case *...* ^The passcode is:   ^{num}"
+msgstr ""
+
+#. TEXTFIL2 (0A21:1378)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^__________________^^Telepad powering   ^down *.*.*.*       ^Telepad now storing^coordinates *.*.*.*^Telepad is now     ^<OFFLINE>          "
+msgstr ""
+
+#. TEXTFIL2 (0A21:142B)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing *.*.*.*  ^Please wait *.*.*. ^Electric bridge now^extended.          "
+msgstr ""
+
+#. TEXTFIL2 (0A21:14A2)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing *.*.*.*  ^Please wait *.*.*. ^Electric bridge now^<DEACTIVATED>      "
+msgstr ""
+
+#. TEXTFIL2 (0A21:1519)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^ALERT!            ^^Unauthorized use of^this terminal *...*^Initiating security^procedure Omega.   "
+msgstr ""
+
+#. TEXTFIL2 (0A21:15A4)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Now attempt to     ^interface with     ^remote droid.  *   ^Solartron UID3780H ^Unit is <ONLINE>   "
+msgstr ""
+
+#. TEXTFIL2 (0A21:1643)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing PG428.   ^Laser barrier now  ^<DEACTIVATED>      "
+msgstr ""
+
+#. TEXTFIL2 (0A21:16A6)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing PG428.   ^Laser barrier not  ^<ACTIVE>           "
+msgstr ""
+
+#. TEXTFIL2 (0A21:1709)
+msgctxt "computer"
+msgid "Jergen,            ^I've told you time ^and again that it  ^isn't safe to work ^around those damn  ^radices while they ^are on. You need to^make sure you turn ^them off. The new  ^code for that is   ^{num}. Just make sure   ^you are careful.   ^Jessica            "
+msgstr ""
+
+#. TEXTFIL2 (0A21:1841)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing PG538.   ^Please wait *.*.*.*^Unable to comply at^this time. Red     ^Alert in progress. "
+msgstr ""
+
+#. TEXTFIL2 (0A21:18C3)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing PG538.   ^Please wait *.*.*.*^Access granted.    "
+msgstr ""
+
+#. TEXTFIL2 (0A21:1926)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing PG1001.  ^Please wait *.*.*.*^Access granted.    "
+msgstr ""
+
+#. TEXTFIL2 (0A21:1989)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing PG *...* ^{num}^^Please wait .*.*.^Sentry shields are ^<DEACTIVATED>      "
+msgstr ""
+
+#. TEXTFIL2 (0A21:1A19)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing PG549 ...^Please wait *.*.*. ^Wallgun shields are^<DEACTIVATED>      "
+msgstr ""
+
+#. TEXTFIL2 (0A21:1A98)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing PG411.   ^MV-4 is now        ^<ACTIVE>           "
+msgstr ""
+
+#. TEXTFIL2 (0A21:1AF2)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing PG1120.  ^Laser barrier now  ^<DEACTIVATED>      "
+msgstr ""
+
+#. TEXTFIL2 (0A21:1B5D)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Recent polls have  ^shown a significant^need for updating  ^passcodes on a more^regular basis. The ^passcode for this  ^week is now        ^{num}.                  "
+msgstr ""
+
+#. TEXTFIL2 (0A21:1C2A)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Radix Lab 316A.    ^Accessing PG4116.  ^SF1517 DEACTIVATED "
+msgstr ""
+
+#. TEXTFIL2 (0A21:1C8D)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Recent polls have  ^shown a significant^need for updating  ^passcodes on a more^regular basis. The ^passcode for this  ^week is now        ^{num}."
+msgstr ""
+
+#. TEXTFIL2 (0A21:1D52)
+msgctxt "computer"
+msgid "This is a bug. ^Please write this up. ^Love, Mom..."
+msgstr ""

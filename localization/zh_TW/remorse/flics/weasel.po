@@ -1,0 +1,475 @@
+# Crusader: No Remorse — zh_TW (flics/weasel.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/17A.TXT frame 0 (1/7)
+msgctxt "movie 17A:0"
+msgid "Come on, come on, come on. Hello, hello, hello. "
+msgstr ""
+
+#. FLICS/17A.TXT frame 60 (2/7)
+msgctxt "movie 17A:60"
+msgid "Weasel's the name. Selling weapons is my game."
+msgstr ""
+
+#. FLICS/17A.TXT frame 120 (3/7)
+msgctxt "movie 17A:120"
+msgid "The finest of Consortium plunder brought to you at low, "
+msgstr ""
+
+#. FLICS/17A.TXT frame 180 (4/7)
+msgctxt "movie 17A:180"
+msgid "low prices. Hey, a man's got to pay his people!"
+msgstr ""
+
+#. FLICS/17A.TXT frame 240 (5/7)
+msgctxt "movie 17A:240"
+msgid "Also, I`ve got to take care of my little baby, baby."
+msgstr ""
+
+#. FLICS/17A.TXT frame 300 (6/7)
+msgctxt "movie 17A:300"
+msgid "This stuff isn't easy to come by either, you know?"
+msgstr ""
+
+#. FLICS/17A.TXT frame 360 (7/7)
+msgctxt "movie 17A:360"
+msgid "So, tell me, Captain, what can I do for you today?"
+msgstr ""
+
+#. FLICS/18A.TXT frame 0 (1/5)
+msgctxt "movie 18A:0"
+msgid "Salutations. The Weasel's here with the gear!"
+msgstr ""
+
+#. FLICS/18A.TXT frame 60 (2/5)
+msgctxt "movie 18A:60"
+msgid "Everything your destructive little heart could want."
+msgstr ""
+
+#. FLICS/18A.TXT frame 120 (3/5)
+msgctxt "movie 18A:120"
+msgid "Big guns, little guns and Blast PACs in between."
+msgstr ""
+
+#. FLICS/18A.TXT frame 180 (4/5)
+msgctxt "movie 18A:180"
+msgid "Peruse the merchandise and we`ll get down to business."
+msgstr ""
+
+#. FLICS/18A.TXT frame 240 (5/5)
+msgctxt "movie 18A:240"
+msgid "Hm, what will it be today, Captain?"
+msgstr ""
+
+#. FLICS/18B.TXT frame 10 (1/4)
+msgctxt "movie 18B:10"
+msgid "Ah, there you are. Never fear, the Weasel is here!"
+msgstr ""
+
+#. FLICS/18B.TXT frame 120 (2/4)
+msgctxt "movie 18B:120"
+msgid "There have been some prime pickings at the Consortium trough."
+msgstr ""
+
+#. FLICS/18B.TXT frame 180 (3/4)
+msgctxt "movie 18B:180"
+msgid "Look around. If you don't see what you want, I can get it."
+msgstr ""
+
+#. FLICS/18B.TXT frame 240 (4/4)
+msgctxt "movie 18B:240"
+msgid "So, what are you in the market for today, Captain?"
+msgstr ""
+
+#. FLICS/18C.TXT frame 0 (1/6)
+msgctxt "movie 18C:0"
+msgid "Oh, Captain, how nice to see you... come, come, come!"
+msgstr ""
+
+#. FLICS/18C.TXT frame 60 (2/6)
+msgctxt "movie 18C:60"
+msgid "I've got a few toys today that just might suit your fancy."
+msgstr ""
+
+#. FLICS/18C.TXT frame 220 (3/6)
+msgctxt "movie 18C:220"
+msgid "I picked these up with you in mind. They`re beautiful things."
+msgstr ""
+
+#. FLICS/18C.TXT frame 280 (4/6)
+msgctxt "movie 18C:280"
+msgid "It pays to stock the finest of wares for customers like you."
+msgstr ""
+
+#. FLICS/18C.TXT frame 340 (5/6)
+msgctxt "movie 18C:340"
+msgid "I've got the best deals this side of the WEC stock exchange."
+msgstr ""
+
+#. FLICS/18C.TXT frame 400 (6/6)
+msgctxt "movie 18C:400"
+msgid "Care to have a look? Have a look. Have a look."
+msgstr ""
+
+#. FLICS/18D.TXT frame 0 (1/6)
+msgctxt "movie 18D:0"
+msgid "Don`t tell me. Don`t tell me. I know what you want."
+msgstr ""
+
+#. FLICS/18D.TXT frame 60 (2/6)
+msgctxt "movie 18D:60"
+msgid "Because of all the Consortium activity of late, "
+msgstr ""
+
+#. FLICS/18D.TXT frame 120 (3/6)
+msgctxt "movie 18D:120"
+msgid "the shipment I was expecting, it didn't make it. No."
+msgstr ""
+
+#. FLICS/18D.TXT frame 180 (4/6)
+msgctxt "movie 18D:180"
+msgid "My stocks are extremely low, you might not find everything."
+msgstr ""
+
+#. FLICS/18D.TXT frame 240 (5/6)
+msgctxt "movie 18D:240"
+msgid "I`m sorry about that. But these things happen, you know?"
+msgstr ""
+
+#. FLICS/18D.TXT frame 300 (6/6)
+msgctxt "movie 18D:300"
+msgid "Do you see anything you like?"
+msgstr ""
+
+#. FLICS/18E.TXT frame 0 (1/6)
+msgctxt "movie 18E:0"
+msgid "What's a businessman to do these days, I ask you?"
+msgstr ""
+
+#. FLICS/18E.TXT frame 60 (2/6)
+msgctxt "movie 18E:60"
+msgid "No help from the Resistance. I can't go to the Consortium "
+msgstr ""
+
+#. FLICS/18E.TXT frame 120 (3/6)
+msgctxt "movie 18E:120"
+msgid "for a small business loan, now can I?"
+msgstr ""
+
+#. FLICS/18E.TXT frame 180 (4/6)
+msgctxt "movie 18E:180"
+msgid "That's a good idea!"
+msgstr ""
+
+#. FLICS/18E.TXT frame 240 (5/6)
+msgctxt "movie 18E:240"
+msgid "Until times change, this is all I've got for you, Captain."
+msgstr ""
+
+#. FLICS/18E.TXT frame 300 (6/6)
+msgctxt "movie 18E:300"
+msgid "Please buy something to help poor Weasel? Would you? "
+msgstr ""
+
+#. FLICS/18F.TXT frame 0 (1/8)
+msgctxt "movie 18F:0"
+msgid "Oh, poor timing, Captain."
+msgstr ""
+
+#. FLICS/18F.TXT frame 60 (2/8)
+msgctxt "movie 18F:60"
+msgid "Ah, good!"
+msgstr ""
+
+#. FLICS/18F.TXT frame 110 (3/8)
+msgctxt "movie 18F:110"
+msgid "I've been doing big business with your compatriots lately."
+msgstr ""
+
+#. FLICS/18F.TXT frame 170 (4/8)
+msgctxt "movie 18F:170"
+msgid "Shh, careful."
+msgstr ""
+
+#. FLICS/18F.TXT frame 210 (5/8)
+msgctxt "movie 18F:210"
+msgid "I just can't keep enough stocked for the way you fight."
+msgstr ""
+
+#. FLICS/18F.TXT frame 270 (6/8)
+msgctxt "movie 18F:270"
+msgid "So, everything's pretty picked over."
+msgstr ""
+
+#. FLICS/18F.TXT frame 330 (7/8)
+msgctxt "movie 18F:330"
+msgid "But you're welcome to look around."
+msgstr ""
+
+#. FLICS/18F.TXT frame 390 (8/8)
+msgctxt "movie 18F:390"
+msgid "What'll it be?"
+msgstr ""
+
+#. FLICS/19A.TXT frame 0 (1/3)
+msgctxt "movie 19A:0"
+msgid "Yes, yes. Excellent choice. Excellent choice, Captain!"
+msgstr ""
+
+#. FLICS/19A.TXT frame 60 (2/3)
+msgctxt "movie 19A:60"
+msgid "I sell quite a number of those."
+msgstr ""
+
+#. FLICS/19A.TXT frame 120 (3/3)
+msgctxt "movie 19A:120"
+msgid "How many do you want? I can get them by the gross."
+msgstr ""
+
+#. FLICS/19B.TXT frame 30 (1/4)
+msgctxt "movie 19B:30"
+msgid "Very good choice. That's one of the finest items I carry."
+msgstr ""
+
+#. FLICS/19B.TXT frame 90 (2/4)
+msgctxt "movie 19B:90"
+msgid "Quite a demand for them, you know what I mean?"
+msgstr ""
+
+#. FLICS/19B.TXT frame 150 (3/4)
+msgctxt "movie 19B:150"
+msgid "I'm not sure how many I have left...  "
+msgstr ""
+
+#. FLICS/19B.TXT frame 210 (4/4)
+msgctxt "movie 19B:210"
+msgid "How many will you be needing?"
+msgstr ""
+
+#. FLICS/19C.TXT frame 25 (1/3)
+msgctxt "movie 19C:25"
+msgid "Let's not waste each other's time. Buy something or move on!"
+msgstr ""
+
+#. FLICS/19C.TXT frame 130 (2/3)
+msgctxt "movie 19C:130"
+msgid "There are other customers waiting. There. There. There. "
+msgstr ""
+
+#. FLICS/19C.TXT frame 190 (3/3)
+msgctxt "movie 19C:190"
+msgid "So, what'll it be? Are you interested or not?"
+msgstr ""
+
+#. FLICS/19D.TXT frame 20 (1/5)
+msgctxt "movie 19D:20"
+msgid "Listen, I wouldn't be so picky, if I were you, Captain."
+msgstr ""
+
+#. FLICS/19D.TXT frame 80 (2/5)
+msgctxt "movie 19D:80"
+msgid "Not the best merchandise, but it's the only deal in town."
+msgstr ""
+
+#. FLICS/19D.TXT frame 140 (3/5)
+msgctxt "movie 19D:140"
+msgid "The Consortium has better equipment, but their pension plan "
+msgstr ""
+
+#. FLICS/19D.TXT frame 200 (4/5)
+msgctxt "movie 19D:200"
+msgid "sucks, sucks! You know what I mean? Sucks! "
+msgstr ""
+
+#. FLICS/19D.TXT frame 260 (5/5)
+msgctxt "movie 19D:260"
+msgid "So maybe you'd like something else instead?"
+msgstr ""
+
+#. FLICS/19E.TXT frame 0 (1/2)
+msgctxt "movie 19E:0"
+msgid "Excellent choice, Captain. I sell quite a number of those."
+msgstr ""
+
+#. FLICS/19E.TXT frame 60 (2/2)
+msgctxt "movie 19E:60"
+msgid "How many do you want?"
+msgstr ""
+
+#. FLICS/20A.TXT frame 0 (1/4)
+msgctxt "movie 20A:0"
+msgid "Very well."
+msgstr ""
+
+#. FLICS/20A.TXT frame 45 (2/4)
+msgctxt "movie 20A:45"
+msgid "As soon as I get confirmation that this little transaction "
+msgstr ""
+
+#. FLICS/20A.TXT frame 105 (3/4)
+msgctxt "movie 20A:105"
+msgid "has cleared your account, I'll have it dropped off."
+msgstr ""
+
+#. FLICS/20A.TXT frame 200 (4/4)
+msgctxt "movie 20A:200"
+msgid "Standard procedure. It doesn't pay to be too trusting."
+msgstr ""
+
+#. FLICS/20B.TXT frame 0 (1/4)
+msgctxt "movie 20B:0"
+msgid "It's a pleasure to do business with such a good customer."
+msgstr ""
+
+#. FLICS/20B.TXT frame 60 (2/4)
+msgctxt "movie 20B:60"
+msgid "You, you. "
+msgstr ""
+
+#. FLICS/20B.TXT frame 120 (3/4)
+msgctxt "movie 20B:120"
+msgid "I'll have your purchase unloaded and delivered to you."
+msgstr ""
+
+#. FLICS/20B.TXT frame 180 (4/4)
+msgctxt "movie 20B:180"
+msgid "Service with a smile, that's what I always say..."
+msgstr ""
+
+#. FLICS/20C.TXT frame 0 (1/4)
+msgctxt "movie 20C:0"
+msgid "Sorry, Captain, but I don't take the Consortium Express Card."
+msgstr ""
+
+#. FLICS/20C.TXT frame 70 (2/4)
+msgctxt "movie 20C:70"
+msgid "Just cold, hard credits, if you please."
+msgstr ""
+
+#. FLICS/20C.TXT frame 150 (3/4)
+msgctxt "movie 20C:150"
+msgid "Perhaps there's something else I could interest you in... "
+msgstr ""
+
+#. FLICS/20C.TXT frame 220 (4/4)
+msgctxt "movie 20C:220"
+msgid "Something you could afford, maybe."
+msgstr ""
+
+#. FLICS/20D.TXT frame 25 (1/5)
+msgctxt "movie 20D:25"
+msgid "I`m sorry, but I'm afraid that won't clear your account.  "
+msgstr ""
+
+#. FLICS/20D.TXT frame 85 (2/5)
+msgctxt "movie 20D:85"
+msgid "I'd let you owe me, but it's just not good business, you know?"
+msgstr ""
+
+#. FLICS/20D.TXT frame 145 (3/5)
+msgctxt "movie 20D:145"
+msgid "Big darkness, come soon."
+msgstr ""
+
+#. FLICS/20D.TXT frame 240 (4/5)
+msgctxt "movie 20D:240"
+msgid "Perhaps there's something a little less... "
+msgstr ""
+
+#. FLICS/20D.TXT frame 300 (5/5)
+msgctxt "movie 20D:300"
+msgid "pricey you'd care for right now?"
+msgstr ""
+
+#. FLICS/21A.TXT frame 60 (1/1)
+msgctxt "movie 21A:60"
+msgid "So, have you made up your mind? Is this what you want?"
+msgstr ""
+
+#. FLICS/21B.TXT frame 25 (1/3)
+msgctxt "movie 21B:25"
+msgid "You do understand it, don`t you? I don't accept returns. "
+msgstr ""
+
+#. FLICS/21B.TXT frame 85 (2/3)
+msgctxt "movie 21B:85"
+msgid "So, you're sure about this?"
+msgstr ""
+
+#. FLICS/21B.TXT frame 145 (3/3)
+msgctxt "movie 21B:145"
+msgid "Baby?"
+msgstr ""
+
+#. FLICS/21C.TXT frame 0 (1/3)
+msgctxt "movie 21C:0"
+msgid "Ah, another satisfied customer."
+msgstr ""
+
+#. FLICS/21C.TXT frame 50 (2/3)
+msgctxt "movie 21C:50"
+msgid "It's always a pleasure serving the Resistance. I hate those. "
+msgstr ""
+
+#. FLICS/21C.TXT frame 110 (3/3)
+msgctxt "movie 21C:110"
+msgid "Anything else I can do for you, Captain?"
+msgstr ""
+
+#. FLICS/21D.TXT frame 0 (1/3)
+msgctxt "movie 21D:0"
+msgid "Only the best for you, Captain! Remember, tell your friends:"
+msgstr ""
+
+#. FLICS/21D.TXT frame 60 (2/3)
+msgctxt "movie 21D:60"
+msgid "Come see Weasel for your one stop weapons shop.  "
+msgstr ""
+
+#. FLICS/21D.TXT frame 120 (3/3)
+msgctxt "movie 21D:120"
+msgid "Is there anything else I could provide for you today?"
+msgstr ""
+
+#. FLICS/21E.TXT frame 0 (1/4)
+msgctxt "movie 21E:0"
+msgid "I should have known. I should have known. "
+msgstr ""
+
+#. FLICS/21E.TXT frame 60 (2/4)
+msgctxt "movie 21E:60"
+msgid "I know it's hard to make up your mind, but I need to go on."
+msgstr ""
+
+#. FLICS/21E.TXT frame 120 (3/4)
+msgctxt "movie 21E:120"
+msgid "Can`t you see? They`re here now. "
+msgstr ""
+
+#. FLICS/21E.TXT frame 230 (4/4)
+msgctxt "movie 21E:230"
+msgid "Is there something else you're interested in right now?  "
+msgstr ""
+
+#. FLICS/21F.TXT frame 0 (1/3)
+msgctxt "movie 21F:0"
+msgid "Changed your mind, huh?  "
+msgstr ""
+
+#. FLICS/21F.TXT frame 80 (2/3)
+msgctxt "movie 21F:80"
+msgid "Well, everyone's got the right, I guess. "
+msgstr ""
+
+#. FLICS/21F.TXT frame 140 (3/3)
+msgctxt "movie 21F:140"
+msgid "Captain?"
+msgstr ""

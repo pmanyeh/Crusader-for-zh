@@ -1,0 +1,500 @@
+# Crusader: No Regret — zh_TW (flics/m06.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Regret zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/06A.IFF frame 62 (1/13)
+msgctxt "movie 06A:62"
+msgid "Thanks for getting me out. I'm Professor Sekada."
+msgstr ""
+
+#. FLICS/06A.IFF frame 105 (2/13)
+msgctxt "movie 06A:105"
+msgid "Manager of the Lunar Research Division. "
+msgstr ""
+
+#. FLICS/06A.IFF frame 141 (3/13)
+msgctxt "movie 06A:141"
+msgid "Our station was set up four years ago "
+msgstr ""
+
+#. FLICS/06A.IFF frame 172 (4/13)
+msgctxt "movie 06A:172"
+msgid "to find alternative energy sources, "
+msgstr ""
+
+#. FLICS/06A.IFF frame 207 (5/13)
+msgctxt "movie 06A:207"
+msgid "because Congress feels that the sole"
+msgstr ""
+
+#. FLICS/06A.IFF frame 231 (6/13)
+msgctxt "movie 06A:231"
+msgid "dependency on Di-Cor is a dead end."
+msgstr ""
+
+#. FLICS/06A.IFF frame 275 (7/13)
+msgctxt "movie 06A:275"
+msgid "We've been making a lot of progress recently"
+msgstr ""
+
+#. FLICS/06A.IFF frame 307 (8/13)
+msgctxt "movie 06A:307"
+msgid "and we just had a significant breakthrough"
+msgstr ""
+
+#. FLICS/06A.IFF frame 345 (9/13)
+msgctxt "movie 06A:345"
+msgid "in our research. "
+msgstr ""
+
+#. FLICS/06A.IFF frame 376 (10/13)
+msgctxt "movie 06A:376"
+msgid "But it seems that Leach had a spy on our staff,"
+msgstr ""
+
+#. FLICS/06A.IFF frame 433 (11/13)
+msgctxt "movie 06A:433"
+msgid "because yesterday a unit of LMC guards "
+msgstr ""
+
+#. FLICS/06A.IFF frame 470 (12/13)
+msgctxt "movie 06A:470"
+msgid "stormed into the station."
+msgstr ""
+
+#. FLICS/06A.IFF frame 516 (13/13)
+msgctxt "movie 06A:516"
+msgid "They killed everyone but me and took our research."
+msgstr ""
+
+#. FLICS/06B.IFF frame 45 (1/6)
+msgctxt "movie 06B:45"
+msgid "They must have trained you pretty well "
+msgstr ""
+
+#. FLICS/06B.IFF frame 66 (2/6)
+msgctxt "movie 06B:66"
+msgid "back in that school for Silencers."
+msgstr ""
+
+#. FLICS/06B.IFF frame 117 (3/6)
+msgctxt "movie 06B:117"
+msgid "I've never seen anything as efficient as you"
+msgstr ""
+
+#. FLICS/06B.IFF frame 144 (4/6)
+msgctxt "movie 06B:144"
+msgid "before in my life."
+msgstr ""
+
+#. FLICS/06B.IFF frame 196 (5/6)
+msgctxt "movie 06B:196"
+msgid "You ain't an android, are you?"
+msgstr ""
+
+#. FLICS/06B.IFF frame 249 (6/6)
+msgctxt "movie 06B:249"
+msgid "Or did they mess with your genetics?"
+msgstr ""
+
+#. FLICS/06C.IFF frame 46 (1/26)
+msgctxt "movie 06C:46"
+msgid "Thank you, Captain."
+msgstr ""
+
+#. FLICS/06C.IFF frame 70 (2/26)
+msgctxt "movie 06C:70"
+msgid "That wasn't a bad piece of rescue back there."
+msgstr ""
+
+#. FLICS/06C.IFF frame 117 (3/26)
+msgctxt "movie 06C:117"
+msgid "Unfortunately, it may be out own undoing."
+msgstr ""
+
+#. FLICS/06C.IFF frame 157 (4/26)
+msgctxt "movie 06C:157"
+msgid "My sources tell me that Leach is sending "
+msgstr ""
+
+#. FLICS/06C.IFF frame 187 (5/26)
+msgctxt "movie 06C:187"
+msgid "her best troops to hunt us down."
+msgstr ""
+
+#. FLICS/06C.IFF frame 226 (6/26)
+msgctxt "movie 06C:226"
+msgid "Seems as though Colonel Ely and Professor Sekada"
+msgstr ""
+
+#. FLICS/06C.IFF frame 265 (7/26)
+msgctxt "movie 06C:265"
+msgid "are very valuable to her."
+msgstr ""
+
+#. FLICS/06C.IFF frame 308 (8/26)
+msgctxt "movie 06C:308"
+msgid "I say we create a diversion "
+msgstr ""
+
+#. FLICS/06C.IFF frame 331 (9/26)
+msgctxt "movie 06C:331"
+msgid "to take her focus away from us."
+msgstr ""
+
+#. FLICS/06C.IFF frame 366 (10/26)
+msgctxt "movie 06C:366"
+msgid "What did you have in mind, Colonel?"
+msgstr ""
+
+#. FLICS/06C.IFF frame 396 (11/26)
+msgctxt "movie 06C:396"
+msgid "If we could stop the production of Di-Cor. "
+msgstr ""
+
+#. FLICS/06C.IFF frame 435 (12/26)
+msgctxt "movie 06C:435"
+msgid "The WEC would be on her back."
+msgstr ""
+
+#. FLICS/06C.IFF frame 459 (13/26)
+msgctxt "movie 06C:459"
+msgid "She'd have to focus on getting "
+msgstr ""
+
+#. FLICS/06C.IFF frame 480 (14/26)
+msgctxt "movie 06C:480"
+msgid "the Di-Cor production back up."
+msgstr ""
+
+#. FLICS/06C.IFF frame 525 (15/26)
+msgctxt "movie 06C:525"
+msgid "If somebody can blow an Ore Separator. "
+msgstr ""
+
+#. FLICS/06C.IFF frame 602 (16/26)
+msgctxt "movie 06C:602"
+msgid "The LMC would lose a two-month supply of Di-Cor."
+msgstr ""
+
+#. FLICS/06C.IFF frame 669 (17/26)
+msgctxt "movie 06C:669"
+msgid "It would cripple their whole operation. "
+msgstr ""
+
+#. FLICS/06C.IFF frame 707 (18/26)
+msgctxt "movie 06C:707"
+msgid "They're completely dependent upon it."
+msgstr ""
+
+#. FLICS/06C.IFF frame 734 (19/26)
+msgctxt "movie 06C:734"
+msgid "This may be our chance to turn this thing around. "
+msgstr ""
+
+#. FLICS/06C.IFF frame 781 (20/26)
+msgctxt "movie 06C:781"
+msgid "We need you to make it to the lower Di-Cor mines."
+msgstr ""
+
+#. FLICS/06C.IFF frame 830 (21/26)
+msgctxt "movie 06C:830"
+msgid "You can blow up an Ore Separator with a FusionPac."
+msgstr ""
+
+#. FLICS/06C.IFF frame 884 (22/26)
+msgctxt "movie 06C:884"
+msgid "We reestablished contact with Torch, our demolition"
+msgstr ""
+
+#. FLICS/06C.IFF frame 933 (23/26)
+msgctxt "movie 06C:933"
+msgid "expert. He can guide you through the mines."
+msgstr ""
+
+#. FLICS/06C.IFF frame 985 (24/26)
+msgctxt "movie 06C:985"
+msgid "Good luck."
+msgstr ""
+
+#. FLICS/06C.IFF frame 1008 (25/26)
+msgctxt "movie 06C:1008"
+msgid "We're all counting on you."
+msgstr ""
+
+#. FLICS/06C.IFF frame 1035 (26/26)
+msgctxt "movie 06C:1035"
+msgid "Gather what you need here and board the tram."
+msgstr ""
+
+#. FLICS/06D.IFF frame 71 (1/8)
+msgctxt "movie 06D:71"
+msgid "Hey, killer! It's been a while!"
+msgstr ""
+
+#. FLICS/06D.IFF frame 117 (2/8)
+msgctxt "movie 06D:117"
+msgid "But I had to get rid of two LMC guards"
+msgstr ""
+
+#. FLICS/06D.IFF frame 155 (3/8)
+msgctxt "movie 06D:155"
+msgid "that were hot on my heels."
+msgstr ""
+
+#. FLICS/06D.IFF frame 201 (4/8)
+msgctxt "movie 06D:201"
+msgid "There will be a junction just to the north of you."
+msgstr ""
+
+#. FLICS/06D.IFF frame 244 (5/8)
+msgctxt "movie 06D:244"
+msgid "Make sure you take the corridor to the east."
+msgstr ""
+
+#. FLICS/06D.IFF frame 279 (6/8)
+msgctxt "movie 06D:279"
+msgid "The one to the west is a dead end."
+msgstr ""
+
+#. FLICS/06D.IFF frame 314 (7/8)
+msgctxt "movie 06D:314"
+msgid "A new dig loaded with exposed Di-Cor. "
+msgstr ""
+
+#. FLICS/06D.IFF frame 368 (8/8)
+msgctxt "movie 06D:368"
+msgid "Torch out."
+msgstr ""
+
+#. FLICS/06E.IFF frame 70 (1/8)
+msgctxt "movie 06E:70"
+msgid "What'd ya think, I was kidding?"
+msgstr ""
+
+#. FLICS/06E.IFF frame 104 (2/8)
+msgctxt "movie 06E:104"
+msgid "Look, if you hustle out and avoid more exposure,"
+msgstr ""
+
+#. FLICS/06E.IFF frame 146 (3/8)
+msgctxt "movie 06E:146"
+msgid "you might make it."
+msgstr ""
+
+#. FLICS/06E.IFF frame 169 (4/8)
+msgctxt "movie 06E:169"
+msgid "The first tunnel to your east has a "
+msgstr ""
+
+#. FLICS/06E.IFF frame 196 (5/8)
+msgctxt "movie 06E:196"
+msgid "Health Recharge Station that will help "
+msgstr ""
+
+#. FLICS/06E.IFF frame 228 (6/8)
+msgctxt "movie 06E:228"
+msgid "counteract the effects, but try that again, "
+msgstr ""
+
+#. FLICS/06E.IFF frame 277 (7/8)
+msgctxt "movie 06E:277"
+msgid "tough guy, and you might end up like me. "
+msgstr ""
+
+#. FLICS/06E.IFF frame 339 (8/8)
+msgctxt "movie 06E:339"
+msgid "Torch out."
+msgstr ""
+
+#. FLICS/06F.IFF frame 71 (1/8)
+msgctxt "movie 06F:71"
+msgid "Hey, Silencer. "
+msgstr ""
+
+#. FLICS/06F.IFF frame 89 (2/8)
+msgctxt "movie 06F:89"
+msgid "Use the conveyer system to the east of you "
+msgstr ""
+
+#. FLICS/06F.IFF frame 125 (3/8)
+msgctxt "movie 06F:125"
+msgid "as a short cut to the processing station. "
+msgstr ""
+
+#. FLICS/06F.IFF frame 164 (4/8)
+msgctxt "movie 06F:164"
+msgid "Make sure you reverse the direction"
+msgstr ""
+
+#. FLICS/06F.IFF frame 186 (5/8)
+msgctxt "movie 06F:186"
+msgid "of the conveyer, or you'll find out first hand "
+msgstr ""
+
+#. FLICS/06F.IFF frame 228 (6/8)
+msgctxt "movie 06F:228"
+msgid "the toxic effects of Di-Cor."
+msgstr ""
+
+#. FLICS/06F.IFF frame 263 (7/8)
+msgctxt "movie 06F:263"
+msgid "Hang tough, baby, you're almost there. "
+msgstr ""
+
+#. FLICS/06F.IFF frame 301 (8/8)
+msgctxt "movie 06F:301"
+msgid "Torch out."
+msgstr ""
+
+#. FLICS/06G.IFF frame 73 (1/3)
+msgctxt "movie 06G:73"
+msgid "If you take out that grate on the floor,"
+msgstr ""
+
+#. FLICS/06G.IFF frame 101 (2/3)
+msgctxt "movie 06G:101"
+msgid "you can drop down to the lower mining level."
+msgstr ""
+
+#. FLICS/06G.IFF frame 138 (3/3)
+msgctxt "movie 06G:138"
+msgid "Torch out."
+msgstr ""
+
+#. FLICS/06H.IFF frame 71 (1/11)
+msgctxt "movie 06H:71"
+msgid "Hey, you made it!"
+msgstr ""
+
+#. FLICS/06H.IFF frame 101 (2/11)
+msgctxt "movie 06H:101"
+msgid "Now, place the FusionPac on the conveyer"
+msgstr ""
+
+#. FLICS/06H.IFF frame 148 (3/11)
+msgctxt "movie 06H:148"
+msgid "and let it fall into the ore separator."
+msgstr ""
+
+#. FLICS/06H.IFF frame 188 (4/11)
+msgctxt "movie 06H:188"
+msgid "Just mind you don't go in there with it. "
+msgstr ""
+
+#. FLICS/06H.IFF frame 230 (5/11)
+msgctxt "movie 06H:230"
+msgid "If you think that ore is nasty, just try the pure stuff."
+msgstr ""
+
+#. FLICS/06H.IFF frame 282 (6/11)
+msgctxt "movie 06H:282"
+msgid "With the FusionPac in the hopper,"
+msgstr ""
+
+#. FLICS/06H.IFF frame 311 (7/11)
+msgctxt "movie 06H:311"
+msgid "start heading north and don't look back. "
+msgstr ""
+
+#. FLICS/06H.IFF frame 352 (8/11)
+msgctxt "movie 06H:352"
+msgid "You'll have two minutes to make it to the"
+msgstr ""
+
+#. FLICS/06H.IFF frame 375 (9/11)
+msgctxt "movie 06H:375"
+msgid "Tubeway station before the whole area will be slag."
+msgstr ""
+
+#. FLICS/06H.IFF frame 444 (10/11)
+msgctxt "movie 06H:444"
+msgid "You hang tough, buddy."
+msgstr ""
+
+#. FLICS/06H.IFF frame 466 (11/11)
+msgctxt "movie 06H:466"
+msgid "I'm Torch and I'm out."
+msgstr ""
+
+#. FLICS/06I.IFF frame 359 (1/9)
+msgctxt "movie 06I:359"
+msgid "The LMC has just released the following statement."
+msgstr ""
+
+#. FLICS/06I.IFF frame 406 (2/9)
+msgctxt "movie 06I:406"
+msgid "A small group of terrorists was able to "
+msgstr ""
+
+#. FLICS/06I.IFF frame 437 (3/9)
+msgctxt "movie 06I:437"
+msgid "damage one of the LMC's Di-Cor separators."
+msgstr ""
+
+#. FLICS/06I.IFF frame 484 (4/9)
+msgctxt "movie 06I:484"
+msgid "LMC Director Judith Leach claims that the damage "
+msgstr ""
+
+#. FLICS/06I.IFF frame 522 (5/9)
+msgctxt "movie 06I:522"
+msgid "is minimal, but acknowledges that certain areas "
+msgstr ""
+
+#. FLICS/06I.IFF frame 567 (6/9)
+msgctxt "movie 06I:567"
+msgid "may experience an energy shortage. "
+msgstr ""
+
+#. FLICS/06I.IFF frame 609 (7/9)
+msgctxt "movie 06I:609"
+msgid "This latest attack continues a Resistance tradition"
+msgstr ""
+
+#. FLICS/06I.IFF frame 652 (8/9)
+msgctxt "movie 06I:652"
+msgid "of imparting grief and hardship on the "
+msgstr ""
+
+#. FLICS/06I.IFF frame 689 (9/9)
+msgctxt "movie 06I:689"
+msgid "general populace in order to express their radical views."
+msgstr ""
+
+#. FLICS/06J.IFF frame 361 (1/6)
+msgctxt "movie 06J:361"
+msgid "This just in from the Lunar Mining Cartel. "
+msgstr ""
+
+#. FLICS/06J.IFF frame 402 (2/6)
+msgctxt "movie 06J:402"
+msgid "The production of Di-Coreallium is back on schedule and"
+msgstr ""
+
+#. FLICS/06J.IFF frame 445 (3/6)
+msgctxt "movie 06J:445"
+msgid "will provide Earth with clean and safe energy for decades to come."
+msgstr ""
+
+#. FLICS/06J.IFF frame 505 (4/6)
+msgctxt "movie 06J:505"
+msgid "In a brief statement, President Gauthier complimented Chairman "
+msgstr ""
+
+#. FLICS/06J.IFF frame 557 (5/6)
+msgctxt "movie 06J:557"
+msgid "Nathaniel Draygan for his ability to get the production schedule back"
+msgstr ""
+
+#. FLICS/06J.IFF frame 611 (6/6)
+msgctxt "movie 06J:611"
+msgid " on line in such a short time. Way to go, Mr. Chairman!"
+msgstr ""

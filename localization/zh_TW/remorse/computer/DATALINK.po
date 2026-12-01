@@ -1,0 +1,205 @@
+# Crusader: No Remorse — zh_TW (computer/DATALINK.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. DATALINK (04D4:0022)
+msgctxt "datalink"
+msgid "MISSION OBJECTIVES:^*"
+msgstr ""
+
+#. DATALINK (04D4:00C3)
+msgctxt "datalink"
+msgid "^)Gain keycard from rebel informant."
+msgstr ""
+
+#. DATALINK (04D4:0100)
+msgctxt "datalink"
+msgid "^)Locate Thermal Coupler on level four and destroy objective with BlastPac."
+msgstr ""
+
+#. DATALINK (04D4:016E)
+msgctxt "datalink"
+msgid "^)Locate telepad on fourth level and return to rebel base."
+msgstr ""
+
+#. DATALINK (04D4:01ED)
+msgctxt "datalink"
+msgid "^)PFC. Andrews to confirm coordinates before teleportation into prison area."
+msgstr ""
+
+#. DATALINK (04D4:0258)
+msgctxt "datalink"
+msgid "^)Locate and free rebel soldiers. ^Prisoners rumored to be held for experimentation in Dr. Hoffman's lab."
+msgstr ""
+
+#. DATALINK (04D4:02F4)
+msgctxt "datalink"
+msgid "^)Locate telepad on prison level and return to rebel base."
+msgstr ""
+
+#. DATALINK (04D4:03A3)
+msgctxt "datalink"
+msgid "^)PFC. Cardova to confirm coordinates before teleportation into industrial complex."
+msgstr ""
+
+#. DATALINK (04D4:040F)
+msgctxt "datalink"
+msgid "^)Locate PHIR computer and download latest prototypes' plans."
+msgstr ""
+
+#. DATALINK (04D4:046F)
+msgctxt "datalink"
+msgid "^)Locate telepad on level 1 and return to rebel base."
+msgstr ""
+
+#. DATALINK (04D4:0518)
+msgctxt "datalink"
+msgid "^)PFC. Andrews to bring down defense screens before objective can be reached."
+msgstr ""
+
+#. DATALINK (04D4:057E)
+msgctxt "datalink"
+msgid "^)Locate SORC computer on level 3 and destroy it with a BlastPac."
+msgstr ""
+
+#. DATALINK (04D4:05E2)
+msgctxt "datalink"
+msgid "^)Locate telepad on level 4 and return to rebel base."
+msgstr ""
+
+#. DATALINK (04D4:06C9)
+msgctxt "datalink"
+msgid "^)Locate MELF computer in Science Wing, level 5 and download Cypher chip plans."
+msgstr ""
+
+#. DATALINK (04D4:073B)
+msgctxt "datalink"
+msgid "^)Locate telepad in Science Wing, level 4 and return to rebel base."
+msgstr ""
+
+#. DATALINK (04D4:07F2)
+msgctxt "datalink"
+msgid "^)Sgt. Brooks to confirm teleportation coordinates into government complex."
+msgstr ""
+
+#. DATALINK (04D4:0859)
+msgctxt "datalink"
+msgid "^)Locate office of Senator Everett Snell on level 2.Transport the senator back to Central for questioning."
+msgstr ""
+
+#. DATALINK (04D4:08EE)
+msgctxt "datalink"
+msgid "^)Return to rebel base."
+msgstr ""
+
+#. DATALINK (04D4:097C)
+msgctxt "datalink"
+msgid "^)Locate EEOD nerve gas containment unit on level 7.Destroy objective with FusionPac."
+msgstr ""
+
+#. DATALINK (04D4:09F1)
+msgctxt "datalink"
+msgid "^)Locate teleporter on level 7 and return to rebel base."
+msgstr ""
+
+#. DATALINK (04D4:0A9D)
+msgctxt "datalink"
+msgid "^)Liberate Professor Willmar from WEC prison."
+msgstr ""
+
+#. DATALINK (04D4:0ADB)
+msgctxt "datalink"
+msgid "^)Locate teleporter on level 3 and return to rebel base."
+msgstr ""
+
+#. DATALINK (04D4:0B87)
+msgctxt "datalink"
+msgid "^)Infiltrate governement complex and spy on congressional meeting."
+msgstr ""
+
+#. DATALINK (04D4:0BE1)
+msgctxt "datalink"
+msgid "^)Return to your original telepad for extraction back to rebel base."
+msgstr ""
+
+#. DATALINK (04D4:0C9A)
+msgctxt "datalink"
+msgid "^)Locate plans for new experimental weapon in Dr. Hoffman's lab."
+msgstr ""
+
+#. DATALINK (04D4:0CF5)
+msgctxt "datalink"
+msgid "^)Destroy as many of the experimental Silencer prototypes as possible.^Locate telepad on level 3 to return to rebel base."
+msgstr ""
+
+#. DATALINK (04D4:0DEC)
+msgctxt "datalink"
+msgid "^)PFC. Cardova to bring down teleport defense screens."
+msgstr ""
+
+#. DATALINK (04D4:0E3B)
+msgctxt "datalink"
+msgid "^)Locate OPTS computer and download plans to the Vigilance Platform."
+msgstr ""
+
+#. DATALINK (04D4:0E97)
+msgctxt "datalink"
+msgid "^)Locate teleporter on level 4 and return to rebel base."
+msgstr ""
+
+#. DATALINK (04D4:0F45)
+msgctxt "datalink"
+msgid "^)Locate OPC computer and upload new targeting coordinates. "
+msgstr ""
+
+#. DATALINK (04D4:1046)
+msgctxt "datalink"
+msgid "^)Rescue Col. Ely from WEC prison."
+msgstr ""
+
+#. DATALINK (04D4:1079)
+msgctxt "datalink"
+msgid "^)Locate teleporter and return to rebel base."
+msgstr ""
+
+#. DATALINK (04D4:1110)
+msgctxt "datalink"
+msgid "^)Locate shuttle to Vigilance Platform."
+msgstr ""
+
+#. DATALINK (04D4:1110)
+msgctxt "datalink"
+msgid "^)Await troop transfer."
+msgstr ""
+
+#. DATALINK (04D4:1110)
+msgctxt "datalink"
+msgid "^)Lead hit squad to Vigilance Platform."
+msgstr ""
+
+#. DATALINK (04D4:1186)
+msgctxt "datalink"
+msgid "^)Take shuttle to Vigilance Platform."
+msgstr ""
+
+#. DATALINK (04D4:1221)
+msgctxt "datalink"
+msgid "^)Locate and deactivate SATARG system, then destroy weapon control system."
+msgstr ""
+
+#. DATALINK (04D4:12C2)
+msgctxt "datalink"
+msgid "^)Locate and destroy Lithium Power Core with BlastPac."
+msgstr ""
+
+#. DATALINK (04D4:1310)
+msgctxt "datalink"
+msgid "^)Locate escape pod on level 10 and escape Vigilance Platform."
+msgstr ""

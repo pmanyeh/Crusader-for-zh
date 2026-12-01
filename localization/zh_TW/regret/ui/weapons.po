@@ -1,0 +1,265 @@
+# Crusader: No Regret — zh_TW (ui/weapons.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Regret zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. regretweapons.ini [BA-40]
+msgctxt "weapon"
+msgid "BA-40"
+msgstr ""
+
+#. regretweapons.ini [BA-41]
+msgctxt "weapon"
+msgid "BA-41"
+msgstr ""
+
+#. regretweapons.ini [PA-21]
+msgctxt "weapon"
+msgid "PA-21"
+msgstr ""
+
+#. regretweapons.ini [EM-4]
+msgctxt "weapon"
+msgid "EM-4"
+msgstr ""
+
+#. regretweapons.ini [SG-A1]
+msgctxt "weapon"
+msgid "SG-A1"
+msgstr ""
+
+#. regretweapons.ini [RP-22]
+msgctxt "weapon"
+msgid "RP-22"
+msgstr ""
+
+#. regretweapons.ini [RP-32]
+msgctxt "weapon"
+msgid "RP-32"
+msgstr ""
+
+#. regretweapons.ini [AR-7]
+msgctxt "weapon"
+msgid "AR-7"
+msgstr ""
+
+#. regretweapons.ini [GL-303]
+msgctxt "weapon"
+msgid "GL-303"
+msgstr ""
+
+#. regretweapons.ini [PA-31]
+msgctxt "weapon"
+msgid "PA-31"
+msgstr ""
+
+#. regretweapons.ini [PL-1]
+msgctxt "weapon"
+msgid "PL-1"
+msgstr ""
+
+#. regretweapons.ini [AC-88]
+msgctxt "weapon"
+msgid "AC-88"
+msgstr ""
+
+#. regretweapons.ini [UV-9]
+msgctxt "weapon"
+msgid "UV-9"
+msgstr ""
+
+#. regretweapons.ini [BK-16]
+msgctxt "weapon"
+msgid "BK-16"
+msgstr ""
+
+#. regretweapons.ini [LNR-81]
+msgctxt "weapon"
+msgid "LNR-81"
+msgstr ""
+
+#. regretweapons.ini [XP-5]
+msgctxt "weapon"
+msgid "XP-5"
+msgstr ""
+
+#. regretweapons.ini [BA-41 CLIP]
+msgctxt "weapon"
+msgid "BA-41 CLIP"
+msgstr ""
+
+#. regretweapons.ini [SG-A1 CLIP]
+msgctxt "weapon"
+msgid "SG-A1 CLIP"
+msgstr ""
+
+#. regretweapons.ini [RP-22 CLIP]
+msgctxt "weapon"
+msgid "RP-22 CLIP"
+msgstr ""
+
+#. regretweapons.ini [AR-7 CLIP]
+msgctxt "weapon"
+msgid "AR-7 CLIP"
+msgstr ""
+
+#. regretweapons.ini [GL-303 CLIP]
+msgctxt "weapon"
+msgid "GL-303 CLIP"
+msgstr ""
+
+#. regretweapons.ini [BK-16 CLIP]
+msgctxt "weapon"
+msgid "BK-16 CLIP"
+msgstr ""
+
+#. regretweapons.ini [LNR-81 CLIP]
+msgctxt "weapon"
+msgid "LNR-81 CLIP"
+msgstr ""
+
+#. regretweapons.ini [GRENADE]
+msgctxt "weapon"
+msgid "GRENADE"
+msgstr ""
+
+#. regretweapons.ini [CONCUSSION GRENADE]
+msgctxt "weapon"
+msgid "CONCUSSION GRENADE"
+msgstr ""
+
+#. regretweapons.ini [NERVE GAS GRENADE]
+msgctxt "weapon"
+msgid "NERVE GAS GRENADE"
+msgstr ""
+
+#. regretweapons.ini [EMP GRENADE]
+msgctxt "weapon"
+msgid "EMP GRENADE"
+msgstr ""
+
+#. regretweapons.ini [SPIDER BOMB]
+msgctxt "weapon"
+msgid "SPIDER BOMB"
+msgstr ""
+
+#. regretweapons.ini [LAND MINE]
+msgctxt "weapon"
+msgid "LAND MINE"
+msgstr ""
+
+#. regretweapons.ini [BLAST PAC]
+msgctxt "weapon"
+msgid "BLAST PAC"
+msgstr ""
+
+#. regretweapons.ini [FUSION PAC]
+msgctxt "weapon"
+msgid "FUSION PAC"
+msgstr ""
+
+#. regretweapons.ini [MEDICAL KIT]
+msgctxt "weapon"
+msgid "MEDICAL KIT"
+msgstr ""
+
+#. regretweapons.ini [DATA LINK]
+msgctxt "weapon"
+msgid "DATA LINK"
+msgstr ""
+
+#. regretweapons.ini [INHIBITOR]
+msgctxt "weapon"
+msgid "INHIBITOR"
+msgstr ""
+
+#. regretweapons.ini [IONIC GENERATOR]
+msgctxt "weapon"
+msgid "IONIC GENERATOR"
+msgstr ""
+
+#. regretweapons.ini [ENERGY CUBE]
+msgctxt "weapon"
+msgid "ENERGY CUBE"
+msgstr ""
+
+#. regretweapons.ini [PLASMA GENERATOR]
+msgctxt "weapon"
+msgid "PLASMA GENERATOR"
+msgstr ""
+
+#. regretweapons.ini [DET PAC]
+msgctxt "weapon"
+msgid "DET PAC"
+msgstr ""
+
+#. regretweapons.ini [GRAVITON GENERATOR]
+msgctxt "weapon"
+msgid "GRAVITON GENERATOR"
+msgstr ""
+
+#. regretweapons.ini [CHEMICAL BATTERY]
+msgctxt "weapon"
+msgid "CHEMICAL BATTERY"
+msgstr ""
+
+#. regretweapons.ini [FUSION BATTERY]
+msgctxt "weapon"
+msgid "FUSION BATTERY"
+msgstr ""
+
+#. regretweapons.ini [FISSION BATTERY]
+msgctxt "weapon"
+msgid "FISSION BATTERY"
+msgstr ""
+
+#. regretweapons.ini [CREDITS]
+msgctxt "weapon"
+msgid "CREDITS"
+msgstr ""
+
+#. regretweapons.ini [KEYCARD]
+msgctxt "weapon"
+msgid "KEYCARD"
+msgstr ""
+
+#. regretweapons.ini [DISRUPTER]
+msgctxt "weapon"
+msgid "DISRUPTER"
+msgstr ""
+
+#. regretweapons.ini [SPIDER MINE]
+msgctxt "weapon"
+msgid "SPIDER MINE"
+msgstr ""
+
+#. regretweapons.ini [DATA PICK]
+msgctxt "weapon"
+msgid "DATA PICK"
+msgstr ""
+
+#. regretweapons.ini [MINE DET]
+msgctxt "weapon"
+msgid "MINE DET"
+msgstr ""
+
+#. regretweapons.ini [PORTABLE BETTY]
+msgctxt "weapon"
+msgid "PORTABLE BETTY"
+msgstr ""
+
+#. regretweapons.ini [RADIATION SHIELD]
+msgctxt "weapon"
+msgid "RADIATION SHIELD"
+msgstr ""
+
+#. regretweapons.ini [VIR IMAGER]
+msgctxt "weapon"
+msgid "VIR IMAGER"
+msgstr ""

@@ -1,0 +1,230 @@
+# Crusader: No Remorse — zh_TW (flics/m14.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/14A.TXT frame 60 (1/15)
+msgctxt "movie 14A:60"
+msgid "Central confirmed that the Vigilance Platform is now "
+msgstr ""
+
+#. FLICS/14A.TXT frame 120 (2/15)
+msgctxt "movie 14A:120"
+msgid "totally independent and fully operational.  "
+msgstr ""
+
+#. FLICS/14A.TXT frame 180 (3/15)
+msgctxt "movie 14A:180"
+msgid "Draygan has informed all cities that they have 24 hours"
+msgstr ""
+
+#. FLICS/14A.TXT frame 240 (4/15)
+msgctxt "movie 14A:240"
+msgid " in which to comply with Consortium strictures, "
+msgstr ""
+
+#. FLICS/14A.TXT frame 300 (5/15)
+msgctxt "movie 14A:300"
+msgid "or face total annihilation.  If we do not act now,"
+msgstr ""
+
+#. FLICS/14A.TXT frame 360 (6/15)
+msgctxt "movie 14A:360"
+msgid "the Resistance is doomed."
+msgstr ""
+
+#. FLICS/14A.TXT frame 420 (7/15)
+msgctxt "movie 14A:420"
+msgid "All attempts to contact your unit directly have failed."
+msgstr ""
+
+#. FLICS/14A.TXT frame 480 (8/15)
+msgctxt "movie 14A:480"
+msgid "I am assuming that this is further work of the saboteur."
+msgstr ""
+
+#. FLICS/14A.TXT frame 540 (9/15)
+msgctxt "movie 14A:540"
+msgid "Our only chance to stop the Consortium's plans "
+msgstr ""
+
+#. FLICS/14A.TXT frame 600 (10/15)
+msgctxt "movie 14A:600"
+msgid "is to attack the Platform directly."
+msgstr ""
+
+#. FLICS/14A.TXT frame 660 (11/15)
+msgctxt "movie 14A:660"
+msgid "You are to teleport to the Hawking Space Center."
+msgstr ""
+
+#. FLICS/14A.TXT frame 720 (12/15)
+msgctxt "movie 14A:720"
+msgid "The final shuttle is to depart in less than two hours."
+msgstr ""
+
+#. FLICS/14A.TXT frame 780 (13/15)
+msgctxt "movie 14A:780"
+msgid "Once you have secured the shuttle, we will transport "
+msgstr ""
+
+#. FLICS/14A.TXT frame 840 (14/15)
+msgctxt "movie 14A:840"
+msgid "soldiers to your location. You will be their leader"
+msgstr ""
+
+#. FLICS/14A.TXT frame 900 (15/15)
+msgctxt "movie 14A:900"
+msgid "during the assault.  Maxis, out."
+msgstr ""
+
+#. FLICS/14B.TXT frame 30 (1/13)
+msgctxt "movie 14B:30"
+msgid "The spy had to get out a signal with Wizard's gear."
+msgstr ""
+
+#. FLICS/14B.TXT frame 90 (2/13)
+msgctxt "movie 14B:90"
+msgid "Staked out his station. Caught Vargas trying to contact"
+msgstr ""
+
+#. FLICS/14B.TXT frame 150 (3/13)
+msgctxt "movie 14B:150"
+msgid "her Consortium pals and she tried to make a break for it.  "
+msgstr ""
+
+#. FLICS/14B.TXT frame 210 (4/13)
+msgctxt "movie 14B:210"
+msgid "She slammed me into that transporter beam.  "
+msgstr ""
+
+#. FLICS/14B.TXT frame 270 (5/13)
+msgctxt "movie 14B:270"
+msgid "I'm coming to in their lock-up. The place is crawling "
+msgstr ""
+
+#. FLICS/14B.TXT frame 330 (6/13)
+msgctxt "movie 14B:330"
+msgid "with Troopers. There`s no way out!"
+msgstr ""
+
+#. FLICS/14B.TXT frame 390 (7/13)
+msgctxt "movie 14B:390"
+msgid "But I should have been here!"
+msgstr ""
+
+#. FLICS/14B.TXT frame 450 (8/13)
+msgctxt "movie 14B:450"
+msgid "These people were my, my friends,..."
+msgstr ""
+
+#. FLICS/14B.TXT frame 510 (9/13)
+msgctxt "movie 14B:510"
+msgid "...my family.  "
+msgstr ""
+
+#. FLICS/14B.TXT frame 570 (10/13)
+msgctxt "movie 14B:570"
+msgid "See, they were all I had left after the Consortium"
+msgstr ""
+
+#. FLICS/14B.TXT frame 630 (11/13)
+msgctxt "movie 14B:630"
+msgid "made Petra a paperweight. "
+msgstr ""
+
+#. FLICS/14B.TXT frame 690 (12/13)
+msgctxt "movie 14B:690"
+msgid "I'd figured it out quicker!  "
+msgstr ""
+
+#. FLICS/14B.TXT frame 750 (13/13)
+msgctxt "movie 14B:750"
+msgid "I should have been with my people..."
+msgstr ""
+
+#. FLICS/14D.TXT frame 50 (1/8)
+msgctxt "movie 14D:50"
+msgid "Captain, the Consortium has shut down the power grid"
+msgstr ""
+
+#. FLICS/14D.TXT frame 110 (2/8)
+msgctxt "movie 14D:110"
+msgid "in your area. We cannot complete the troop transfer, "
+msgstr ""
+
+#. FLICS/14D.TXT frame 170 (3/8)
+msgctxt "movie 14D:170"
+msgid "nor can we extract you. Worse, that entire Sector has "
+msgstr ""
+
+#. FLICS/14D.TXT frame 230 (4/8)
+msgctxt "movie 14D:230"
+msgid "also been taken off-line. Your only avenue of escape is "
+msgstr ""
+
+#. FLICS/14D.TXT frame 290 (5/8)
+msgctxt "movie 14D:290"
+msgid "in the shuttle. There's no turning back. "
+msgstr ""
+
+#. FLICS/14D.TXT frame 350 (6/8)
+msgctxt "movie 14D:350"
+msgid "Central will feed mission objectives to your DataLink."
+msgstr ""
+
+#. FLICS/14D.TXT frame 410 (7/8)
+msgctxt "movie 14D:410"
+msgid "Take out the Vigilance Platform, Captain; "
+msgstr ""
+
+#. FLICS/14D.TXT frame 470 (8/8)
+msgctxt "movie 14D:470"
+msgid "you're the only chance we have.  Maxis, out."
+msgstr ""
+
+#. FLICS/14E.TXT frame 50 (1/8)
+msgctxt "movie 14E:50"
+msgid "I've patched this unit to get a ComLink, Captain."
+msgstr ""
+
+#. FLICS/14E.TXT frame 110 (2/8)
+msgctxt "movie 14E:110"
+msgid "Wizard hit Vargas with a tracker before she shot him."
+msgstr ""
+
+#. FLICS/14E.TXT frame 170 (3/8)
+msgctxt "movie 14E:170"
+msgid "Central confirms the tracker's location.  "
+msgstr ""
+
+#. FLICS/14E.TXT frame 230 (4/8)
+msgctxt "movie 14E:230"
+msgid "It looks like she caught a shuttle out. Now she's...  "
+msgstr ""
+
+#. FLICS/14E.TXT frame 290 (5/8)
+msgctxt "movie 14E:290"
+msgid "...on the Vigilance Platform.  "
+msgstr ""
+
+#. FLICS/14E.TXT frame 350 (6/8)
+msgctxt "movie 14E:350"
+msgid "When you see her, put a bullet between her eyes for me."
+msgstr ""
+
+#. FLICS/14E.TXT frame 410 (7/8)
+msgctxt "movie 14E:410"
+msgid "And, eh.. by the way... "
+msgstr ""
+
+#. FLICS/14E.TXT frame 470 (8/8)
+msgctxt "movie 14E:470"
+msgid "Thanks.  Brooks, out."
+msgstr ""

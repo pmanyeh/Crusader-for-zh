@@ -1,0 +1,445 @@
+# Crusader: No Regret — zh_TW (flics/m01.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Regret zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/01A.IFF frame 36 (1/14)
+msgctxt "movie 01A:36"
+msgid "I sure hope you're the Silencer that took out"
+msgstr ""
+
+#. FLICS/01A.IFF frame 61 (2/14)
+msgctxt "movie 01A:61"
+msgid "the Vigilance Platform for the Resistance,"
+msgstr ""
+
+#. FLICS/01A.IFF frame 99 (3/14)
+msgctxt "movie 01A:99"
+msgid "otherwise one of us is gonna have a really bad day."
+msgstr ""
+
+#. FLICS/01A.IFF frame 157 (4/14)
+msgctxt "movie 01A:157"
+msgid "Attention! All personnel, Code 4!"
+msgstr ""
+
+#. FLICS/01A.IFF frame 217 (5/14)
+msgctxt "movie 01A:217"
+msgid "Intruder on level 1. "
+msgstr ""
+
+#. FLICS/01A.IFF frame 248 (6/14)
+msgctxt "movie 01A:248"
+msgid "Repeat: Intruder on level 1!"
+msgstr ""
+
+#. FLICS/01A.IFF frame 274 (7/14)
+msgctxt "movie 01A:274"
+msgid "Name's Denning."
+msgstr ""
+
+#. FLICS/01A.IFF frame 296 (8/14)
+msgctxt "movie 01A:296"
+msgid "You've been picked up by an LMC freighter, my friend."
+msgstr ""
+
+#. FLICS/01A.IFF frame 356 (9/14)
+msgctxt "movie 01A:356"
+msgid "We're headed back to the Moon where"
+msgstr ""
+
+#. FLICS/01A.IFF frame 373 (10/14)
+msgctxt "movie 01A:373"
+msgid "the Consortium maintains a mining base."
+msgstr ""
+
+#. FLICS/01A.IFF frame 413 (11/14)
+msgctxt "movie 01A:413"
+msgid "But don't worry, I have some associates who'll help you."
+msgstr ""
+
+#. FLICS/01A.IFF frame 465 (12/14)
+msgctxt "movie 01A:465"
+msgid "Get to level 3. I'll contact you there."
+msgstr ""
+
+#. FLICS/01A.IFF frame 506 (13/14)
+msgctxt "movie 01A:506"
+msgid "Attention! All personnel. Code 4! Intruder on level 1."
+msgstr ""
+
+#. FLICS/01A.IFF frame 595 (14/14)
+msgctxt "movie 01A:595"
+msgid "What are you waiting for? Go, go, go!"
+msgstr ""
+
+#. FLICS/01B.IFF frame 93 (1/8)
+msgctxt "movie 01B:93"
+msgid "You there, Silencer? "
+msgstr ""
+
+#. FLICS/01B.IFF frame 129 (2/8)
+msgctxt "movie 01B:129"
+msgid "I found a way off of the freighter. "
+msgstr ""
+
+#. FLICS/01B.IFF frame 165 (3/8)
+msgctxt "movie 01B:165"
+msgid "Take out the Plasma Turbine "
+msgstr ""
+
+#. FLICS/01B.IFF frame 188 (4/8)
+msgctxt "movie 01B:188"
+msgid "that's propelling this piece of garbage. "
+msgstr ""
+
+#. FLICS/01B.IFF frame 233 (5/8)
+msgctxt "movie 01B:233"
+msgid "That'll start a reaction that'll blow the ship to pieces."
+msgstr ""
+
+#. FLICS/01B.IFF frame 336 (6/8)
+msgctxt "movie 01B:336"
+msgid "But hurry, we're getting closer to the moon"
+msgstr ""
+
+#. FLICS/01B.IFF frame 372 (7/8)
+msgctxt "movie 01B:372"
+msgid "and we have to teleport off of this heap of trouble. "
+msgstr ""
+
+#. FLICS/01B.IFF frame 417 (8/8)
+msgctxt "movie 01B:417"
+msgid "Denning out!"
+msgstr ""
+
+#. FLICS/01C.IFF frame 76 (1/7)
+msgctxt "movie 01C:76"
+msgid "Hey, Silencer!"
+msgstr ""
+
+#. FLICS/01C.IFF frame 93 (2/7)
+msgctxt "movie 01C:93"
+msgid "There is a group of Mechs coming your way."
+msgstr ""
+
+#. FLICS/01C.IFF frame 133 (3/7)
+msgctxt "movie 01C:133"
+msgid "Check the footlocker to your west. "
+msgstr ""
+
+#. FLICS/01C.IFF frame 170 (4/7)
+msgctxt "movie 01C:170"
+msgid "I stashed a grenade launcher there for  "
+msgstr ""
+
+#. FLICS/01C.IFF frame 209 (5/7)
+msgctxt "movie 01C:209"
+msgid "special occasions."
+msgstr ""
+
+#. FLICS/01C.IFF frame 239 (6/7)
+msgctxt "movie 01C:239"
+msgid "Take these bastards out. "
+msgstr ""
+
+#. FLICS/01C.IFF frame 266 (7/7)
+msgctxt "movie 01C:266"
+msgid "I'll contact you later."
+msgstr ""
+
+#. FLICS/01D.IFF frame 78 (1/8)
+msgctxt "movie 01D:78"
+msgid "I hid a blue keycard in a panel "
+msgstr ""
+
+#. FLICS/01D.IFF frame 107 (2/8)
+msgctxt "movie 01D:107"
+msgid "on the north wall of the next room."
+msgstr ""
+
+#. FLICS/01D.IFF frame 137 (3/8)
+msgctxt "movie 01D:137"
+msgid "It allows access to the upper deck. "
+msgstr ""
+
+#. FLICS/01D.IFF frame 173 (4/8)
+msgctxt "movie 01D:173"
+msgid "That's the only way to the Plasma Turbine. "
+msgstr ""
+
+#. FLICS/01D.IFF frame 232 (5/8)
+msgctxt "movie 01D:232"
+msgid "Watch out though, you gonna encounter "
+msgstr ""
+
+#. FLICS/01D.IFF frame 252 (6/8)
+msgctxt "movie 01D:252"
+msgid "a lot of resistance on that level. "
+msgstr ""
+
+#. FLICS/01D.IFF frame 290 (7/8)
+msgctxt "movie 01D:290"
+msgid "Good luck, Silencer!"
+msgstr ""
+
+#. FLICS/01D.IFF frame 373 (8/8)
+msgctxt "movie 01D:373"
+msgid "Denning out!"
+msgstr ""
+
+#. FLICS/01E.IFF frame 67 (1/5)
+msgctxt "movie 01E:67"
+msgid "Whoa! Hold on, killer!"
+msgstr ""
+
+#. FLICS/01E.IFF frame 96 (2/5)
+msgctxt "movie 01E:96"
+msgid "If you've got an Infrared Imager, use it now."
+msgstr ""
+
+#. FLICS/01E.IFF frame 134 (3/5)
+msgctxt "movie 01E:134"
+msgid "There're sensors ahead that'll trigger"
+msgstr ""
+
+#. FLICS/01E.IFF frame 159 (4/5)
+msgctxt "movie 01E:159"
+msgid "50,000 volt welcome mats if you don't watch out. "
+msgstr ""
+
+#. FLICS/01E.IFF frame 211 (5/5)
+msgctxt "movie 01E:211"
+msgid "Denning out."
+msgstr ""
+
+#. FLICS/01F.IFF frame 77 (1/7)
+msgctxt "movie 01F:77"
+msgid "Hey, you should've listened to me in the first place! "
+msgstr ""
+
+#. FLICS/01F.IFF frame 141 (2/7)
+msgctxt "movie 01F:141"
+msgid "Well, now the only way to get out of this mess "
+msgstr ""
+
+#. FLICS/01F.IFF frame 169 (3/7)
+msgctxt "movie 01F:169"
+msgid "is to take out the three generators in the corner."
+msgstr ""
+
+#. FLICS/01F.IFF frame 212 (4/7)
+msgctxt "movie 01F:212"
+msgid "They're the power supply for the floortiles. "
+msgstr ""
+
+#. FLICS/01F.IFF frame 330 (5/7)
+msgctxt "movie 01F:330"
+msgid "Next time why don't you try answering"
+msgstr ""
+
+#. FLICS/01F.IFF frame 356 (6/7)
+msgctxt "movie 01F:356"
+msgid "your Datalink when it beeps?"
+msgstr ""
+
+#. FLICS/01F.IFF frame 393 (7/7)
+msgctxt "movie 01F:393"
+msgid "Denning out!"
+msgstr ""
+
+#. FLICS/01G.IFF frame 75 (1/9)
+msgctxt "movie 01G:75"
+msgid "Trouble with those blast doors, hah?"
+msgstr ""
+
+#. FLICS/01G.IFF frame 147 (2/9)
+msgctxt "movie 01G:147"
+msgid "They've sealed off all vital areas due to the alarm."
+msgstr ""
+
+#. FLICS/01G.IFF frame 200 (3/9)
+msgctxt "movie 01G:200"
+msgid "Hold on, I'm gonna work on the code."
+msgstr ""
+
+#. FLICS/01G.IFF frame 272 (4/9)
+msgctxt "movie 01G:272"
+msgid "I think I got it. Okay. 121!"
+msgstr ""
+
+#. FLICS/01G.IFF frame 324 (5/9)
+msgctxt "movie 01G:324"
+msgid "No! Scratch that! 122."
+msgstr ""
+
+#. FLICS/01G.IFF frame 393 (6/9)
+msgctxt "movie 01G:393"
+msgid "Now get to the Plasma Turbine and make it go boom!"
+msgstr ""
+
+#. FLICS/01G.IFF frame 455 (7/9)
+msgctxt "movie 01G:455"
+msgid "You'd better make it quick! "
+msgstr ""
+
+#. FLICS/01G.IFF frame 478 (8/9)
+msgctxt "movie 01G:478"
+msgid "We're closing in on the moon. "
+msgstr ""
+
+#. FLICS/01G.IFF frame 497 (9/9)
+msgctxt "movie 01G:497"
+msgid "Denning out. "
+msgstr ""
+
+#. FLICS/01H.IFF frame 77 (1/11)
+msgctxt "movie 01H:77"
+msgid "Yeehaw! Man, you made it! "
+msgstr ""
+
+#. FLICS/01H.IFF frame 187 (2/11)
+msgctxt "movie 01H:187"
+msgid "Now you better get outta there fast "
+msgstr ""
+
+#. FLICS/01H.IFF frame 209 (3/11)
+msgctxt "movie 01H:209"
+msgid "because the freighter's gonna blow. "
+msgstr ""
+
+#. FLICS/01H.IFF frame 236 (4/11)
+msgctxt "movie 01H:236"
+msgid "We're in teleport range of the LMC base. "
+msgstr ""
+
+#. FLICS/01H.IFF frame 275 (5/11)
+msgctxt "movie 01H:275"
+msgid "There's a telepad a couple of sectors ahead of you. "
+msgstr ""
+
+#. FLICS/01H.IFF frame 309 (6/11)
+msgctxt "movie 01H:309"
+msgid "I've set the coordinates to put you down in the mines."
+msgstr ""
+
+#. FLICS/01H.IFF frame 353 (7/11)
+msgctxt "movie 01H:353"
+msgid "A friend of mine will contact you when you get there."
+msgstr ""
+
+#. FLICS/01H.IFF frame 394 (8/11)
+msgctxt "movie 01H:394"
+msgid "He'll guide you through the underground. "
+msgstr ""
+
+#. FLICS/01H.IFF frame 432 (9/11)
+msgctxt "movie 01H:432"
+msgid "Good job, Silencer. "
+msgstr ""
+
+#. FLICS/01H.IFF frame 459 (10/11)
+msgctxt "movie 01H:459"
+msgid "Hope to see you around."
+msgstr ""
+
+#. FLICS/01H.IFF frame 486 (11/11)
+msgctxt "movie 01H:486"
+msgid "Denning out."
+msgstr ""
+
+#. FLICS/01I.IFF frame 156 (1/18)
+msgctxt "movie 01I:156"
+msgid "It seems unlikely, that anyone working alone could have caused this."
+msgstr ""
+
+#. FLICS/01I.IFF frame 206 (2/18)
+msgctxt "movie 01I:206"
+msgid "But apparently, he was able to breach the freighter's security"
+msgstr ""
+
+#. FLICS/01I.IFF frame 243 (3/18)
+msgctxt "movie 01I:243"
+msgid "and destroy the Plasma Turbine."
+msgstr ""
+
+#. FLICS/01I.IFF frame 267 (4/18)
+msgctxt "movie 01I:267"
+msgid "I don't understand it either, Director, but that's what"
+msgstr ""
+
+#. FLICS/01I.IFF frame 311 (5/18)
+msgctxt "movie 01I:311"
+msgid "the freighter's last transmission said."
+msgstr ""
+
+#. FLICS/01I.IFF frame 369 (6/18)
+msgctxt "movie 01I:369"
+msgid "I'll expect a detailed report later. "
+msgstr ""
+
+#. FLICS/01I.IFF frame 488 (7/18)
+msgctxt "movie 01I:488"
+msgid "Chairman Draygan. This is an unexpected pleasure."
+msgstr ""
+
+#. FLICS/01I.IFF frame 561 (8/18)
+msgctxt "movie 01I:561"
+msgid "I'm not here for pleasure, Director Leach. "
+msgstr ""
+
+#. FLICS/01I.IFF frame 606 (9/18)
+msgctxt "movie 01I:606"
+msgid "I was ordered here by the President to inspect"
+msgstr ""
+
+#. FLICS/01I.IFF frame 642 (10/18)
+msgctxt "movie 01I:642"
+msgid "the Di-Cor mining operations."
+msgstr ""
+
+#. FLICS/01I.IFF frame 693 (11/18)
+msgctxt "movie 01I:693"
+msgid "But shortly after my arrival, I am forced to witness"
+msgstr ""
+
+#. FLICS/01I.IFF frame 751 (12/18)
+msgctxt "movie 01I:751"
+msgid "an extremely valuable Di-Cor freighter"
+msgstr ""
+
+#. FLICS/01I.IFF frame 798 (13/18)
+msgctxt "movie 01I:798"
+msgid "exploding over the surface of the moon. "
+msgstr ""
+
+#. FLICS/01I.IFF frame 843 (14/18)
+msgctxt "movie 01I:843"
+msgid "It seems that one of my freighters picked up a lifepod"
+msgstr ""
+
+#. FLICS/01I.IFF frame 883 (15/18)
+msgctxt "movie 01I:883"
+msgid "in the vicinity of the former Vigilance Platform. "
+msgstr ""
+
+#. FLICS/01I.IFF frame 930 (16/18)
+msgctxt "movie 01I:930"
+msgid "According to the messages from the freighter "
+msgstr ""
+
+#. FLICS/01I.IFF frame 968 (17/18)
+msgctxt "movie 01I:968"
+msgid "the ship's destruction was caused by a Silencer."
+msgstr ""
+
+#. FLICS/01I.IFF frame 1043 (18/18)
+msgctxt "movie 01I:1043"
+msgid "A Silencer?"
+msgstr ""

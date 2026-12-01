@@ -1,0 +1,375 @@
+# Crusader: No Remorse — zh_TW (flics/m05.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/05A.TXT frame 20 (1/7)
+msgctxt "movie 05A:20"
+msgid "Welcome back, Captain. I thought we'd lost you on that one."
+msgstr ""
+
+#. FLICS/05A.TXT frame 80 (2/7)
+msgctxt "movie 05A:80"
+msgid "I'm glad to see that we didn't. Thanks to you, the WEC "
+msgstr ""
+
+#. FLICS/05A.TXT frame 140 (3/7)
+msgctxt "movie 05A:140"
+msgid "monitoring station should stay inoperative for several weeks."
+msgstr ""
+
+#. FLICS/05A.TXT frame 200 (4/7)
+msgctxt "movie 05A:200"
+msgid "Plenty of time for us to get food into the people of Geneva,"
+msgstr ""
+
+#. FLICS/05A.TXT frame 260 (5/7)
+msgctxt "movie 05A:260"
+msgid "and other Resistance cities like it worldwide. Good job."
+msgstr ""
+
+#. FLICS/05A.TXT frame 350 (6/7)
+msgctxt "movie 05A:350"
+msgid "I know there was nothing you could have done to save Andrews, "
+msgstr ""
+
+#. FLICS/05A.TXT frame 410 (7/7)
+msgctxt "movie 05A:410"
+msgid "Captain, but the others... They may be less understanding."
+msgstr ""
+
+#. FLICS/05B.TXT frame 0 (1/8)
+msgctxt "movie 05B:0"
+msgid "So you couldn't take the heat, could you, Captain?"
+msgstr ""
+
+#. FLICS/05B.TXT frame 60 (2/8)
+msgctxt "movie 05B:60"
+msgid "You decided to pull out before the mission was complete!"
+msgstr ""
+
+#. FLICS/05B.TXT frame 120 (3/8)
+msgctxt "movie 05B:120"
+msgid "Because of your lack of resolve, Andrews died in vain!"
+msgstr ""
+
+#. FLICS/05B.TXT frame 180 (4/8)
+msgctxt "movie 05B:180"
+msgid "All of this because you took your tail between your legs!"
+msgstr ""
+
+#. FLICS/05B.TXT frame 240 (5/8)
+msgctxt "movie 05B:240"
+msgid "Let me make sure you understand me this time, soldier."
+msgstr ""
+
+#. FLICS/05B.TXT frame 300 (6/8)
+msgctxt "movie 05B:300"
+msgid "If you disobey one of my orders again, I'll make sure,"
+msgstr ""
+
+#. FLICS/05B.TXT frame 360 (7/8)
+msgctxt "movie 05B:360"
+msgid "I'll make damn sure that you're transferred!  "
+msgstr ""
+
+#. FLICS/05B.TXT frame 420 (8/8)
+msgctxt "movie 05B:420"
+msgid "Do I make myself clear? Now get out of my sight!"
+msgstr ""
+
+#. FLICS/05C.TXT frame 70 (1/9)
+msgctxt "movie 05C:70"
+msgid "You know what I'm always going to remember about Andrews?"
+msgstr ""
+
+#. FLICS/05C.TXT frame 130 (2/9)
+msgctxt "movie 05C:130"
+msgid "Once I took some shrapnel, couldn't walk."
+msgstr ""
+
+#. FLICS/05C.TXT frame 190 (3/9)
+msgctxt "movie 05C:190"
+msgid "I kept tellin' him to leave me, but he wouldn't."
+msgstr ""
+
+#. FLICS/05C.TXT frame 250 (4/9)
+msgctxt "movie 05C:250"
+msgid "You know he dragged me all the way to the jump pad?"
+msgstr ""
+
+#. FLICS/05C.TXT frame 330 (5/9)
+msgctxt "movie 05C:330"
+msgid "Wizard pulled us out two seconds before that place was slag."
+msgstr ""
+
+#. FLICS/05C.TXT frame 450 (6/9)
+msgctxt "movie 05C:450"
+msgid "The Tax Man's heart was in the right place, that's for sure."
+msgstr ""
+
+#. FLICS/05C.TXT frame 570 (7/9)
+msgctxt "movie 05C:570"
+msgid "If I find out that you had anything to do with his death, "
+msgstr ""
+
+#. FLICS/05C.TXT frame 740 (8/9)
+msgctxt "movie 05C:740"
+msgid "I'm gonna hurt you real bad..."
+msgstr ""
+
+#. FLICS/05C.TXT frame 910 (9/9)
+msgctxt "movie 05C:910"
+msgid "That`s a fact."
+msgstr ""
+
+#. FLICS/05D.TXT frame 20 (1/5)
+msgctxt "movie 05D:20"
+msgid "The Resistance can't afford many more allies like you."
+msgstr ""
+
+#. FLICS/05D.TXT frame 80 (2/5)
+msgctxt "movie 05D:80"
+msgid "I'm watching you.  And I'm waiting. "
+msgstr ""
+
+#. FLICS/05D.TXT frame 140 (3/5)
+msgctxt "movie 05D:140"
+msgid "I can be real patient when I have to be."
+msgstr ""
+
+#. FLICS/05D.TXT frame 220 (4/5)
+msgctxt "movie 05D:220"
+msgid "I'll wait extra long just to catch you selling us out."
+msgstr ""
+
+#. FLICS/05D.TXT frame 270 (5/5)
+msgctxt "movie 05D:270"
+msgid "That's a promise..."
+msgstr ""
+
+#. FLICS/05E.TXT frame 30 (1/15)
+msgctxt "movie 05E:30"
+msgid "General Maxis assures me that you're the one for this job."
+msgstr ""
+
+#. FLICS/05E.TXT frame 90 (2/15)
+msgctxt "movie 05E:90"
+msgid "Our recent troubles have prompted us to keep this one secret.  "
+msgstr ""
+
+#. FLICS/05E.TXT frame 150 (3/15)
+msgctxt "movie 05E:150"
+msgid "It's a solo job. Only you will know the true objectives.  "
+msgstr ""
+
+#. FLICS/05E.TXT frame 260 (4/15)
+msgctxt "movie 05E:260"
+msgid "We've learned about a new WEC encryption chip called Cypher."
+msgstr ""
+
+#. FLICS/05E.TXT frame 320 (5/15)
+msgctxt "movie 05E:320"
+msgid "All our attempts, to decipher communiques encoded "
+msgstr ""
+
+#. FLICS/05E.TXT frame 380 (6/15)
+msgctxt "movie 05E:380"
+msgid "by this chip have met with failure."
+msgstr ""
+
+#. FLICS/05E.TXT frame 430 (7/15)
+msgctxt "movie 05E:430"
+msgid "However, Intelligence has located the scientific institute"
+msgstr ""
+
+#. FLICS/05E.TXT frame 490 (8/15)
+msgctxt "movie 05E:490"
+msgid "where the WEC manufacture these chips."
+msgstr ""
+
+#. FLICS/05E.TXT frame 550 (9/15)
+msgctxt "movie 05E:550"
+msgid "An operative will give you an access card to gain entry."
+msgstr ""
+
+#. FLICS/05E.TXT frame 620 (10/15)
+msgctxt "movie 05E:620"
+msgid "You are to locate the plans for the Cypher chip "
+msgstr ""
+
+#. FLICS/05E.TXT frame 680 (11/15)
+msgctxt "movie 05E:680"
+msgid "and upload them to Corporal Reaves... "
+msgstr ""
+
+#. FLICS/05E.TXT frame 740 (12/15)
+msgctxt "movie 05E:740"
+msgid "I shall be standing over to keep his curiosity at bay."
+msgstr ""
+
+#. FLICS/05E.TXT frame 800 (13/15)
+msgctxt "movie 05E:800"
+msgid "Once we have the plans, we will set up an extraction point."
+msgstr ""
+
+#. FLICS/05E.TXT frame 860 (14/15)
+msgctxt "movie 05E:860"
+msgid "If you have any further questions, consult your DataLink."
+msgstr ""
+
+#. FLICS/05E.TXT frame 920 (15/15)
+msgctxt "movie 05E:920"
+msgid "Dismissed."
+msgstr ""
+
+#. FLICS/05F.TXT frame 30 (1/9)
+msgctxt "movie 05F:30"
+msgid "You again! Do you know what I had to do to get this card?  "
+msgstr ""
+
+#. FLICS/05F.TXT frame 90 (2/9)
+msgctxt "movie 05F:90"
+msgid "Here, take it! Take it!  "
+msgstr ""
+
+#. FLICS/05F.TXT frame 150 (3/9)
+msgctxt "movie 05F:150"
+msgid "Get it away from me! Whatever you do, don't lose it."
+msgstr ""
+
+#. FLICS/05F.TXT frame 210 (4/9)
+msgctxt "movie 05F:210"
+msgid "I absolutely refuse to get you another."
+msgstr ""
+
+#. FLICS/05F.TXT frame 270 (5/9)
+msgctxt "movie 05F:270"
+msgid "I don't care what Maxis says. "
+msgstr ""
+
+#. FLICS/05F.TXT frame 330 (6/9)
+msgctxt "movie 05F:330"
+msgid "Why am I doing this? I'm just a scientist.  "
+msgstr ""
+
+#. FLICS/05F.TXT frame 390 (7/9)
+msgctxt "movie 05F:390"
+msgid "This is going to kill me! They won't even have to shoot me."
+msgstr ""
+
+#. FLICS/05F.TXT frame 450 (8/9)
+msgctxt "movie 05F:450"
+msgid "I'll have a heart attack. I'm starting to feel faint already."
+msgstr ""
+
+#. FLICS/05F.TXT frame 510 (9/9)
+msgctxt "movie 05F:510"
+msgid "Go on, get out of here, before someone sees us here together!"
+msgstr ""
+
+#. FLICS/05G.TXT frame 60 (1/12)
+msgctxt "movie 05G:60"
+msgid "Standing by to receive your data, Tin Man."
+msgstr ""
+
+#. FLICS/05G.TXT frame 120 (2/12)
+msgctxt "movie 05G:120"
+msgid "Signal located.  I do know how to do my job."
+msgstr ""
+
+#. FLICS/05G.TXT frame 180 (3/12)
+msgctxt "movie 05G:180"
+msgid "Transmission beginning...  I'll bet Yo-Yo is behind this."
+msgstr ""
+
+#. FLICS/05G.TXT frame 240 (4/12)
+msgctxt "movie 05G:240"
+msgid "Because I confused the coordinates during his last mission "
+msgstr ""
+
+#. FLICS/05G.TXT frame 300 (5/12)
+msgctxt "movie 05G:300"
+msgid "and dumped him in the waste reclamation tank... "
+msgstr ""
+
+#. FLICS/05G.TXT frame 360 (6/12)
+msgctxt "movie 05G:360"
+msgid "Confirming partial data receipt... Data received, Colonel."
+msgstr ""
+
+#. FLICS/05G.TXT frame 420 (7/12)
+msgctxt "movie 05G:420"
+msgid "There, are you happy now? All right, all right!"
+msgstr ""
+
+#. FLICS/05G.TXT frame 480 (8/12)
+msgctxt "movie 05G:480"
+msgid "Confirmed your location. Commencing cross-linking on my mark.  "
+msgstr ""
+
+#. FLICS/05G.TXT frame 540 (9/12)
+msgctxt "movie 05G:540"
+msgid "Mark. Teleport pad commandeered."
+msgstr ""
+
+#. FLICS/05G.TXT frame 600 (10/12)
+msgctxt "movie 05G:600"
+msgid "Send to Tin Man, access to the nearest teleport pad "
+msgstr ""
+
+#. FLICS/05G.TXT frame 660 (11/12)
+msgctxt "movie 05G:660"
+msgid "for immediate extraction. "
+msgstr ""
+
+#. FLICS/05G.TXT frame 720 (12/12)
+msgctxt "movie 05G:720"
+msgid "Wizard, out."
+msgstr ""
+
+#. FLICS/05H.TXT frame 100 (1/8)
+msgctxt "movie 05H:100"
+msgid "More good news concerning the economy."
+msgstr ""
+
+#. FLICS/05H.TXT frame 160 (2/8)
+msgctxt "movie 05H:160"
+msgid "The Revenue Assessment Division announced that the world GNP "
+msgstr ""
+
+#. FLICS/05H.TXT frame 220 (3/8)
+msgctxt "movie 05H:220"
+msgid "has grown by 74% this year. Though the average Citizen "
+msgstr ""
+
+#. FLICS/05H.TXT frame 280 (4/8)
+msgctxt "movie 05H:280"
+msgid "cannot expect to receive dividends for years to come due to "
+msgstr ""
+
+#. FLICS/05H.TXT frame 340 (5/8)
+msgctxt "movie 05H:340"
+msgid "increased military commitment against the Resistance, "
+msgstr ""
+
+#. FLICS/05H.TXT frame 400 (6/8)
+msgctxt "movie 05H:400"
+msgid "this upswing in the economy will help offset the new taxes "
+msgstr ""
+
+#. FLICS/05H.TXT frame 460 (7/8)
+msgctxt "movie 05H:460"
+msgid "being debated in Congress. Remember, you're not a Citizen "
+msgstr ""
+
+#. FLICS/05H.TXT frame 520 (8/8)
+msgctxt "movie 05H:520"
+msgid "of the World Economic Consortium, you're a stock holder!"
+msgstr ""

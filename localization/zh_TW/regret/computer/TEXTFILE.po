@@ -1,0 +1,450 @@
+# Crusader: No Regret — zh_TW (computer/TEXTFILE.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Regret zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. TEXTFILE (0A16:0199)
+msgctxt "computer"
+msgid "Due to recent rebel^activity, the T-300^lines have failed.^^Do NOT attempt to  ^access the LMC     ^network at this    ^time.             ^^<END OF MESSAGE>    "
+msgstr ""
+
+#. TEXTFILE (0A16:024C)
+msgctxt "computer"
+msgid "The use of any LMC ^equipment to play  ^computerized       ^entertainment      ^software is        ^strictly           ^prohibited!*      ^^Return to work     ^IMMEDIATELY!***     "
+msgstr ""
+
+#. TEXTFILE (0A16:0313)
+msgctxt "computer"
+msgid "All workers must  ^display their     ^badges at ***     ^ALL TIMES!*      ^^Failure to comply ^will result in    ^immediate         ^termination!*      "
+msgstr ""
+
+#. TEXTFILE (0A16:03BE)
+msgctxt "computer"
+msgid "Report all         ^unauthorized use of^LMC equipment      ^immediately!      ^^Remember, that your^co-workers could be^rebel sympathizers!^Collect big cash   ^rewards too!"
+msgstr ""
+
+#. TEXTFILE (0A16:047D)
+msgctxt "computer"
+msgid "Unauthorized access^of this terminal   ^constitutes a      ^violation of LMC   ^security code      ^1701-D.^Please report      ^yourself to an LMC ^security officer   ^for correctional   ^measures *.*.*.    ^<IMMEDIATELY>^"
+msgstr ""
+
+#. TEXTFILE (0A16:056E)
+msgctxt "computer"
+msgid "The LMC network is ^exp*erien^*cing*^  ^slight dif^* *..   ^ficulties.        ^^Please st$#@**%^@! ^)(*^%$#             "
+msgstr ""
+
+#. TEXTFILE (0A16:05F9)
+msgctxt "computer"
+msgid "The carrying of^unregistered^radiation detection^devices is strictly^prohibited by the  ^LMC. *.*.*.       ^^Register yours     ^today. **Remember, ^the LMC is just    ^like family, and we^care about you!     "
+msgstr ""
+
+#. TEXTFILE (0A16:06DD)
+msgctxt "computer"
+msgid "IMPORTANT:^^All terminals MUST^be scanned every^30 days for the^UNK virus...*"
+msgstr ""
+
+#. TEXTFILE (0A16:073D)
+msgctxt "computer"
+msgid "Consortium-wide    ^meeting tomorrow at^1330.  **          ^WedgeRoom 1501.   ^^This is a mandatory^meeting! All Branch^Leaders must attend!"
+msgstr ""
+
+#. TEXTFILE (0A16:07DC)
+msgctxt "computer"
+msgid "The LMC Regulatory ^Commission requires^reports of your    ^daily activities. ^^Failure to submit  ^these reports may  ^result in immediate^termination.        "
+msgstr ""
+
+#. TEXTFILE (0A16:0887)
+msgctxt "computer"
+msgid "The LMC network is ^experiencing slight^difficulties.  ** ^^Please stand by ... "
+msgstr ""
+
+#. TEXTFILE (0A16:08EA)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing Database^^Security door ***  ^now opening...      "
+msgstr ""
+
+#. TEXTFILE (0A16:094D)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing Database^^Force field ***    ^deactivated.        "
+msgstr ""
+
+#. TEXTFILE (0A16:09B0)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing Database^^Electric bridge ** ^extended.          "
+msgstr ""
+
+#. TEXTFILE (0A16:0A12)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing Network ^^Security systems   ^activated.         "
+msgstr ""
+
+#. TEXTFILE (0A16:0A74)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing Network ^^Security systems **^deactivated.       "
+msgstr ""
+
+#. TEXTFILE (0A16:0AD6)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing Network ^^All alarm systems^have been **^deactivated."
+msgstr ""
+
+#. TEXTFILE (0A16:0B3C)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing Network ^^Entry is *<GRANTED>"
+msgstr ""
+
+#. TEXTFILE (0A16:0B8A)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing Network ^^Security systems **^All alarm systems  ^have been **       ^deactivated.       "
+msgstr ""
+
+#. TEXTFILE (0A16:0C1C)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM Due to security threats, passcodes will be changed on a daily basis. The current passcode is: {num} . "
+msgstr ""
+
+#. TEXTFILE (0A16:0CB3)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Powering elevator  ^platform *.*.*.*  ^^Platform is: ***   ^ACTIVE*            "
+msgstr ""
+
+#. TEXTFILE (0A16:0D29)
+msgctxt "computer"
+msgid "LMC SECURITY OPS^______________^^Central Computer   ^      Core        ^^^Restricted Area...^Authorized Personnel^    -ONLY-"
+msgstr ""
+
+#. TEXTFILE (0A16:0DB8)
+msgctxt "computer"
+msgid "Laser barrier RT-5^^Decoupling power   ^source *.*.*.*    ^FIELD DEACTIVATED  "
+msgstr ""
+
+#. TEXTFILE (0A16:0E2C)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Laser barrier RT-5*^^FIELD ACTIVATED   "
+msgstr ""
+
+#. TEXTFILE (0A16:0E7A)
+msgctxt "computer"
+msgid "Security Operations^__________________^^Now interfacing    ^with remote droid.^^Roaming Susan      ^VTK753B       *** ^^Unit is now *      ^ * - ONLINE -*.    "
+msgstr ""
+
+#. TEXTFILE (0A16:0F2C)
+msgctxt "computer"
+msgid "LMC Security System^Override Forcefield^Z-01 operation. * ^^Terminating power  ^supply *.*.*.*    ^^Z-01 is now        ^*** - OFFLINE -.^"
+msgstr ""
+
+#. TEXTFILE (0A16:0FC8)
+msgctxt "computer"
+msgid "Accessing .*.*.*.*:^Security Terminal* ^*.*.*.*            ^Rerouted and now   ^* - OPERATIONAL -. "
+msgstr ""
+
+#. TEXTFILE (0A16:103E)
+msgctxt "computer"
+msgid "Blast Door 6A:     ^Activating controls^^*.*.*.*           ^Override in effect."
+msgstr ""
+
+#. TEXTFILE (0A16:10A8)
+msgctxt "computer"
+msgid "Di-Cor Freighter   ^Endymion ***       ^Security OPS ***  ^^------------------^^The passcode for   ^access to Level 4  ^has been changed   ^per new security   ^regulations.      ^^The code is now:   ^{num}^Passcodes will be ^changed on a daily ^basis.      ***    ^Captain J. Banks   "
+msgstr ""
+
+#. TEXTFILE (0A16:11E8)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Remote Camera: *** ^ACTIVE*            "
+msgstr ""
+
+#. TEXTFILE (0A16:1236)
+msgctxt "computer"
+msgid "Security Force     ^Field *.*.*.*     ^^Decoupling Power   ^conduits *.*.*.*  ^^Field -DEACTIVATED-"
+msgstr ""
+
+#. TEXTFILE (0A16:12B4)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing PG103 **^^Thresher Cannon    ^shields are now    ^deactivated.      ^^Contact Security   ^for re-activation. "
+msgstr ""
+
+#. TEXTFILE (0A16:134A)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Remote Camera: ** ^^ACTIVE*            ^Thermatron ID      ^#1184MFH *.* ONLINE"
+msgstr ""
+
+#. TEXTFILE (0A16:13C0)
+msgctxt "computer"
+msgid "Jay, I've reset the^passcode for the   ^safe to 183. Don't ^let Norma know that^I did it, okay?    ^She'll be mad.    ^^Sullivan           "
+msgstr ""
+
+#. TEXTFILE (0A16:145E)
+msgctxt "computer"
+msgid "Euri,  **          ^I've installed a   ^new experimental   ^barrier in that    ^telepad room. Maybe^that will keep     ^those workers from ^from clowning      ^around all day.   ^^Mischa             ^Oh, by the way, the^code is 216."
+msgstr ""
+
+#. TEXTFILE (0A16:1559)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Remote Camera: ** ^^ACTIVE *           ^Vetron ID #0268YMJ*^ONLINE*            "
+msgstr ""
+
+#. TEXTFILE (0A16:15D7)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Level 3 Mining Open^"
+msgstr ""
+
+#. TEXTFILE (0A16:160A)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Security Shield  *^^DEACTIVATED        ^Level 4 Elevator  *^Now Open           "
+msgstr ""
+
+#. TEXTFILE (0A16:1688)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Access Granted     ^Level 3 Mining Open "
+msgstr ""
+
+#. TEXTFILE (0A16:16CF)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Laser Barrier ***  ^DEACTIVATED.        "
+msgstr ""
+
+#. TEXTFILE (0A16:1726)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Level 3 Mining Open "
+msgstr ""
+
+#. TEXTFILE (0A16:1759)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Barrier Walls ***  ^DEACTIVATED.        "
+msgstr ""
+
+#. TEXTFILE (0A16:17B0)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Level 3 Mining Open"
+msgstr ""
+
+#. TEXTFILE (0A16:17E2)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Jorg, I told you   ^passcode was 201!   "
+msgstr ""
+
+#. TEXTFILE (0A16:1839)
+msgctxt "computer"
+msgid "Attention:  ***    ^Due to possible    ^rebel infiltration,^all passcodes have ^been changed.     ^^To use keypad,     ^enter 201.  **     ^Thank you, and have^a nice day.        "
+msgstr ""
+
+#. TEXTFILE (0A16:18F7)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM:^Security Door is now open."
+msgstr ""
+
+#. TEXTFILE (0A16:194C)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Thresher Cannon ** ^DEACTIVATED        "
+msgstr ""
+
+#. TEXTFILE (0A16:19AD)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^^Remote Camera:    ^ACTIVE *           "
+msgstr ""
+
+#. TEXTFILE (0A16:1A0E)
+msgctxt "computer"
+msgid "Mr. Plese,         ^Your telepad now   ^has a new passcode.^It is 162.  **YMJ  "
+msgstr ""
+
+#. TEXTFILE (0A16:1A78)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing PG *.*.* ^{num}^Laser Barriers are^DEACTIVATED.  ***  "
+msgstr ""
+
+#. TEXTFILE (0A16:1AE6)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Barrier Walls *.*. ^DEACTIVATED       ^^Laser Barrier *.*. ^DEACTIVATED        "
+msgstr ""
+
+#. TEXTFILE (0A16:1B64)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^One Moment *.*.*.* ^Loading Radix Data ^*.*.*.*            ^Shields are now    ^INACTIVE           "
+msgstr ""
+
+#. TEXTFILE (0A16:1BE6)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Remote Camera: ** ^^ACTIVE             ^Access to LB 5461  ^GRANTED            "
+msgstr ""
+
+#. TEXTFILE (0A16:1C64)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^^Accessing MSD     ^Security panel    ^^{num}^*.*.*.*           ^LMC Security Door  ^*.*.*.* NOW OPEN   "
+msgstr ""
+
+#. TEXTFILE (0A16:1CFF)
+msgctxt "computer"
+msgid "LMC RADIX LAB     ^^Barrier Wall  *.*. ^DEACTIVATED.       "
+msgstr ""
+
+#. TEXTFILE (0A16:1D55)
+msgctxt "computer"
+msgid "Sullivan,          ^she didn't get mad.^Meet me over in the^kitchenette.       ^The new telepad    ^code is  *.*.*.    ^{num}^^Jay              "
+msgstr ""
+
+#. TEXTFILE (0A16:1E8C)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Attention:  ***    ^Due to increased   ^rebel activities,  ^all telepad        ^passcodes have been^changed.          ^^The code is now    ^{num}.                  "
+msgstr ""
+
+#. TEXTFILE (0A16:1F59)
+msgctxt "computer"
+msgid "Hey Ev,            ^I've been wondering^if that floor safe ^still has the same ^passcode?          ^107 doesn't seem to^work. Will you fix ^it? JG             "
+msgstr ""
+
+#. TEXTFILE (0A16:2013)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Telepad is now     ^ACTIVE.            "
+msgstr ""
+
+#. TEXTFILE (0A16:2059)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^*Laser Barrier *.*.^DEACTIVATED.       "
+msgstr ""
+
+#. TEXTFILE (0A16:20AF)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Attention:         ^Due to possible    ^rebel infiltration,^all passcodes have ^been changed. To  ^^use keypad, enter  ^{num}.                  ^Thank you, and have^a nice day.        "
+msgstr ""
+
+#. TEXTFILE (0A16:219A)
+msgctxt "computer"
+msgid "Security door is   ^now OPEN.          "
+msgstr ""
+
+#. TEXTFILE (0A16:21DC)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^^Accessing MSD     ^Security panel    ^^{num}^*.*.*.*           ^Access granted.    ^Electric Bridge now^extended.          "
+msgstr ""
+
+#. TEXTFILE (0A16:2290)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^^Accessing MSD     ^Security panel    ^^*.*.*.*           ^LMC Security Door  ^*.*.*.* NOW OPEN   "
+msgstr ""
+
+#. TEXTFILE (0A16:2319)
+msgctxt "computer"
+msgid "LMC Security       ^Database System:  ^^Downgrading of the ^security status...^^<<Shields removed  ^from all cameras in^the room>>         "
+msgstr ""
+
+#. TEXTFILE (0A16:23B7)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Accessing laser    ^barrier protection ^system *.*.*.*    ^^<<Access GRANTED>>*"
+msgstr ""
+
+#. TEXTFILE (0A16:242D)
+msgctxt "computer"
+msgid "LMC Security:      ^Accessing Passcode ^DataBase: *.*.*.* ^^Level 1            ^North Elevator:    ^Current passcode^is {num}."
+msgstr ""
+
+#. TEXTFILE (0A16:24C8)
+msgctxt "computer"
+msgid "ServoMech access   ^station:  *.*.*.* ^^Accessing CAMETRON ^1029B .*.*.*       ^<<Access granted>>*"
+msgstr ""
+
+#. TEXTFILE (0A16:253E)
+msgctxt "computer"
+msgid "ServoMech access   ^station:  *.*.*.* ^^Accessing CAMETRON ^1029B .*.*.*       ^<<Access denied>>* "
+msgstr ""
+
+#. TEXTFILE (0A16:25B4)
+msgctxt "computer"
+msgid "LMC Security:      ^Accessing Passcode ^DataBase: *.*.*.* ^^Level 2            ^North Elevator:    ^<<Access GRANTED>>*"
+msgstr ""
+
+#. TEXTFILE (0A16:263E)
+msgctxt "computer"
+msgid "LMC Security:      ^Accessing Passcode ^DataBase: *.*.*.* ^^Level 1            ^Lobby Area:        ^<<Access GRANTED>>*"
+msgstr ""
+
+#. TEXTFILE (0A16:26C8)
+msgctxt "computer"
+msgid "LMC Security:      ^Accessing Passcode ^DataBase: *.*.*.* ^^Level 2            ^South Elevator:    ^<<Access GRANTED>>*"
+msgstr ""
+
+#. TEXTFILE (0A16:2752)
+msgctxt "computer"
+msgid "Kyle, you left the ^safe unlocked last ^night again.      ^^You do remember    ^where Leach        ^transferred Sean? ^^Keep it locked     ^unless you like    ^mining Di-Cor ... *^Luke.              "
+msgstr ""
+
+#. TEXTFILE (0A16:282C)
+msgctxt "computer"
+msgid "LMC Security:      ^Accessing Passcode ^DataBase: *.*.*.* ^^Now accessing the  ^weapons control    ^system *.*.*.*    ^^Transferring the   ^control to remote  ^unit.              "
+msgstr ""
+
+#. TEXTFILE (0A16:28FA)
+msgctxt "computer"
+msgid "Jorgi,             ^I've rescaled the  ^globs and will also^update a keyframer ^with all of the new^numbers tomorrow. ^^I've stored the    ^keycard in the     ^watch room safe.   ^The number is:     ^{num}^.                 ^B.K.               "
+msgstr ""
+
+#. TEXTFILE (0A16:2A08)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Remote Camera: *.*.^<<ACTIVE>>*        "
+msgstr ""
+
+#. TEXTFILE (0A16:2A56)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^__________________^^Telepad powering up^Telepad rerouting  ^coordinates *.*.*. ^Telepad is now     ^- ONLINE -         "
+msgstr ""
+
+#. TEXTFILE (0A16:2AF4)
+msgctxt "computer"
+msgid "SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Thresher Cannon    ^MKA538C. Unit is   ^     *.*.*.*       ^- ONLINE -         "
+msgstr ""
+
+#. TEXTFILE (0A16:2BAE)
+msgctxt "computer"
+msgid "I've sealed off the^telepad to the     ^armory just in case^any rebels decide  ^to break in and    ^steal the XP-5.  ^^  Tony, since you  ^can't remember     ^anything, the new  ^passcode is: {num}^^ -Kayla"
+msgstr ""
+
+#. TEXTFILE (0A16:2C91)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Remote Camera:     ^<<ACTIVE>> *       "
+msgstr ""
+
+#. TEXTFILE (0A16:2CDF)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^All alarm systems  ^are now ***^<DEACTIVATED>.     "
+msgstr ""
+
+#. TEXTFILE (0A16:2D39)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Forcefield ZTA-01:*^Terminating power  ^supply *.*.*.*     ^ZTA-01 is now *... ^- OFFLINE - .      "
+msgstr ""
+
+#. TEXTFILE (0A16:2DCB)
+msgctxt "computer"
+msgid "Tony, I forgot the ^security code for  ^the elevator to    ^level 2. I hacked  ^into the registry  ^file and made a new^one. The number is:^{num}^ Hopefully, it    ^works ...          "
+msgstr ""
+
+#. TEXTFILE (0A16:2E9D)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Remote Camera:  ***^<ACTIVE>*          "
+msgstr ""
+
+#. TEXTFILE (0A16:2EEB)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Laser barrier      ^STS-17 *.*.*.*     ^Security delay     ^is now active ...  ^<FIELD DEACTIVATED>"
+msgstr ""
+
+#. TEXTFILE (0A16:2F7D)
+msgctxt "computer"
+msgid "LMC MAINTENANCE:   ^Accessing security ^door for 45th east ^maintenance tunnel ^<OPEN>             "
+msgstr ""
+
+#. TEXTFILE (0A16:2FFE)
+msgctxt "computer"
+msgid "Matilda, I've got  ^to go see the      ^dentist, but I'll  ^be back later.    ^^Director Leach has ^issued a new       ^directive to change^all passcodes, so  ^here's the new one^^{num}^Love, Walt        "
+msgstr ""
+
+#. TEXTFILE (0A16:30DF)
+msgctxt "computer"
+msgid "LMC SECURITY SYSTEM^Remote Camera:     ^<ACTIVE> *         "
+msgstr ""

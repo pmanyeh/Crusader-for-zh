@@ -1,0 +1,385 @@
+# Crusader: No Regret — zh_TW (flics/m04.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Regret zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/04A.IFF frame 54 (1/11)
+msgctxt "movie 04A:54"
+msgid "Real pleasure to see you operate, Silencer."
+msgstr ""
+
+#. FLICS/04A.IFF frame 108 (2/11)
+msgctxt "movie 04A:108"
+msgid "First the freighter, now the Tubeway system."
+msgstr ""
+
+#. FLICS/04A.IFF frame 184 (3/11)
+msgctxt "movie 04A:184"
+msgid "Guess it is just like they always say: "
+msgstr ""
+
+#. FLICS/04A.IFF frame 210 (4/11)
+msgctxt "movie 04A:210"
+msgid "Silencers get the job done."
+msgstr ""
+
+#. FLICS/04A.IFF frame 344 (5/11)
+msgctxt "movie 04A:344"
+msgid "You know, I've been a prisoner on the moon"
+msgstr ""
+
+#. FLICS/04A.IFF frame 364 (6/11)
+msgctxt "movie 04A:364"
+msgid "for five years now. "
+msgstr ""
+
+#. FLICS/04A.IFF frame 398 (7/11)
+msgctxt "movie 04A:398"
+msgid "Work with Di-Cor is a death sentence. "
+msgstr ""
+
+#. FLICS/04A.IFF frame 458 (8/11)
+msgctxt "movie 04A:458"
+msgid "Most prisoners who came here with me are dead."
+msgstr ""
+
+#. FLICS/04A.IFF frame 575 (9/11)
+msgctxt "movie 04A:575"
+msgid "Look, I know I won't last much longer, "
+msgstr ""
+
+#. FLICS/04A.IFF frame 612 (10/11)
+msgctxt "movie 04A:612"
+msgid "but one thing is for sure, "
+msgstr ""
+
+#. FLICS/04A.IFF frame 641 (11/11)
+msgctxt "movie 04A:641"
+msgid "if I'm checking out, it won't be without a fight."
+msgstr ""
+
+#. FLICS/04B.IFF frame 19 (1/11)
+msgctxt "movie 04B:19"
+msgid "Welcome to the DarkSide Base, Captain. "
+msgstr ""
+
+#. FLICS/04B.IFF frame 57 (2/11)
+msgctxt "movie 04B:57"
+msgid "We've lost contact with Torch ..."
+msgstr ""
+
+#. FLICS/04B.IFF frame 90 (3/11)
+msgctxt "movie 04B:90"
+msgid "and some of my best men have disappeared. "
+msgstr ""
+
+#. FLICS/04B.IFF frame 126 (4/11)
+msgctxt "movie 04B:126"
+msgid "We fear the WEC is interrogating them. "
+msgstr ""
+
+#. FLICS/04B.IFF frame 171 (5/11)
+msgctxt "movie 04B:171"
+msgid "The only way to locate them is to hack "
+msgstr ""
+
+#. FLICS/04B.IFF frame 191 (6/11)
+msgctxt "movie 04B:191"
+msgid "into one of the Network Access Terminals. "
+msgstr ""
+
+#. FLICS/04B.IFF frame 222 (7/11)
+msgctxt "movie 04B:222"
+msgid "Once we know the location, we can mount a rescue."
+msgstr ""
+
+#. FLICS/04B.IFF frame 412 (8/11)
+msgctxt "movie 04B:412"
+msgid "There's a terminal on level 2 of the Lunar Base."
+msgstr ""
+
+#. FLICS/04B.IFF frame 454 (9/11)
+msgctxt "movie 04B:454"
+msgid " We've reprogrammed a tram that will"
+msgstr ""
+
+#. FLICS/04B.IFF frame 477 (10/11)
+msgctxt "movie 04B:477"
+msgid "take you relatively near one of the terminals."
+msgstr ""
+
+#. FLICS/04B.IFF frame 517 (11/11)
+msgctxt "movie 04B:517"
+msgid "I'll guide you from here via Datalink."
+msgstr ""
+
+#. FLICS/04C.IFF frame 77 (1/12)
+msgctxt "movie 04C:77"
+msgid "Captain, you've got company coming! "
+msgstr ""
+
+#. FLICS/04C.IFF frame 113 (2/12)
+msgctxt "movie 04C:113"
+msgid "Security has just dispatched a group of Camtrons"
+msgstr ""
+
+#. FLICS/04C.IFF frame 154 (3/12)
+msgctxt "movie 04C:154"
+msgid "to your location."
+msgstr ""
+
+#. FLICS/04C.IFF frame 179 (4/12)
+msgctxt "movie 04C:179"
+msgid "These devices can take on the form of ordinary"
+msgstr ""
+
+#. FLICS/04C.IFF frame 210 (5/12)
+msgctxt "movie 04C:210"
+msgid "objects and then suddenly morph into "
+msgstr ""
+
+#. FLICS/04C.IFF frame 239 (6/12)
+msgctxt "movie 04C:239"
+msgid "deadly killing machines."
+msgstr ""
+
+#. FLICS/04C.IFF frame 269 (7/12)
+msgctxt "movie 04C:269"
+msgid "We've never found a way to deal with these"
+msgstr ""
+
+#. FLICS/04C.IFF frame 291 (8/12)
+msgctxt "movie 04C:291"
+msgid "monsters, but I stashed a plasma shield"
+msgstr ""
+
+#. FLICS/04C.IFF frame 324 (9/12)
+msgctxt "movie 04C:324"
+msgid "in a footlocker in the room to your east."
+msgstr ""
+
+#. FLICS/04C.IFF frame 368 (10/12)
+msgctxt "movie 04C:368"
+msgid "That's not much help, "
+msgstr ""
+
+#. FLICS/04C.IFF frame 380 (11/12)
+msgctxt "movie 04C:380"
+msgid "but the best I can do for you right now. "
+msgstr ""
+
+#. FLICS/04C.IFF frame 411 (12/12)
+msgctxt "movie 04C:411"
+msgid "Shepherd out."
+msgstr ""
+
+#. FLICS/04D.IFF frame 72 (1/7)
+msgctxt "movie 04D:72"
+msgid "I can't believe this."
+msgstr ""
+
+#. FLICS/04D.IFF frame 101 (2/7)
+msgctxt "movie 04D:101"
+msgid "Here you are ... one of the Consortium's most"
+msgstr ""
+
+#. FLICS/04D.IFF frame 129 (3/7)
+msgctxt "movie 04D:129"
+msgid "advanced killing machines ... "
+msgstr ""
+
+#. FLICS/04D.IFF frame 152 (4/7)
+msgctxt "movie 04D:152"
+msgid "and you've locked yourself in a broom closet."
+msgstr ""
+
+#. FLICS/04D.IFF frame 199 (5/7)
+msgctxt "movie 04D:199"
+msgid "No wonder we're losing this war!"
+msgstr ""
+
+#. FLICS/04D.IFF frame 234 (6/7)
+msgctxt "movie 04D:234"
+msgid "Try typing in 176 on the keypad. "
+msgstr ""
+
+#. FLICS/04D.IFF frame 283 (7/7)
+msgctxt "movie 04D:283"
+msgid "Shepherd out."
+msgstr ""
+
+#. FLICS/04E.IFF frame 74 (1/11)
+msgctxt "movie 04E:74"
+msgid "Captain!"
+msgstr ""
+
+#. FLICS/04E.IFF frame 90 (2/11)
+msgctxt "movie 04E:90"
+msgid "An Inhibitor would make the Mechs less of a problem."
+msgstr ""
+
+#. FLICS/04E.IFF frame 137 (3/11)
+msgctxt "movie 04E:137"
+msgid "The LMC keeps them in case of servo malfunctions."
+msgstr ""
+
+#. FLICS/04E.IFF frame 187 (4/11)
+msgctxt "movie 04E:187"
+msgid "Emits a high frequency EM pulse that confuses"
+msgstr ""
+
+#. FLICS/04E.IFF frame 223 (5/11)
+msgctxt "movie 04E:223"
+msgid "their neural circuits."
+msgstr ""
+
+#. FLICS/04E.IFF frame 244 (6/11)
+msgctxt "movie 04E:244"
+msgid "It makes these Mechs run amok, but they'll"
+msgstr ""
+
+#. FLICS/04E.IFF frame 268 (7/11)
+msgctxt "movie 04E:268"
+msgid "be easier to take down."
+msgstr ""
+
+#. FLICS/04E.IFF frame 300 (8/11)
+msgctxt "movie 04E:300"
+msgid "Watch out for the I.F. lasers."
+msgstr ""
+
+#. FLICS/04E.IFF frame 330 (9/11)
+msgctxt "movie 04E:330"
+msgid "The LMC has all Network Access Terminals"
+msgstr ""
+
+#. FLICS/04E.IFF frame 368 (10/11)
+msgctxt "movie 04E:368"
+msgid "secured with these devices."
+msgstr ""
+
+#. FLICS/04E.IFF frame 400 (11/11)
+msgctxt "movie 04E:400"
+msgid "Shepherd out."
+msgstr ""
+
+#. FLICS/04F.IFF frame 70 (1/5)
+msgctxt "movie 04F:70"
+msgid "Silencer."
+msgstr ""
+
+#. FLICS/04F.IFF frame 91 (2/5)
+msgctxt "movie 04F:91"
+msgid "There's a reason they call that a \"booby\" trap. "
+msgstr ""
+
+#. FLICS/04F.IFF frame 141 (3/5)
+msgctxt "movie 04F:141"
+msgid "Destroy the generators on the far side of the room."
+msgstr ""
+
+#. FLICS/04F.IFF frame 191 (4/5)
+msgctxt "movie 04F:191"
+msgid "You may have to use a spider bomb. "
+msgstr ""
+
+#. FLICS/04F.IFF frame 221 (5/5)
+msgctxt "movie 04F:221"
+msgid "Shepherd out."
+msgstr ""
+
+#. FLICS/04G.IFF frame 70 (1/7)
+msgctxt "movie 04G:70"
+msgid "Good work. The file is coming through now."
+msgstr ""
+
+#. FLICS/04G.IFF frame 109 (2/7)
+msgctxt "movie 04G:109"
+msgid "But you better get back fast."
+msgstr ""
+
+#. FLICS/04G.IFF frame 128 (3/7)
+msgctxt "movie 04G:128"
+msgid "Security has sensed your intrusion and a"
+msgstr ""
+
+#. FLICS/04G.IFF frame 154 (4/7)
+msgctxt "movie 04G:154"
+msgid "team of storm troopers is on the way."
+msgstr ""
+
+#. FLICS/04G.IFF frame 190 (5/7)
+msgctxt "movie 04G:190"
+msgid "I'll unlock an access door to a tram "
+msgstr ""
+
+#. FLICS/04G.IFF frame 219 (6/7)
+msgctxt "movie 04G:219"
+msgid "to your north. Now that will get you back to base."
+msgstr ""
+
+#. FLICS/04G.IFF frame 257 (7/7)
+msgctxt "movie 04G:257"
+msgid "Shepherd out."
+msgstr ""
+
+#. FLICS/04H.IFF frame 361 (1/11)
+msgctxt "movie 04H:361"
+msgid "Today, with members of the World Congress on hand, "
+msgstr ""
+
+#. FLICS/04H.IFF frame 407 (2/11)
+msgctxt "movie 04H:407"
+msgid "the Sheffield Industrial Center was reopened"
+msgstr ""
+
+#. FLICS/04H.IFF frame 448 (3/11)
+msgctxt "movie 04H:448"
+msgid "for service on the Jupiter moon Europa."
+msgstr ""
+
+#. FLICS/04H.IFF frame 489 (4/11)
+msgctxt "movie 04H:489"
+msgid "As you may remember, the center was the scene"
+msgstr ""
+
+#. FLICS/04H.IFF frame 524 (5/11)
+msgctxt "movie 04H:524"
+msgid "of a tragic disaster that killed over 3000 employees"
+msgstr ""
+
+#. FLICS/04H.IFF frame 577 (6/11)
+msgctxt "movie 04H:577"
+msgid "and closed the base more than a year ago."
+msgstr ""
+
+#. FLICS/04H.IFF frame 623 (7/11)
+msgctxt "movie 04H:623"
+msgid "And in other news:"
+msgstr ""
+
+#. FLICS/04H.IFF frame 644 (8/11)
+msgctxt "movie 04H:644"
+msgid "Chairman Nathaniel Draygan arrived on the moon today"
+msgstr ""
+
+#. FLICS/04H.IFF frame 688 (9/11)
+msgctxt "movie 04H:688"
+msgid "for an inspection of the Di-Cor mining facilities."
+msgstr ""
+
+#. FLICS/04H.IFF frame 737 (10/11)
+msgctxt "movie 04H:737"
+msgid "He will be touring the plant to determine whether or not the LMC"
+msgstr ""
+
+#. FLICS/04H.IFF frame 789 (11/11)
+msgctxt "movie 04H:789"
+msgid "can meet the World's increasing energy needs in the future."
+msgstr ""

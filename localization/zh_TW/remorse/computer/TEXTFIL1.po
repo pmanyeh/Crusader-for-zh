@@ -1,0 +1,275 @@
+# Crusader: No Remorse — zh_TW (computer/TEXTFIL1.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. TEXTFIL1 (0A1D:0034)
+msgctxt "computer"
+msgid "To: Senator Templin^From: Security^Due to recent rebel threats Senator Manderfeld's office has changed his teleportation coordinates.^Your Speed-Tele will have to be reprogrammed to: {num}.^*And Have a Nice Day."
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0125)
+msgctxt "computer"
+msgid "Congressional Office Security^"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0170)
+msgctxt "computer"
+msgid "To: Senator Manderfeld^From: Security^Due to recent rebel threats, the Courtroom has changed its teleportation coordinates.^Your Speed-Tele will have to be reprogrammed to: {num}.^*And Have a Nice Day."
+msgstr ""
+
+#. TEXTFIL1 (0A1D:02A2)
+msgctxt "computer"
+msgid "To: Senator Sheffield^ From: Congressional Security^ Due to recent rebel threats, the Clerical Division has changed its teleportation coordinates. Your Speed-Tele will have to be reprogrammed to: {num}^*And ** Have a Nice Day.<"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:03EE)
+msgctxt "computer"
+msgid "To: Senator Blayne^ From: Congressional Security^^Per your request for additional security, we have changed your teleportation coordinates to the auditorium. Your Speed-Tele has been reprogrammed to: {num}.^Have a Nice Day.<"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0523)
+msgctxt "computer"
+msgid "To: all WEC Secretaries, G Level^ From: Senator Snell^ To maintain a high security rating, and to protect all of *YOU* people from spies and saboteurs, we have added a few more security precautions. Vetrons have been added to the usual security forces. They are here only as an added protective measure. Be very careful, and wear your security badges at ALL times.^Moreover, anyone entering a secure area without proper ID will be terminated on the spot.^Have a nice day..."
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0715)
+msgctxt "computer"
+msgid "Due to rebel infiltration, the combination to the safe has been changed to: {num}"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:07B0)
+msgctxt "computer"
+msgid "To: All Senators^ From: Congressional Security^ ^Due to recent rebel threats,^  the passcode has been changed^  to {num}.^*And ** Have a Nice Day.<.^*End of Message <"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:08B3)
+msgctxt "computer"
+msgid "WEC Security System *  EEOD Nerve Gas   Storage Facility"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0907)
+msgctxt "computer"
+msgid "Karl, I know it sounds silly, but I forgot the passcode to the EEOD Facility. Isn't it {num}?^ Darrin ^*End of Message <"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:09A5)
+msgctxt "computer"
+msgid "The Cheese Man Cometh..."
+msgstr ""
+
+#. TEXTFIL1 (0A1D:09D6)
+msgctxt "computer"
+msgid "Tony, I've found that standing too close to the EEOD for extended time periods does funny things to my hair. Have you had any problems lately? ^Phil "
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0A84)
+msgctxt "computer"
+msgid "Phil, the only problem I've been having is that my hair is kinda hard and falls off at a certain length. It's sorta like a porcupine,whatever that is. ^Tony"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0B39)
+msgctxt "computer"
+msgid "Warning: It has recently been discovered that prolonged exposure to the EEOD may cause bad hair problems. Limit time spent in the area, please. WECHC^"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0BFF)
+msgctxt "computer"
+msgid "Bad command or file name...^Message is out of range."
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0C46)
+msgctxt "computer"
+msgid "Phase One of Three of Laser Beam deactivation initiated"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0C93)
+msgctxt "computer"
+msgid "Alarm Deactivated. Security system will now reset."
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0CDB)
+msgctxt "computer"
+msgid "All system alarms are currently inactive."
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0D1A)
+msgctxt "computer"
+msgid "Retrieving remote location security access.^* * * ^Access cleared."
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0D72)
+msgctxt "computer"
+msgid "Security camera for level 4 firing range now activated."
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0DBF)
+msgctxt "computer"
+msgid "Security camera for level 2 information and briefing center now activated"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0E1E)
+msgctxt "computer"
+msgid "Level 1 Security Access now activated"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0E59)
+msgctxt "computer"
+msgid "Phase Two of Three of Laser Beam deactivation initiated"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0EA6)
+msgctxt "computer"
+msgid "Phase Three of Three of Laser Beam deactivation initiated"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0EF5)
+msgctxt "computer"
+msgid "Storage Facility Security now deactivated"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:0F51)
+msgctxt "computer"
+msgid "Senator Spector: I had Maintenance install a new security keypad in the secret entrance to the Detention Hall. The passcode is {num}.Please keep this to yourself. ^Richard^*End of Message <"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:1044)
+msgctxt "computer"
+msgid "The WEC T305i is currently off-line, and will not be back on-line until 0300 hours. WECTS^"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:10CB)
+msgctxt "computer"
+msgid "Tony, I think that the WECTS changed all passcodes in this building. AGAIN. I think yours is now {num}. Jassica"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:115B)
+msgctxt "computer"
+msgid "WEC SECURITY SYSTEM:^Remote Camera: ACTIVE** Schmooze Room"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:11C5)
+msgctxt "computer"
+msgid "Hey, John. Since you're doing security again tonight, you'll need to know today's passcode. It's {num}. I don't think it'll change until sometime tomorrow or the next day. Ted"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:129D)
+msgctxt "computer"
+msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^*WEC Detention Hall"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:12F6)
+msgctxt "computer"
+msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Office of Senator B. Pete"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:1369)
+msgctxt "computer"
+msgid "To all Departmental Supervisors: I am requiring individual meetings with each of you today. The passcode to my office is {num}.^*End of Message <"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:141B)
+msgctxt "computer"
+msgid "To all Departmental Supervisors: According to new WEC Policy #7461, We are now requiring that all teleporters be deactivated during the new 16 hour work schedule. We believe that this will increase productivity, as we will be able to prohibit extraneous teleporting between the hours of 6:00am and 10:00pm. D."
+msgstr ""
+
+#. TEXTFIL1 (0A1D:157A)
+msgctxt "computer"
+msgid "*Security Shield *DEACTIVATED"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:15A8)
+msgctxt "computer"
+msgid "To all Supervisors: Please keep in mind that no employees are to leave the building between the hours of 6:00am and 10:00pm Thank you. L.P."
+msgstr ""
+
+#. TEXTFIL1 (0A1D:165D)
+msgctxt "computer"
+msgid "*Security Shield *DEACTIVATED Please re-activate immediately"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:16AA)
+msgctxt "computer"
+msgid "Maire -^We've got to quit playing that experimental music over the system. It's only causing more troubles in my sector. Do you know if there's anything that can be done? Laura B."
+msgstr ""
+
+#. TEXTFIL1 (0A1D:17B5)
+msgctxt "computer"
+msgid "Laura - No, we can't stop that music. Draygan has made it a mandatory treatment to go along with those new glass barriers. I guess it's just some more of that mind control stuff he likes so much. Maire"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:1897)
+msgctxt "computer"
+msgid "OSI Writer, Ver 121.c^*The Tale of Rancid ^Rancid the swamprat was a big pain and especially fond of his wonderful drain. But rats of this sort should not boast quite like that, for just entering the sewer was a swampcat! With a growl and a hiss, the cat made his leap - and Rancid the swamprat ran back to his keep. A huffing and puffing, the swampcat did blow, but Rancid the swamprat knew where to go! "
+msgstr ""
+
+#. TEXTFIL1 (0A1D:1A45)
+msgctxt "computer"
+msgid "So up to the gutter, a few feet away, he ran and he ran, as the cat made his play, 'Forget this chasing, it's just not for me, a gun's more my style, and much easier you see,' And as he pulled the trigger, there was a huge flash, that smoked and caught fire, and singed that cats' ass! 'Ha Ha, Ha ha,' laughed swamprat, 'You are so fun! 'Cause not every cat can shoot a capgun!'*^hmmm...this is pretty bad. Maybe I won't send it to everyone..."
+msgstr ""
+
+#. TEXTFIL1 (0A1D:1C30)
+msgctxt "computer"
+msgid "DECLAN! The passcode hasn't changed! It's STILL {num}. ^Now QUIT bugging me!^ Alec"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:1CAB)
+msgctxt "computer"
+msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Cloning Studio #1A"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:1D03)
+msgctxt "computer"
+msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Incubation Room #1A"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:1D73)
+msgctxt "computer"
+msgid "Okay, Declan, it seems you keep relying on me to supply you with the passcode for Cloning Studio #1A. It is {num}. Please don't forget it again.  ^Alec"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:1E33)
+msgctxt "computer"
+msgid "WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Hatching Chamber"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:1E89)
+msgctxt "computer"
+msgid "WEC SECURITY SYSTEM:^Remote Camera: ACTIVE*^Incubation Room #2A"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:1EE1)
+msgctxt "computer"
+msgid "Dr. Rosillos,^I have good news about my latest endeavor. I now have several pods in the hatching chamber, and I believe they will soon reach their final term and be ready for testing within days.^^You should come see them. ^Gregor"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:1FE0)
+msgctxt "computer"
+msgid "Guardsman on duty: ^Keep watch over the hatching chambers and Dr. Hoffman. Nothing is to happen to any of the new prototype Enforcers, or to Dr. Hoffman. Monitor him frequently.^Cptn. Quince"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:20B7)
+msgctxt "computer"
+msgid "Troopers: ^It is imperative that we maintain security in this area. My new experiment is in a delicate stage of development and simply cannot be disturbed. ^Thank you, ^Dr. Gregor Hoffman"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:218B)
+msgctxt "computer"
+msgid "Dr. Seiler - ^Greetings! I think our new weapon will prove to be fatal to those nasty rebels. I now have the equivalent to a small army nearing completion, and hope to unleash them very soon. I think they're my greatest creation yet. Isn't it fascinating what one can do with just a few tiny human cells? ^Gregor"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:22DC)
+msgctxt "computer"
+msgid "Guardsman on Duty: ^We are currently under alert due to suspected rebel activity in the area. Under no circumstance is there to be rebel infiltration of this installation.^Cpt. Ayers"
+msgstr ""
+
+#. TEXTFIL1 (0A1D:2406)
+msgctxt "computer"
+msgid "Bad command or file name...^File is out of range."
+msgstr ""

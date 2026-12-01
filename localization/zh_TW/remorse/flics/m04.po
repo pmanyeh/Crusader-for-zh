@@ -1,0 +1,425 @@
+# Crusader: No Remorse — zh_TW (flics/m04.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/04A.TXT frame 100 (1/8)
+msgctxt "movie 04A:100"
+msgid "Upon analyzing the reports on your unit's last mission,"
+msgstr ""
+
+#. FLICS/04A.TXT frame 160 (2/8)
+msgctxt "movie 04A:160"
+msgid "Central believes that it was more difficult than it should have been."
+msgstr ""
+
+#. FLICS/04A.TXT frame 240 (3/8)
+msgctxt "movie 04A:240"
+msgid "While it is possible that your attack just happened"
+msgstr ""
+
+#. FLICS/04A.TXT frame 290 (4/8)
+msgctxt "movie 04A:290"
+msgid "to coincide with a random Consortium security upgrade."
+msgstr ""
+
+#. FLICS/04A.TXT frame 340 (5/8)
+msgctxt "movie 04A:340"
+msgid "It's also possible that information was leaked to the enemy."
+msgstr ""
+
+#. FLICS/04A.TXT frame 400 (6/8)
+msgctxt "movie 04A:400"
+msgid "Until we can determine exactly what happened, stay alert"
+msgstr ""
+
+#. FLICS/04A.TXT frame 460 (7/8)
+msgctxt "movie 04A:460"
+msgid "and notify Central of anything out of the ordinary. "
+msgstr ""
+
+#. FLICS/04A.TXT frame 520 (8/8)
+msgctxt "movie 04A:520"
+msgid "Maxis, out."
+msgstr ""
+
+#. FLICS/04B.TXT frame 20 (1/10)
+msgctxt "movie 04B:20"
+msgid "Welcome back, Captain."
+msgstr ""
+
+#. FLICS/04B.TXT frame 70 (2/10)
+msgctxt "movie 04B:70"
+msgid "Heard you ran into a bit of trouble on your last mission."
+msgstr ""
+
+#. FLICS/04B.TXT frame 130 (3/10)
+msgctxt "movie 04B:130"
+msgid "Don't worry ... happens to the best of us."
+msgstr ""
+
+#. FLICS/04B.TXT frame 190 (4/10)
+msgctxt "movie 04B:190"
+msgid "By the way, looks like I'll be sticking around for a while."
+msgstr ""
+
+#. FLICS/04B.TXT frame 250 (5/10)
+msgctxt "movie 04B:250"
+msgid "Central has assigned me to this unit for"
+msgstr ""
+
+#. FLICS/04B.TXT frame 310 (6/10)
+msgctxt "movie 04B:310"
+msgid "unspecified duty of unspecified duration."
+msgstr ""
+
+#. FLICS/04B.TXT frame 400 (7/10)
+msgctxt "movie 04B:400"
+msgid "Sounds like administrative work to me."
+msgstr ""
+
+#. FLICS/04B.TXT frame 460 (8/10)
+msgctxt "movie 04B:460"
+msgid "Oh well, beats the Consortiums hospitality."
+msgstr ""
+
+#. FLICS/04B.TXT frame 520 (9/10)
+msgctxt "movie 04B:520"
+msgid "More opportunity for advancement than what "
+msgstr ""
+
+#. FLICS/04B.TXT frame 570 (10/10)
+msgctxt "movie 04B:570"
+msgid "Doctor Hoffman had planned for me, as well."
+msgstr ""
+
+#. FLICS/04C.TXT frame 0 (1/12)
+msgctxt "movie 04C:0"
+msgid "Hello Captain. "
+msgstr ""
+
+#. FLICS/04C.TXT frame 50 (2/12)
+msgctxt "movie 04C:50"
+msgid "When I really was a Tax Man I spent most of my life "
+msgstr ""
+
+#. FLICS/04C.TXT frame 110 (3/12)
+msgctxt "movie 04C:110"
+msgid "hearing that the Consortium represented the greater good. "
+msgstr ""
+
+#. FLICS/04C.TXT frame 170 (4/12)
+msgctxt "movie 04C:170"
+msgid "Now here I am, stuck in the same unit with Shannon Brooks,"
+msgstr ""
+
+#. FLICS/04C.TXT frame 230 (5/12)
+msgctxt "movie 04C:230"
+msgid "Resistance Sergeant Extraordinaire. "
+msgstr ""
+
+#. FLICS/04C.TXT frame 340 (6/12)
+msgctxt "movie 04C:340"
+msgid "She gave me this rabbit's foot my first day of training."
+msgstr ""
+
+#. FLICS/04C.TXT frame 400 (7/12)
+msgctxt "movie 04C:400"
+msgid "Said I could use all the help I could get."
+msgstr ""
+
+#. FLICS/04C.TXT frame 460 (8/12)
+msgctxt "movie 04C:460"
+msgid "She's as bad as anyone in the Revenue Assessment Division."
+msgstr ""
+
+#. FLICS/04C.TXT frame 520 (9/12)
+msgctxt "movie 04C:520"
+msgid "I've fought with her for a year now, but she still treats me "
+msgstr ""
+
+#. FLICS/04C.TXT frame 580 (10/12)
+msgctxt "movie 04C:580"
+msgid "like a Consortium slug. I could almost blame her, too."
+msgstr ""
+
+#. FLICS/04C.TXT frame 700 (11/12)
+msgctxt "movie 04C:700"
+msgid "I heard she lost most of her family when the Consortium "
+msgstr ""
+
+#. FLICS/04C.TXT frame 760 (12/12)
+msgctxt "movie 04C:760"
+msgid "flattened Petra for declaring independence from the WEC."
+msgstr ""
+
+#. FLICS/04D.TXT frame 70 (1/11)
+msgctxt "movie 04D:70"
+msgid "What's a nice Consortium soldier doing in a place like this?"
+msgstr ""
+
+#. FLICS/04D.TXT frame 130 (2/11)
+msgctxt "movie 04D:130"
+msgid "I don't know whether to salute you, "
+msgstr ""
+
+#. FLICS/04D.TXT frame 190 (3/11)
+msgctxt "movie 04D:190"
+msgid "or shoot you."
+msgstr ""
+
+#. FLICS/04D.TXT frame 250 (4/11)
+msgctxt "movie 04D:250"
+msgid "I grew up in the Resistance. I've watched better people"
+msgstr ""
+
+#. FLICS/04D.TXT frame 310 (5/11)
+msgctxt "movie 04D:310"
+msgid "die for a better cause than the one you blindly follow.  "
+msgstr ""
+
+#. FLICS/04D.TXT frame 370 (6/11)
+msgctxt "movie 04D:370"
+msgid "Or is that followed?  Hard to tell, isn't it? "
+msgstr ""
+
+#. FLICS/04D.TXT frame 430 (7/11)
+msgctxt "movie 04D:430"
+msgid "But I'll find out soon enough, trust me."
+msgstr ""
+
+#. FLICS/04D.TXT frame 490 (8/11)
+msgctxt "movie 04D:490"
+msgid "And just remember, to me "
+msgstr ""
+
+#. FLICS/04D.TXT frame 550 (9/11)
+msgctxt "movie 04D:550"
+msgid "the only good trooper is a dead trooper. "
+msgstr ""
+
+#. FLICS/04D.TXT frame 600 (10/11)
+msgctxt "movie 04D:600"
+msgid "You slip up just once and, I'll see you're a good trooper."
+msgstr ""
+
+#. FLICS/04D.TXT frame 660 (11/11)
+msgctxt "movie 04D:660"
+msgid "Now get outta my sight and let me drink in peace."
+msgstr ""
+
+#. FLICS/04E.TXT frame 0 (1/16)
+msgctxt "movie 04E:0"
+msgid "Good work on that last mission, Captain."
+msgstr ""
+
+#. FLICS/04E.TXT frame 60 (2/16)
+msgctxt "movie 04E:60"
+msgid "Maybe General Maxis was right about you, after all."
+msgstr ""
+
+#. FLICS/04E.TXT frame 120 (3/16)
+msgctxt "movie 04E:120"
+msgid "Here's the latest situation."
+msgstr ""
+
+#. FLICS/04E.TXT frame 180 (4/16)
+msgctxt "movie 04E:180"
+msgid "The WEC has several sympathetic cities locked down tight."
+msgstr ""
+
+#. FLICS/04E.TXT frame 240 (5/16)
+msgctxt "movie 04E:240"
+msgid "Starving the civilians along with the rebels."
+msgstr ""
+
+#. FLICS/04E.TXT frame 300 (6/16)
+msgctxt "movie 04E:300"
+msgid "Thousands in Geneva will starve if our shipment is blocked. "
+msgstr ""
+
+#. FLICS/04E.TXT frame 360 (7/16)
+msgctxt "movie 04E:360"
+msgid "The public thinks we're shipping in weapons. Newscasters!"
+msgstr ""
+
+#. FLICS/04E.TXT frame 420 (8/16)
+msgctxt "movie 04E:420"
+msgid "They blindly report whatever the government tells them."
+msgstr ""
+
+#. FLICS/04E.TXT frame 480 (9/16)
+msgctxt "movie 04E:480"
+msgid "We need to get the food past the WEC blockade."
+msgstr ""
+
+#. FLICS/04E.TXT frame 560 (10/16)
+msgctxt "movie 04E:560"
+msgid "You are to sabotage one of their monitoring stations."
+msgstr ""
+
+#. FLICS/04E.TXT frame 620 (11/16)
+msgctxt "movie 04E:620"
+msgid "Andrews will be your Insertion Reconnaissance man."
+msgstr ""
+
+#. FLICS/04E.TXT frame 680 (12/16)
+msgctxt "movie 04E:680"
+msgid "Once you're inside, locate and destroy the central "
+msgstr ""
+
+#. FLICS/04E.TXT frame 740 (13/16)
+msgctxt "movie 04E:740"
+msgid "communications array before our convoy starts to rollin`."
+msgstr ""
+
+#. FLICS/04E.TXT frame 800 (14/16)
+msgctxt "movie 04E:800"
+msgid "Consult your DataLink to locate the receiving array."
+msgstr ""
+
+#. FLICS/04E.TXT frame 860 (15/16)
+msgctxt "movie 04E:860"
+msgid "Place the Blast PAC, then Reaves will give you coordinates.  "
+msgstr ""
+
+#. FLICS/04E.TXT frame 920 (16/16)
+msgctxt "movie 04E:920"
+msgid "Dismissed. "
+msgstr ""
+
+#. FLICS/04F.TXT frame 50 (1/9)
+msgctxt "movie 04F:50"
+msgid "Proceeding as planned, Captain. When the screen goes down,"
+msgstr ""
+
+#. FLICS/04F.TXT frame 110 (2/9)
+msgctxt "movie 04F:110"
+msgid "security will be alerted to your presence. You'll only have"
+msgstr ""
+
+#. FLICS/04F.TXT frame 170 (3/9)
+msgctxt "movie 04F:170"
+msgid "a few minutes to load the explosives. I hope you run fast."
+msgstr ""
+
+#. FLICS/04F.TXT frame 230 (4/9)
+msgctxt "movie 04F:230"
+msgid "Okay."
+msgstr ""
+
+#. FLICS/04F.TXT frame 290 (5/9)
+msgctxt "movie 04F:290"
+msgid "Down to the last wire, Captain. Get set ..."
+msgstr ""
+
+#. FLICS/04F.TXT frame 350 (6/9)
+msgctxt "movie 04F:350"
+msgid "Troopers!"
+msgstr ""
+
+#. FLICS/04F.TXT frame 410 (7/9)
+msgctxt "movie 04F:410"
+msgid "Troopers everywhere! We've been set up. There's no way"
+msgstr ""
+
+#. FLICS/04F.TXT frame 470 (8/9)
+msgctxt "movie 04F:470"
+msgid "I'm gonna be able to make it out of here, Captain! "
+msgstr ""
+
+#. FLICS/04F.TXT frame 530 (9/9)
+msgctxt "movie 04F:530"
+msgid "I'm taking the screen out now ..."
+msgstr ""
+
+#. FLICS/04G.TXT frame 60 (1/10)
+msgctxt "movie 04G:60"
+msgid "Things haven't been this hot since that mission in Madrid!  "
+msgstr ""
+
+#. FLICS/04G.TXT frame 120 (2/10)
+msgctxt "movie 04G:120"
+msgid "Get to the nearest jump pad, Tin Man! I'm doing what I can...  "
+msgstr ""
+
+#. FLICS/04G.TXT frame 180 (3/10)
+msgctxt "movie 04G:180"
+msgid "I've got multiple sniffers snapping at my heels! Wait!  "
+msgstr ""
+
+#. FLICS/04G.TXT frame 240 (4/10)
+msgctxt "movie 04G:240"
+msgid "Oh no... Damn it...Come on baby, come on baby..."
+msgstr ""
+
+#. FLICS/04G.TXT frame 300 (5/10)
+msgctxt "movie 04G:300"
+msgid "That was too close!"
+msgstr ""
+
+#. FLICS/04G.TXT frame 360 (6/10)
+msgctxt "movie 04G:360"
+msgid "I backfed their com signals into their power grid."
+msgstr ""
+
+#. FLICS/04G.TXT frame 420 (7/10)
+msgctxt "movie 04G:420"
+msgid "Should send `em enough static for our relays to hold."
+msgstr ""
+
+#. FLICS/04G.TXT frame 480 (8/10)
+msgctxt "movie 04G:480"
+msgid "Put your thrusters in it, you're on a sinking ship!"
+msgstr ""
+
+#. FLICS/04G.TXT frame 540 (9/10)
+msgctxt "movie 04G:540"
+msgid "Get to the pad on level 4 fast! I'm trying to outrun"
+msgstr ""
+
+#. FLICS/04G.TXT frame 600 (10/10)
+msgctxt "movie 04G:600"
+msgid "the entire Consortium gadget brigade. Wizard, out!"
+msgstr ""
+
+#. FLICS/04H.TXT frame 100 (1/7)
+msgctxt "movie 04H:100"
+msgid "Chairman Draygan raised the reward for children who"
+msgstr ""
+
+#. FLICS/04H.TXT frame 160 (2/7)
+msgctxt "movie 04H:160"
+msgid "turn their parents in for crimes against the state."
+msgstr ""
+
+#. FLICS/04H.TXT frame 220 (3/7)
+msgctxt "movie 04H:220"
+msgid "The bounty rate jumped from 100 to 150 credits,"
+msgstr ""
+
+#. FLICS/04H.TXT frame 280 (4/7)
+msgctxt "movie 04H:280"
+msgid "and additional gifts for other family members turned in."
+msgstr ""
+
+#. FLICS/04H.TXT frame 340 (5/7)
+msgctxt "movie 04H:340"
+msgid "Many Senators feel the measure is an excessive expense."
+msgstr ""
+
+#. FLICS/04H.TXT frame 400 (6/7)
+msgctxt "movie 04H:400"
+msgid "The Chairman stated that it is cheaper to ferret out "
+msgstr ""
+
+#. FLICS/04H.TXT frame 460 (7/7)
+msgctxt "movie 04H:460"
+msgid "criminals before they commit crimes. Way to go, Mr. Chairman!"
+msgstr ""

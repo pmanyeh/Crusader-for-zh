@@ -1,0 +1,190 @@
+# Crusader: No Remorse — zh_TW (flics/m13.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/13A.TXT frame 20 (1/6)
+msgctxt "movie 13A:20"
+msgid "Hey, Tin Man.  "
+msgstr ""
+
+#. FLICS/13A.TXT frame 70 (2/6)
+msgctxt "movie 13A:70"
+msgid "Know of anyone to buy some slightly used electronics?"
+msgstr ""
+
+#. FLICS/13A.TXT frame 140 (3/6)
+msgctxt "movie 13A:140"
+msgid "I'm about to turn in my hacker's card, let me tell you.  "
+msgstr ""
+
+#. FLICS/13A.TXT frame 200 (4/6)
+msgctxt "movie 13A:200"
+msgid "I think I got hit by every sniffer the Consortium has.  "
+msgstr ""
+
+#. FLICS/13A.TXT frame 260 (5/6)
+msgctxt "movie 13A:260"
+msgid "Fried our communication. I had switched everything out "
+msgstr ""
+
+#. FLICS/13A.TXT frame 320 (6/6)
+msgctxt "movie 13A:320"
+msgid "on account of our spying Sergeant, too..."
+msgstr ""
+
+#. FLICS/13C.TXT frame 0 (1/7)
+msgctxt "movie 13C:0"
+msgid "No rest for the wicked, Captain.  "
+msgstr ""
+
+#. FLICS/13C.TXT frame 60 (2/7)
+msgctxt "movie 13C:60"
+msgid "I just got word that Colonel Ely is still alive.  "
+msgstr ""
+
+#. FLICS/13C.TXT frame 120 (3/7)
+msgctxt "movie 13C:120"
+msgid "He's for termination, but we might be able to get him.  "
+msgstr ""
+
+#. FLICS/13C.TXT frame 190 (4/7)
+msgctxt "movie 13C:190"
+msgid "I just don't think Cardova is up to it right now."
+msgstr ""
+
+#. FLICS/13C.TXT frame 260 (5/7)
+msgctxt "movie 13C:260"
+msgid "I can't send someone in with you... no manpower.  "
+msgstr ""
+
+#. FLICS/13C.TXT frame 320 (6/7)
+msgctxt "movie 13C:320"
+msgid "Make this one count, Captain...  "
+msgstr ""
+
+#. FLICS/13C.TXT frame 370 (7/7)
+msgctxt "movie 13C:370"
+msgid "I don't want to lose another good soldier."
+msgstr ""
+
+#. FLICS/13D.TXT frame 90 (1/16)
+msgctxt "movie 13D:90"
+msgid "What's the status on our traitor, Lieutenant?"
+msgstr ""
+
+#. FLICS/13D.TXT frame 150 (2/16)
+msgctxt "movie 13D:150"
+msgid "I trust you realize that the Chairman has a personal "
+msgstr ""
+
+#. FLICS/13D.TXT frame 210 (3/16)
+msgctxt "movie 13D:210"
+msgid "interest in the fate of this rogue Silencer. "
+msgstr ""
+
+#. FLICS/13D.TXT frame 270 (4/16)
+msgctxt "movie 13D:270"
+msgid "Captain, what a surprise. I seem to have under-estimated "
+msgstr ""
+
+#. FLICS/13D.TXT frame 330 (5/16)
+msgctxt "movie 13D:330"
+msgid "you again. Or, more appropriately, I seem to have "
+msgstr ""
+
+#. FLICS/13D.TXT frame 390 (6/16)
+msgctxt "movie 13D:390"
+msgid "over-estimated my soldiers. But, "
+msgstr ""
+
+#. FLICS/13D.TXT frame 450 (7/16)
+msgctxt "movie 13D:450"
+msgid "no matter. I know when to cut my losses and run."
+msgstr ""
+
+#. FLICS/13D.TXT frame 510 (8/16)
+msgctxt "movie 13D:510"
+msgid "Of course this necessitates covering my tracks here,"
+msgstr ""
+
+#. FLICS/13D.TXT frame 570 (9/16)
+msgctxt "movie 13D:570"
+msgid "which should also be useful in convincing Central that"
+msgstr ""
+
+#. FLICS/13D.TXT frame 630 (10/16)
+msgctxt "movie 13D:630"
+msgid "you really were the spy after all."
+msgstr ""
+
+#. FLICS/13D.TXT frame 690 (11/16)
+msgctxt "movie 13D:690"
+msgid "I trust you said your good-byes before you departed."
+msgstr ""
+
+#. FLICS/13D.TXT frame 740 (12/16)
+msgctxt "movie 13D:740"
+msgid "There won't be anything left when the Blast PAC goes off."
+msgstr ""
+
+#. FLICS/13D.TXT frame 800 (13/16)
+msgctxt "movie 13D:800"
+msgid "It is too bad that you chose to side with the Resistance.  "
+msgstr ""
+
+#. FLICS/13D.TXT frame 860 (14/16)
+msgctxt "movie 13D:860"
+msgid "The Consortium is a far more lucrative investment."
+msgstr ""
+
+#. FLICS/13D.TXT frame 920 (15/16)
+msgctxt "movie 13D:920"
+msgid "So long, Captain."
+msgstr ""
+
+#. FLICS/13D.TXT frame 980 (16/16)
+msgctxt "movie 13D:980"
+msgid "It was fun while it lasted..."
+msgstr ""
+
+#. FLICS/13E.TXT frame 0 (1/5)
+msgctxt "movie 13E:0"
+msgid "Captain!"
+msgstr ""
+
+#. FLICS/13E.TXT frame 60 (2/5)
+msgctxt "movie 13E:60"
+msgid "Get me out of here! Major Vargas is a spy!"
+msgstr ""
+
+#. FLICS/13E.TXT frame 120 (3/5)
+msgctxt "movie 13E:120"
+msgid "She'll destroy the entire unit if we don't stop her!"
+msgstr ""
+
+#. FLICS/13E.TXT frame 180 (4/5)
+msgctxt "movie 13E:180"
+msgid "If she makes it back, the Resistance has no chance."
+msgstr ""
+
+#. FLICS/13E.TXT frame 250 (5/5)
+msgctxt "movie 13E:250"
+msgid "Come on let's go!!"
+msgstr ""
+
+#. FLICS/13F.TXT frame 0 (1/2)
+msgctxt "movie 13F:0"
+msgid "One nice thing about being in this particular cell...  "
+msgstr ""
+
+#. FLICS/13F.TXT frame 60 (2/2)
+msgctxt "movie 13F:60"
+msgid "I figured out the code. I've got a score with Vargas!"
+msgstr ""

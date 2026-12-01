@@ -1,0 +1,275 @@
+# Crusader: No Remorse — zh_TW (flics/m15.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/15A.TXT frame 20 (1/23)
+msgctxt "movie 15A:20"
+msgid "I don't understand, Major, how an officer of your caliber "
+msgstr ""
+
+#. FLICS/15A.TXT frame 80 (2/23)
+msgctxt "movie 15A:80"
+msgid "has consistently failed to eliminate this traitor."
+msgstr ""
+
+#. FLICS/15A.TXT frame 140 (3/23)
+msgctxt "movie 15A:140"
+msgid "With all the firepower of the Consortium at your disposal,"
+msgstr ""
+
+#. FLICS/15A.TXT frame 200 (4/23)
+msgctxt "movie 15A:200"
+msgid "it is hard to give credit to the reports that this... "
+msgstr ""
+
+#. FLICS/15A.TXT frame 260 (5/23)
+msgctxt "movie 15A:260"
+msgid "rogue Silencer is, even now, aboard the Vigilance Platform."
+msgstr ""
+
+#. FLICS/15A.TXT frame 320 (6/23)
+msgctxt "movie 15A:320"
+msgid "However, given the state of the"
+msgstr ""
+
+#. FLICS/15A.TXT frame 380 (7/23)
+msgctxt "movie 15A:380"
+msgid "shuttle launch pad, I must concede that it is true."
+msgstr ""
+
+#. FLICS/15A.TXT frame 440 (8/23)
+msgctxt "movie 15A:440"
+msgid "I'm finding it exceedingly hard to "
+msgstr ""
+
+#. FLICS/15A.TXT frame 500 (9/23)
+msgctxt "movie 15A:500"
+msgid "justify to the Appropriations Committee the money "
+msgstr ""
+
+#. FLICS/15A.TXT frame 560 (10/23)
+msgctxt "movie 15A:560"
+msgid "we have spent on you, Major. I fear the President "
+msgstr ""
+
+#. FLICS/15A.TXT frame 620 (11/23)
+msgctxt "movie 15A:620"
+msgid "is beginning to think that you were an ..."
+msgstr ""
+
+#. FLICS/15A.TXT frame 680 (12/23)
+msgctxt "movie 15A:680"
+msgid "unwise investment. "
+msgstr ""
+
+#. FLICS/15A.TXT frame 740 (13/23)
+msgctxt "movie 15A:740"
+msgid "However, if you are able to secure the Platform "
+msgstr ""
+
+#. FLICS/15A.TXT frame 800 (14/23)
+msgctxt "movie 15A:800"
+msgid "from this threat, I should have little trouble insuring "
+msgstr ""
+
+#. FLICS/15A.TXT frame 860 (15/23)
+msgctxt "movie 15A:860"
+msgid "that no one seeks to liquidate any investments...  "
+msgstr ""
+
+#. FLICS/15A.TXT frame 940 (16/23)
+msgctxt "movie 15A:940"
+msgid "prematurely."
+msgstr ""
+
+#. FLICS/15A.TXT frame 980 (17/23)
+msgctxt "movie 15A:980"
+msgid "Do I make myself clear?"
+msgstr ""
+
+#. FLICS/15A.TXT frame 1025 (18/23)
+msgctxt "movie 15A:1025"
+msgid "Crystal clear, Chairman Draygan. For the record, "
+msgstr ""
+
+#. FLICS/15A.TXT frame 1085 (19/23)
+msgctxt "movie 15A:1085"
+msgid "I fully appreciate the patronage of the Consortium."
+msgstr ""
+
+#. FLICS/15A.TXT frame 1145 (20/23)
+msgctxt "movie 15A:1145"
+msgid "I can prove that it`s still economically feasible to "
+msgstr ""
+
+#. FLICS/15A.TXT frame 1205 (21/23)
+msgctxt "movie 15A:1205"
+msgid "support your investment. I shall not disappoint you "
+msgstr ""
+
+#. FLICS/15A.TXT frame 1265 (22/23)
+msgctxt "movie 15A:1265"
+msgid "a second time."
+msgstr ""
+
+#. FLICS/15A.TXT frame 1325 (23/23)
+msgctxt "movie 15A:1325"
+msgid "That's right, Major."
+msgstr ""
+
+#. FLICS/15B.TXT frame 50 (1/5)
+msgctxt "movie 15B:50"
+msgid "It is imperative that you make your way to the weapon "
+msgstr ""
+
+#. FLICS/15B.TXT frame 110 (2/5)
+msgctxt "movie 15B:110"
+msgid "control system on level seven, Captain. The Consortium "
+msgstr ""
+
+#. FLICS/15B.TXT frame 170 (3/5)
+msgctxt "movie 15B:170"
+msgid "is commencing lock-on procedures for Kiev.  "
+msgstr ""
+
+#. FLICS/15B.TXT frame 230 (4/5)
+msgctxt "movie 15B:230"
+msgid "Take out the control computers, thereby the satellites."
+msgstr ""
+
+#. FLICS/15B.TXT frame 290 (5/5)
+msgctxt "movie 15B:290"
+msgid "Time is of the essence.  Maxis, out."
+msgstr ""
+
+#. FLICS/15C.TXT frame 60 (1/4)
+msgctxt "movie 15C:60"
+msgid "We miscalculated the Consortium's timetable, Captain."
+msgstr ""
+
+#. FLICS/15C.TXT frame 120 (2/4)
+msgctxt "movie 15C:120"
+msgid "Kiev... did not survive the Chairman's retribution.  "
+msgstr ""
+
+#. FLICS/15C.TXT frame 200 (3/4)
+msgctxt "movie 15C:200"
+msgid "If our calculations are correct, you have little time"
+msgstr ""
+
+#. FLICS/15C.TXT frame 260 (4/4)
+msgctxt "movie 15C:260"
+msgid "to get there before we lose another city.  Maxis, out."
+msgstr ""
+
+#. FLICS/15D.TXT frame 50 (1/11)
+msgctxt "movie 15D:50"
+msgid "Excellent work. We broke the Consortium stranglehold."
+msgstr ""
+
+#. FLICS/15D.TXT frame 110 (2/11)
+msgctxt "movie 15D:110"
+msgid "To insure that we bring their plans to a complete halt,"
+msgstr ""
+
+#. FLICS/15D.TXT frame 170 (3/11)
+msgctxt "movie 15D:170"
+msgid "you must destroy the entire Platform."
+msgstr ""
+
+#. FLICS/15D.TXT frame 230 (4/11)
+msgctxt "movie 15D:230"
+msgid "According to our scientists, the weakest point is its"
+msgstr ""
+
+#. FLICS/15D.TXT frame 290 (5/11)
+msgctxt "movie 15D:290"
+msgid "coolant system in the engineering section on level nine."
+msgstr ""
+
+#. FLICS/15D.TXT frame 350 (6/11)
+msgctxt "movie 15D:350"
+msgid "With the coolant system damaged or destroyed, "
+msgstr ""
+
+#. FLICS/15D.TXT frame 410 (7/11)
+msgctxt "movie 15D:410"
+msgid "the lithium power core will quickly go super-critical."
+msgstr ""
+
+#. FLICS/15D.TXT frame 470 (8/11)
+msgctxt "movie 15D:470"
+msgid "This will leave you only minutes to reach the life pods"
+msgstr ""
+
+#. FLICS/15D.TXT frame 530 (9/11)
+msgctxt "movie 15D:530"
+msgid "on level twelve. I wish there was another way to assure"
+msgstr ""
+
+#. FLICS/15D.TXT frame 590 (10/11)
+msgctxt "movie 15D:590"
+msgid "the Consortium's downfall, Captain. But there isn't.  "
+msgstr ""
+
+#. FLICS/15D.TXT frame 650 (11/11)
+msgctxt "movie 15D:650"
+msgid "Good luck.  Maxis, out."
+msgstr ""
+
+#. FLICS/15E.TXT frame 50 (1/10)
+msgctxt "movie 15E:50"
+msgid "We just keep running into each other in strange places,"
+msgstr ""
+
+#. FLICS/15E.TXT frame 110 (2/10)
+msgctxt "movie 15E:110"
+msgid "don't we, Captain? You realize, that -- thanks to you --"
+msgstr ""
+
+#. FLICS/15E.TXT frame 170 (3/10)
+msgctxt "movie 15E:170"
+msgid "my future with the WEC and the Resistance is finished."
+msgstr ""
+
+#. FLICS/15E.TXT frame 230 (4/10)
+msgctxt "movie 15E:230"
+msgid "However, I know of several out-of-the-way places"
+msgstr ""
+
+#. FLICS/15E.TXT frame 290 (5/10)
+msgctxt "movie 15E:290"
+msgid "where a woman with money can live like a queen."
+msgstr ""
+
+#. FLICS/15E.TXT frame 350 (6/10)
+msgctxt "movie 15E:350"
+msgid "And that's just exactly what I intend to do... "
+msgstr ""
+
+#. FLICS/15E.TXT frame 410 (7/10)
+msgctxt "movie 15E:410"
+msgid "after I get rid of you. There's just one "
+msgstr ""
+
+#. FLICS/15E.TXT frame 470 (8/10)
+msgctxt "movie 15E:470"
+msgid "life pod left, Silencer, and I have "
+msgstr ""
+
+#. FLICS/15E.TXT frame 530 (9/10)
+msgctxt "movie 15E:530"
+msgid "the access card. So let's settle this, "
+msgstr ""
+
+#. FLICS/15E.TXT frame 590 (10/10)
+msgctxt "movie 15E:590"
+msgid "once and for all..."
+msgstr ""

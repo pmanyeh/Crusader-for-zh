@@ -1,0 +1,260 @@
+# Crusader: No Remorse — zh_TW (flics/m07.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Remorse zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/07A.TXT frame 100 (1/8)
+msgctxt "movie 07A:100"
+msgid "We detected another message while you were on your mission."
+msgstr ""
+
+#. FLICS/07A.TXT frame 160 (2/8)
+msgctxt "movie 07A:160"
+msgid "Its point of origin was somewhere within your base."
+msgstr ""
+
+#. FLICS/07A.TXT frame 220 (3/8)
+msgctxt "movie 07A:220"
+msgid "We are still unable to determine the termination point."
+msgstr ""
+
+#. FLICS/07A.TXT frame 280 (4/8)
+msgctxt "movie 07A:280"
+msgid "Hoping to find the equipment used to send the message,"
+msgstr ""
+
+#. FLICS/07A.TXT frame 340 (5/8)
+msgctxt "movie 07A:340"
+msgid "I dispatched a Security team to do a sweep of your base."
+msgstr ""
+
+#. FLICS/07A.TXT frame 400 (6/8)
+msgctxt "movie 07A:400"
+msgid "Unfortunately, they were unable to come up with anything."
+msgstr ""
+
+#. FLICS/07A.TXT frame 490 (7/8)
+msgctxt "movie 07A:490"
+msgid "Keep looking, Captain. It's only a matter of time before "
+msgstr ""
+
+#. FLICS/07A.TXT frame 550 (8/8)
+msgctxt "movie 07A:550"
+msgid "our quarry gets complacent and slips up. Maxis, out."
+msgstr ""
+
+#. FLICS/07B.TXT frame 40 (1/7)
+msgctxt "movie 07B:40"
+msgid "And here I thought administrative work would be boring. "
+msgstr ""
+
+#. FLICS/07B.TXT frame 100 (2/7)
+msgctxt "movie 07B:100"
+msgid "But I'll tell you, it never seems to be boring around here."
+msgstr ""
+
+#. FLICS/07B.TXT frame 230 (3/7)
+msgctxt "movie 07B:230"
+msgid "While you were on your mission, Central sent a Security team "
+msgstr ""
+
+#. FLICS/07B.TXT frame 290 (4/7)
+msgctxt "movie 07B:290"
+msgid "to scan the entire base. And they never said word one about "
+msgstr ""
+
+#. FLICS/07B.TXT frame 350 (5/7)
+msgctxt "movie 07B:350"
+msgid "why they were here, either."
+msgstr ""
+
+#. FLICS/07B.TXT frame 410 (6/7)
+msgctxt "movie 07B:410"
+msgid "But whatever they were looking for, they didn't find it."
+msgstr ""
+
+#. FLICS/07B.TXT frame 470 (7/7)
+msgctxt "movie 07B:470"
+msgid "I really hate being kept outside the loop."
+msgstr ""
+
+#. FLICS/07C.TXT frame 0 (1/9)
+msgctxt "movie 07C:0"
+msgid "Sorry about the problems at the end of the last mission.  "
+msgstr ""
+
+#. FLICS/07C.TXT frame 60 (2/9)
+msgctxt "movie 07C:60"
+msgid "The Colonel insisted I bring you straight back here.  "
+msgstr ""
+
+#. FLICS/07C.TXT frame 120 (3/9)
+msgctxt "movie 07C:120"
+msgid "Just do as you're told, Wizard. Thank you very much."
+msgstr ""
+
+#. FLICS/07C.TXT frame 180 (4/9)
+msgctxt "movie 07C:180"
+msgid "I'd complain. You're entitled to a little R and R."
+msgstr ""
+
+#. FLICS/07C.TXT frame 240 (5/9)
+msgctxt "movie 07C:240"
+msgid "Don't think I didn't warn him that sniffers were on my trail.  "
+msgstr ""
+
+#. FLICS/07C.TXT frame 300 (6/9)
+msgctxt "movie 07C:300"
+msgid "They grabbed your signal. But there was never a sniffer"
+msgstr ""
+
+#. FLICS/07C.TXT frame 360 (7/9)
+msgctxt "movie 07C:360"
+msgid "who could re-weave electrons faster than me.  "
+msgstr ""
+
+#. FLICS/07C.TXT frame 420 (8/9)
+msgctxt "movie 07C:420"
+msgid "I pulled you back in before they knew what was going on.  "
+msgstr ""
+
+#. FLICS/07C.TXT frame 480 (9/9)
+msgctxt "movie 07C:480"
+msgid "Am I the \"extraction specialist\" or what?"
+msgstr ""
+
+#. FLICS/07D.TXT frame 10 (1/10)
+msgctxt "movie 07D:10"
+msgid "We'll be making a preemptive strike on the WEC stockpile "
+msgstr ""
+
+#. FLICS/07D.TXT frame 70 (2/10)
+msgctxt "movie 07D:70"
+msgid "of nerve gas this time, Captain. Reaves will insert you"
+msgstr ""
+
+#. FLICS/07D.TXT frame 130 (3/10)
+msgctxt "movie 07D:130"
+msgid "you into the main storage facility with a Fusion PAC."
+msgstr ""
+
+#. FLICS/07D.TXT frame 180 (4/10)
+msgctxt "movie 07D:180"
+msgid "Plant it on the containment unit, and everything will blow."
+msgstr ""
+
+#. FLICS/07D.TXT frame 240 (5/10)
+msgctxt "movie 07D:240"
+msgid "Our scientists assure us that the ensuing fireball will "
+msgstr ""
+
+#. FLICS/07D.TXT frame 300 (6/10)
+msgctxt "movie 07D:300"
+msgid "totally combust the toxin, rendering it harmless."
+msgstr ""
+
+#. FLICS/07D.TXT frame 360 (7/10)
+msgctxt "movie 07D:360"
+msgid "However, we won't detonate the PAC until all our units"
+msgstr ""
+
+#. FLICS/07D.TXT frame 420 (8/10)
+msgctxt "movie 07D:420"
+msgid "have evacuated the area."
+msgstr ""
+
+#. FLICS/07D.TXT frame 480 (9/10)
+msgctxt "movie 07D:480"
+msgid "They'll assume that Snell has talked. They expect us."
+msgstr ""
+
+#. FLICS/07D.TXT frame 540 (10/10)
+msgctxt "movie 07D:540"
+msgid "We get one shot at this, Captain. Make it count."
+msgstr ""
+
+#. FLICS/07E.TXT frame 60 (1/6)
+msgctxt "movie 07E:60"
+msgid "We're in trouble! They've figured out my hocus pocus."
+msgstr ""
+
+#. FLICS/07E.TXT frame 120 (2/6)
+msgctxt "movie 07E:120"
+msgid "They've cut the access lines to almost all jump pads."
+msgstr ""
+
+#. FLICS/07E.TXT frame 180 (3/6)
+msgctxt "movie 07E:180"
+msgid "I've managed to convince them that your insertion jump pad`s"
+msgstr ""
+
+#. FLICS/07E.TXT frame 240 (4/6)
+msgctxt "movie 07E:240"
+msgid "already been taken care of. I'm juicing it now. "
+msgstr ""
+
+#. FLICS/07E.TXT frame 300 (5/6)
+msgctxt "movie 07E:300"
+msgid "The Colonel has sent the Fall Back signal to our troops."
+msgstr ""
+
+#. FLICS/07E.TXT frame 360 (6/6)
+msgctxt "movie 07E:360"
+msgid "It's all I can do. Get over there now! Wizard, out."
+msgstr ""
+
+#. FLICS/07F.TXT frame 100 (1/10)
+msgctxt "movie 07F:100"
+msgid "Though many citizens have reported seeing a bright flash "
+msgstr ""
+
+#. FLICS/07F.TXT frame 160 (2/10)
+msgctxt "movie 07F:160"
+msgid "in the vicinity of Powell Military Base, the government"
+msgstr ""
+
+#. FLICS/07F.TXT frame 220 (3/10)
+msgctxt "movie 07F:220"
+msgid "has issued a statement that nothing serious happened."
+msgstr ""
+
+#. FLICS/07F.TXT frame 280 (4/10)
+msgctxt "movie 07F:280"
+msgid "Early reports by alarmists claiming to have witnessed a"
+msgstr ""
+
+#. FLICS/07F.TXT frame 340 (5/10)
+msgctxt "movie 07F:340"
+msgid "small mushroom cloud over the base were wholly inaccurate,"
+msgstr ""
+
+#. FLICS/07F.TXT frame 400 (6/10)
+msgctxt "movie 07F:400"
+msgid "as our spokesperson has confirmed that it was actually "
+msgstr ""
+
+#. FLICS/07F.TXT frame 460 (7/10)
+msgctxt "movie 07F:460"
+msgid "the remnants of the fireworks display the base was hosting "
+msgstr ""
+
+#. FLICS/07F.TXT frame 520 (8/10)
+msgctxt "movie 07F:520"
+msgid "to celebrate recent Consortium victories over the Resistance."
+msgstr ""
+
+#. FLICS/07F.TXT frame 560 (9/10)
+msgctxt "movie 07F:560"
+msgid "Unfortunately, due to a small accident, the base will be "
+msgstr ""
+
+#. FLICS/07F.TXT frame 620 (10/10)
+msgctxt "movie 07F:620"
+msgid "closed to the public for the next two years."
+msgstr ""

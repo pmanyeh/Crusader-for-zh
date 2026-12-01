@@ -1,0 +1,240 @@
+# Crusader: No Regret — zh_TW (flics/m08.po)
+msgid ""
+msgstr ""
+"Project-Id-Version: Crusader: No Regret zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"X-Generator: crusader cru_catalog.py\n"
+
+
+#. FLICS/08A.IFF frame 30 (1/8)
+msgctxt "movie 08A:30"
+msgid "Leach faked that transmission, the whole thing, "
+msgstr ""
+
+#. FLICS/08A.IFF frame 65 (2/8)
+msgctxt "movie 08A:65"
+msgid "just so she could trap us. And we fell for it. "
+msgstr ""
+
+#. FLICS/08A.IFF frame 101 (3/8)
+msgctxt "movie 08A:101"
+msgid "We can't give up now. A troop transport "
+msgstr ""
+
+#. FLICS/08A.IFF frame 142 (4/8)
+msgctxt "movie 08A:142"
+msgid "with a squadron of Enforcers will arrive shortly."
+msgstr ""
+
+#. FLICS/08A.IFF frame 181 (5/8)
+msgctxt "movie 08A:181"
+msgid "Captain, if you can get to the Lunar Defense Battery"
+msgstr ""
+
+#. FLICS/08A.IFF frame 282 (6/8)
+msgctxt "movie 08A:282"
+msgid "you can take out that ship before it lands."
+msgstr ""
+
+#. FLICS/08A.IFF frame 320 (7/8)
+msgctxt "movie 08A:320"
+msgid "Shepherd and I will draw the LMC's attention."
+msgstr ""
+
+#. FLICS/08A.IFF frame 376 (8/8)
+msgctxt "movie 08A:376"
+msgid "It's all or nothing now, Captain."
+msgstr ""
+
+#. FLICS/08B.IFF frame 83 (1/6)
+msgctxt "movie 08B:83"
+msgid "Heavily guarded area ahead, Captain. "
+msgstr ""
+
+#. FLICS/08B.IFF frame 120 (2/6)
+msgctxt "movie 08B:120"
+msgid "But there's a secret passage to the north. "
+msgstr ""
+
+#. FLICS/08B.IFF frame 162 (3/6)
+msgctxt "movie 08B:162"
+msgid "Use passcode 1 - 3 - 8."
+msgstr ""
+
+#. FLICS/08B.IFF frame 213 (4/6)
+msgctxt "movie 08B:213"
+msgid "I hope you'll be in range of that gun soon, "
+msgstr ""
+
+#. FLICS/08B.IFF frame 242 (5/6)
+msgctxt "movie 08B:242"
+msgid "because that troop transport is almost here."
+msgstr ""
+
+#. FLICS/08B.IFF frame 284 (6/6)
+msgctxt "movie 08B:284"
+msgid "Ely out."
+msgstr ""
+
+#. FLICS/08C.IFF frame 74 (1/6)
+msgctxt "movie 08C:74"
+msgid "Things are getting hotter down here."
+msgstr ""
+
+#. FLICS/08C.IFF frame 99 (2/6)
+msgctxt "movie 08C:99"
+msgid "You'll need to put it in a higher gear "
+msgstr ""
+
+#. FLICS/08C.IFF frame 116 (3/6)
+msgctxt "movie 08C:116"
+msgid "if you want to stop them."
+msgstr ""
+
+#. FLICS/08C.IFF frame 137 (4/6)
+msgctxt "movie 08C:137"
+msgid "That ship is on final approach, "
+msgstr ""
+
+#. FLICS/08C.IFF frame 158 (5/6)
+msgctxt "movie 08C:158"
+msgid "so you've only got minutes!"
+msgstr ""
+
+#. FLICS/08C.IFF frame 183 (6/6)
+msgctxt "movie 08C:183"
+msgid "Ely out."
+msgstr ""
+
+#. FLICS/08D.IFF frame 75 (1/4)
+msgctxt "movie 08D:75"
+msgid "Captain, it's too late."
+msgstr ""
+
+#. FLICS/08D.IFF frame 128 (2/4)
+msgctxt "movie 08D:128"
+msgid "You didn't make it in on time."
+msgstr ""
+
+#. FLICS/08D.IFF frame 154 (3/4)
+msgctxt "movie 08D:154"
+msgid "The transport has landed ..."
+msgstr ""
+
+#. FLICS/08D.IFF frame 179 (4/4)
+msgctxt "movie 08D:179"
+msgid "We're being overrun ..."
+msgstr ""
+
+#. FLICS/08E.IFF frame 93 (1/6)
+msgctxt "movie 08E:93"
+msgid "Good work, Captain."
+msgstr ""
+
+#. FLICS/08E.IFF frame 132 (2/6)
+msgctxt "movie 08E:132"
+msgid "But I've got a bad feeling about this."
+msgstr ""
+
+#. FLICS/08E.IFF frame 175 (3/6)
+msgctxt "movie 08E:175"
+msgid "That was a little too easy."
+msgstr ""
+
+#. FLICS/08E.IFF frame 213 (4/6)
+msgctxt "movie 08E:213"
+msgid "Board the tram and I'll contact you there as soon "
+msgstr ""
+
+#. FLICS/08E.IFF frame 241 (5/6)
+msgctxt "movie 08E:241"
+msgid "as I find out more."
+msgstr ""
+
+#. FLICS/08E.IFF frame 268 (6/6)
+msgctxt "movie 08E:268"
+msgid "Stay sharp! Ely out."
+msgstr ""
+
+#. FLICS/08F.IFF frame 262 (1/16)
+msgctxt "movie 08F:262"
+msgid "You wanted to see me, Chairman Draygan?"
+msgstr ""
+
+#. FLICS/08F.IFF frame 340 (2/16)
+msgctxt "movie 08F:340"
+msgid "Sir, you wanted to see me?"
+msgstr ""
+
+#. FLICS/08F.IFF frame 394 (3/16)
+msgctxt "movie 08F:394"
+msgid "Yes, Director Leach."
+msgstr ""
+
+#. FLICS/08F.IFF frame 434 (4/16)
+msgctxt "movie 08F:434"
+msgid "Due to your inability to bring order to this base,"
+msgstr ""
+
+#. FLICS/08F.IFF frame 496 (5/16)
+msgctxt "movie 08F:496"
+msgid "the Consortium has decided to offer you early retirement."
+msgstr ""
+
+#. FLICS/08F.IFF frame 593 (6/16)
+msgctxt "movie 08F:593"
+msgid "What?"
+msgstr ""
+
+#. FLICS/08F.IFF frame 686 (7/16)
+msgctxt "movie 08F:686"
+msgid "Let me go of me!"
+msgstr ""
+
+#. FLICS/08F.IFF frame 771 (8/16)
+msgctxt "movie 08F:771"
+msgid "Let me go!"
+msgstr ""
+
+#. FLICS/08F.IFF frame 794 (9/16)
+msgctxt "movie 08F:794"
+msgid "I said let me go!"
+msgstr ""
+
+#. FLICS/08F.IFF frame 940 (10/16)
+msgctxt "movie 08F:940"
+msgid "Chairman Draygan, what are you doing?"
+msgstr ""
+
+#. FLICS/08F.IFF frame 985 (11/16)
+msgctxt "movie 08F:985"
+msgid "Putting an end to this rebel problem once and for all."
+msgstr ""
+
+#. FLICS/08F.IFF frame 1044 (12/16)
+msgctxt "movie 08F:1044"
+msgid "But you'll destroy the Lunar Base!"
+msgstr ""
+
+#. FLICS/08F.IFF frame 1103 (13/16)
+msgctxt "movie 08F:1103"
+msgid "Exactly! Take her away!"
+msgstr ""
+
+#. FLICS/08F.IFF frame 1186 (14/16)
+msgctxt "movie 08F:1186"
+msgid "You can't do this! President Gauthier will hear of this!"
+msgstr ""
+
+#. FLICS/08F.IFF frame 1262 (15/16)
+msgctxt "movie 08F:1262"
+msgid "Not where you are going, Director."
+msgstr ""
+
+#. FLICS/08F.IFF frame 1410 (16/16)
+msgctxt "movie 08F:1410"
+msgid "Au revoir, you little rebels."
+msgstr ""

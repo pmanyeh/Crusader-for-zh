@@ -12,299 +12,299 @@ msgstr ""
 #. FLICS/03A.IFF frame 171 (1/11)
 msgctxt "movie 03A:171"
 msgid "Hello, Captain."
-msgstr ""
+msgstr "你好，上尉。"
 
 #. FLICS/03A.IFF frame 214 (2/11)
 msgctxt "movie 03A:214"
 msgid "I'm Lieutenant Colonel, Matt Shepherd, "
-msgstr ""
+msgstr "我是麥特・雪佛德中校，"
 
 #. FLICS/03A.IFF frame 241 (3/11)
 msgctxt "movie 03A:241"
 msgid "formerly of the LMC security forces."
-msgstr ""
+msgstr "曾隸屬 LMC 安全部隊。"
 
 #. FLICS/03A.IFF frame 279 (4/11)
 msgctxt "movie 03A:279"
 msgid "It's a good thing you're here."
-msgstr ""
+msgstr "你來了真是太好了。"
 
 #. FLICS/03A.IFF frame 305 (5/11)
 msgctxt "movie 03A:305"
 msgid "I've lost a lot of men, because of beefed up security."
-msgstr ""
+msgstr "敵人加強戒備，我折損了不少弟兄。"
 
 #. FLICS/03A.IFF frame 349 (6/11)
 msgctxt "movie 03A:349"
 msgid "My operatives can't make an unwatched move."
-msgstr ""
+msgstr "我的人一舉一動全都在監視之下。"
 
 #. FLICS/03A.IFF frame 391 (7/11)
 msgctxt "movie 03A:391"
 msgid "We need access to the Lunar Tubeway system. "
-msgstr ""
+msgstr "我們必須取得月球軌道車系統的存取權。"
 
 #. FLICS/03A.IFF frame 452 (8/11)
 msgctxt "movie 03A:452"
 msgid "This is a Trojan Horse program that'll let us"
-msgstr ""
+msgstr "這套特洛伊木馬程式能讓我們"
 
 #. FLICS/03A.IFF frame 482 (9/11)
 msgctxt "movie 03A:482"
 msgid "tap into the Tubeway control system."
-msgstr ""
+msgstr "滲透進軌道車系統的控制網路。"
 
 #. FLICS/03A.IFF frame 523 (10/11)
 msgctxt "movie 03A:523"
 msgid "Exit the elevator now and I'll contact you"
-msgstr ""
+msgstr "現在先出電梯，我稍後再聯絡你"
 
 #. FLICS/03A.IFF frame 556 (11/11)
 msgctxt "movie 03A:556"
 msgid "later with details."
-msgstr ""
+msgstr "告知行動細節。"
 
 #. FLICS/03B.IFF frame 112 (1/5)
 msgctxt "movie 03B:112"
 msgid "Captain!"
-msgstr ""
+msgstr "上尉！"
 
 #. FLICS/03B.IFF frame 130 (2/5)
 msgctxt "movie 03B:130"
 msgid "I located the Tubeway Guidance Terminal on level 3."
-msgstr ""
+msgstr "我找到第三層的軌道車系統導引終端機了。"
 
 #. FLICS/03B.IFF frame 181 (3/5)
 msgctxt "movie 03B:181"
 msgid "I'll be hacking in the LMC security net."
-msgstr ""
+msgstr "我會持續駭入 LMC 的安全網路。"
 
 #. FLICS/03B.IFF frame 224 (4/5)
 msgctxt "movie 03B:224"
 msgid "If there's a need-to-know, I'll holler."
-msgstr ""
+msgstr "一有重要情報，我就呼叫你。"
 
 #. FLICS/03B.IFF frame 288 (5/5)
 msgctxt "movie 03B:288"
 msgid "Good luck, Captain."
-msgstr ""
+msgstr "祝你好運，上尉。"
 
 #. FLICS/03C.IFF frame 119 (1/5)
 msgctxt "movie 03C:119"
 msgid "Director Leach is assembling a welcoming"
-msgstr ""
+msgstr "利奇總監正替你準備一場"
 
 #. FLICS/03C.IFF frame 144 (2/5)
 msgctxt "movie 03C:144"
 msgid "committee for you!"
-msgstr ""
+msgstr "盛大的「歡迎儀式」！"
 
 #. FLICS/03C.IFF frame 168 (3/5)
 msgctxt "movie 03C:168"
 msgid "Pulling a patrol of Vetrons from service ... "
-msgstr ""
+msgstr "她調動了一支巡邏中的維特隆機甲……"
 
 #. FLICS/03C.IFF frame 191 (4/5)
 msgctxt "movie 03C:191"
 msgid "moving them to level 2."
-msgstr ""
+msgstr "正往第二層移動。"
 
 #. FLICS/03C.IFF frame 222 (5/5)
 msgctxt "movie 03C:222"
 msgid "Take 'em out, Captain."
-msgstr ""
+msgstr "解決掉它們，上尉。"
 
 #. FLICS/03D.IFF frame 92 (1/8)
 msgctxt "movie 03D:92"
 msgid "You did a good job with those Vetrons, Captain."
-msgstr ""
+msgstr "那些維特隆機甲處理得真漂亮，上尉。"
 
 #. FLICS/03D.IFF frame 140 (2/8)
 msgctxt "movie 03D:140"
 msgid "I guess what they say is true ... "
-msgstr ""
+msgstr "看來外頭的傳言沒錯……"
 
 #. FLICS/03D.IFF frame 168 (3/8)
 msgctxt "movie 03D:168"
 msgid "send a Silencer in, and the job gets done."
-msgstr ""
+msgstr "派靜默者出馬，任務必定完成。"
 
 #. FLICS/03D.IFF frame 217 (4/8)
 msgctxt "movie 03D:217"
 msgid "My men can now move more freely."
-msgstr ""
+msgstr "我的人現在能更自由地行動了。"
 
 #. FLICS/03D.IFF frame 257 (5/8)
 msgctxt "movie 03D:257"
 msgid "Now get to the Guidance Terminal on level 3"
-msgstr ""
+msgstr "現在趕去第三層的導引終端機，"
 
 #. FLICS/03D.IFF frame 296 (6/8)
 msgctxt "movie 03D:296"
 msgid "and activate the program."
-msgstr ""
+msgstr "啟動那套程式。"
 
 #. FLICS/03D.IFF frame 321 (7/8)
 msgctxt "movie 03D:321"
 msgid "I'll contact you then."
-msgstr ""
+msgstr "到時候我再聯絡你。"
 
 #. FLICS/03D.IFF frame 346 (8/8)
 msgctxt "movie 03D:346"
 msgid "Shepherd out!"
-msgstr ""
+msgstr "雪佛德完畢！"
 
 #. FLICS/03E.IFF frame 73 (1/3)
 msgctxt "movie 03E:73"
 msgid "Captain, just blow open the air vent to your west!"
-msgstr ""
+msgstr "上尉，把你西邊的通風口炸開！"
 
 #. FLICS/03E.IFF frame 113 (2/3)
 msgctxt "movie 03E:113"
 msgid "You'll get out of this trap through the duct system. "
-msgstr ""
+msgstr "從通風管線就能逃出這個陷阱。"
 
 #. FLICS/03E.IFF frame 163 (3/3)
 msgctxt "movie 03E:163"
 msgid "Shepherd out."
-msgstr ""
+msgstr "雪佛德完畢。"
 
 #. FLICS/03F.IFF frame 88 (1/7)
 msgctxt "movie 03F:88"
 msgid "If you only had half the skill I'd expect of a Silencer,"
-msgstr ""
+msgstr "你要是真有靜默者應有的一半身手，"
 
 #. FLICS/03F.IFF frame 129 (2/7)
 msgctxt "movie 03F:129"
 msgid "you would've taken out all the Vetrons on level 2. "
-msgstr ""
+msgstr "早該把第二層的維特隆機甲全清光了。"
 
 #. FLICS/03F.IFF frame 183 (3/7)
 msgctxt "movie 03F:183"
 msgid "Hopefully, our next patrol won't encounter them."
-msgstr ""
+msgstr "但願我們下一支巡邏隊別撞上它們。"
 
 #. FLICS/03F.IFF frame 240 (4/7)
 msgctxt "movie 03F:240"
 msgid "Now get to the Guidance Terminal on level 3 "
-msgstr ""
+msgstr "現在趕去第三層的導引終端機，"
 
 #. FLICS/03F.IFF frame 271 (5/7)
 msgctxt "movie 03F:271"
 msgid "and activate the program."
-msgstr ""
+msgstr "啟動那套程式。"
 
 #. FLICS/03F.IFF frame 300 (6/7)
 msgctxt "movie 03F:300"
 msgid "I'll contact you then."
-msgstr ""
+msgstr "到時候我再聯絡你。"
 
 #. FLICS/03F.IFF frame 332 (7/7)
 msgctxt "movie 03F:332"
 msgid "Shepherd out."
-msgstr ""
+msgstr "雪佛德完畢。"
 
 #. FLICS/03G.IFF frame 83 (1/7)
 msgctxt "movie 03G:83"
 msgid "I am glad to see you made it."
-msgstr ""
+msgstr "很高興看到你成功了。"
 
 #. FLICS/03G.IFF frame 110 (2/7)
 msgctxt "movie 03G:110"
 msgid "There's a Tubeway station two rooms to your north."
-msgstr ""
+msgstr "你北邊隔兩間房就是軌道車系統車站。"
 
 #. FLICS/03G.IFF frame 162 (3/7)
 msgctxt "movie 03G:162"
 msgid "We've reprogrammed a tram to take you to camp."
-msgstr ""
+msgstr "我們改寫了一輛軌道車的程式，載你回營地。"
 
 #. FLICS/03G.IFF frame 204 (4/7)
 msgctxt "movie 03G:204"
 msgid "You will need a code to enter the tram. "
-msgstr ""
+msgstr "進車廂需要輸入密碼。"
 
 #. FLICS/03G.IFF frame 232 (5/7)
 msgctxt "movie 03G:232"
 msgid "Press 227 on your keypad. That's 2-2-7. "
-msgstr ""
+msgstr "在鍵盤上按 227，重複一次，2-2-7。"
 
 #. FLICS/03G.IFF frame 311 (6/7)
 msgctxt "movie 03G:311"
 msgid "I'll see you back at the base."
-msgstr ""
+msgstr "回基地再見。"
 
 #. FLICS/03G.IFF frame 341 (7/7)
 msgctxt "movie 03G:341"
 msgid "Shepherd out."
-msgstr ""
+msgstr "雪佛德完畢。"
 
 #. FLICS/03H.IFF frame 362 (1/14)
 msgctxt "movie 03H:362"
 msgid "Although the Lunar Mining Cartel claims that it can meet"
-msgstr ""
+msgstr "儘管月球礦業財團聲稱能夠滿足"
 
 #. FLICS/03H.IFF frame 389 (2/14)
 msgctxt "movie 03H:389"
 msgid "the world's needs for the next decade, the recent delay of a"
-msgstr ""
+msgstr "未來十年的全球需求，但近期一艘"
 
 #. FLICS/03H.IFF frame 456 (3/14)
 msgctxt "movie 03H:456"
 msgid "Di-Cor freighter threatens the energy supply for the Pacific Rim."
-msgstr ""
+msgstr "迪科爾貨船延誤，已威脅環太平洋地區的能源供應。"
 
 #. FLICS/03H.IFF frame 515 (4/14)
 msgctxt "movie 03H:515"
 msgid "Members of the World Congress expressed doubts as to"
-msgstr ""
+msgstr "世界國會議員紛紛提出質疑，"
 
 #. FLICS/03H.IFF frame 560 (5/14)
 msgctxt "movie 03H:560"
 msgid "whether or not the LMC can meet the ever-increasing demand "
-msgstr ""
+msgstr "不知 LMC 能否滿足日益增長的需求，"
 
 #. FLICS/03H.IFF frame 607 (6/14)
 msgctxt "movie 03H:607"
 msgid "for Di-Cor to fuel Earth's fusion reactors."
-msgstr ""
+msgstr "持續供應迪科爾礦給地球的核融合反應爐。"
 
 #. FLICS/03H.IFF frame 654 (7/14)
 msgctxt "movie 03H:654"
 msgid "Many members of Congress are demanding increased funding "
-msgstr ""
+msgstr "許多國會議員要求提高經費，"
 
 #. FLICS/03H.IFF frame 698 (8/14)
 msgctxt "movie 03H:698"
 msgid "for research into alternative energy sources. "
-msgstr ""
+msgstr "投入替代能源的研發。"
 
 #. FLICS/03H.IFF frame 744 (9/14)
 msgctxt "movie 03H:744"
 msgid "And in other news: today marked the opening of the"
-msgstr ""
+msgstr "另則新聞：今日正式落成啟用的是"
 
 #. FLICS/03H.IFF frame 788 (10/14)
 msgctxt "movie 03H:788"
 msgid "Gregor Hoffman Memorial Institute for Advanced Genetic Research."
-msgstr ""
+msgstr "葛瑞格・霍夫曼紀念高階基因研究院。"
 
 #. FLICS/03H.IFF frame 867 (11/14)
 msgctxt "movie 03H:867"
 msgid "I don't want more excuses, Lieutenant. "
-msgstr ""
+msgstr "我不想再聽任何藉口了，中尉。"
 
 #. FLICS/03H.IFF frame 901 (12/14)
 msgctxt "movie 03H:901"
 msgid "I want this Silencer found."
-msgstr ""
+msgstr "我要你把這個靜默者揪出來。"
 
 #. FLICS/03H.IFF frame 943 (13/14)
 msgctxt "movie 03H:943"
 msgid "We're trying, Director, but he may not be working alone."
-msgstr ""
+msgstr "我們正在盡力追查，總監，但他可能不是單獨行動。"
 
 #. FLICS/03H.IFF frame 1004 (14/14)
 msgctxt "movie 03H:1004"
 msgid "Just do it!"
-msgstr ""
+msgstr "去辦就是了！"

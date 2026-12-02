@@ -12,284 +12,284 @@ msgstr ""
 #. FLICS/05A.IFF frame 22 (1/9)
 msgctxt "movie 05A:22"
 msgid "We've analyzed the data that you downloaded."
-msgstr ""
+msgstr "我們已經分析完你下載的資料了。"
 
 #. FLICS/05A.IFF frame 59 (2/9)
 msgctxt "movie 05A:59"
 msgid "The prisoners are located on level 4."
-msgstr ""
+msgstr "囚犯們被關押在第四層。"
 
 #. FLICS/05A.IFF frame 113 (3/9)
 msgctxt "movie 05A:113"
 msgid "I'll program the tram to get you as close as possible."
-msgstr ""
+msgstr "我會設定軌道車，盡量載你靠近那裡。"
 
 #. FLICS/05A.IFF frame 160 (4/9)
 msgctxt "movie 05A:160"
 msgid "There are some hard-core defense measures "
-msgstr ""
+msgstr "那個區域佈設了相當棘手的"
 
 #. FLICS/05A.IFF frame 183 (5/9)
 msgctxt "movie 05A:183"
 msgid "waiting for you in that area."
-msgstr ""
+msgstr "防禦措施正等著你。"
 
 #. FLICS/05A.IFF frame 205 (6/9)
 msgctxt "movie 05A:205"
 msgid "It's a high security section, Captain, "
-msgstr ""
+msgstr "那裡是高度戒備區，上尉，"
 
 #. FLICS/05A.IFF frame 227 (7/9)
 msgctxt "movie 05A:227"
 msgid "so expect heavy resistance."
-msgstr ""
+msgstr "準備迎接頑強抵抗吧。"
 
 #. FLICS/05A.IFF frame 258 (8/9)
 msgctxt "movie 05A:258"
 msgid "Denning will assist you as much as he can."
-msgstr ""
+msgstr "丹寧會盡全力協助你。"
 
 #. FLICS/05A.IFF frame 299 (9/9)
 msgctxt "movie 05A:299"
 msgid "Good luck."
-msgstr ""
+msgstr "祝你好運。"
 
 #. FLICS/05B.IFF frame 80 (1/6)
 msgctxt "movie 05B:80"
 msgid "There's a massive radiation leak in the next room."
-msgstr ""
+msgstr "隔壁房間發生了嚴重的輻射外洩。"
 
 #. FLICS/05B.IFF frame 123 (2/6)
 msgctxt "movie 05B:123"
 msgid "You can bypass it by taking the north passage."
-msgstr ""
+msgstr "你可以走北邊的通道繞過去。"
 
 #. FLICS/05B.IFF frame 165 (3/6)
 msgctxt "movie 05B:165"
 msgid "But that doesn't look much better either. "
-msgstr ""
+msgstr "不過那條路看起來也沒好到哪去。"
 
 #. FLICS/05B.IFF frame 200 (4/6)
 msgctxt "movie 05B:200"
 msgid "They've got a rack of floating mines hung up there."
-msgstr ""
+msgstr "他們在那裡吊了一整排浮空地雷。"
 
 #. FLICS/05B.IFF frame 244 (5/6)
 msgctxt "movie 05B:244"
 msgid "Roll under them if you know what's good for you."
-msgstr ""
+msgstr "想保命的話，就從下面翻滾過去。"
 
 #. FLICS/05B.IFF frame 278 (6/6)
 msgctxt "movie 05B:278"
 msgid "Denning out."
-msgstr ""
+msgstr "丹寧完畢。"
 
 #. FLICS/05C.IFF frame 76 (1/7)
 msgctxt "movie 05C:76"
 msgid "Well, I see you've decided to risk the radiation."
-msgstr ""
+msgstr "喔，看來你決定硬闖輻射區了。"
 
 #. FLICS/05C.IFF frame 124 (2/7)
 msgctxt "movie 05C:124"
 msgid "Not the choice I would've made, but hey, "
-msgstr ""
+msgstr "換作是我才不會這麼選，不過嘛，"
 
 #. FLICS/05C.IFF frame 157 (3/7)
 msgctxt "movie 05C:157"
 msgid "I'm no Silencer."
-msgstr ""
+msgstr "我也不是靜默者。"
 
 #. FLICS/05C.IFF frame 186 (4/7)
 msgctxt "movie 05C:186"
 msgid "There's a radiation shield stashed "
-msgstr ""
+msgstr "有一面防輻射護盾藏在"
 
 #. FLICS/05C.IFF frame 209 (5/7)
 msgctxt "movie 05C:209"
 msgid "in a safe just west of you."
-msgstr ""
+msgstr "你正西邊的保險箱裡。"
 
 #. FLICS/05C.IFF frame 230 (6/7)
 msgctxt "movie 05C:230"
 msgid "Get to it quick, or fry."
-msgstr ""
+msgstr "快去拿，不然就等著被烤熟吧。"
 
 #. FLICS/05C.IFF frame 259 (7/7)
 msgctxt "movie 05C:259"
 msgid "Denning out."
-msgstr ""
+msgstr "丹寧完畢。"
 
 #. FLICS/05D.IFF frame 81 (1/8)
 msgctxt "movie 05D:81"
 msgid "Damn lasers!"
-msgstr ""
+msgstr "該死的雷射！"
 
 #. FLICS/05D.IFF frame 107 (2/8)
 msgctxt "movie 05D:107"
 msgid "Hang in there, Silencer."
-msgstr ""
+msgstr "撐著點，靜默者。"
 
 #. FLICS/05D.IFF frame 170 (3/8)
 msgctxt "movie 05D:170"
 msgid "Well, I can't shut them down from here,"
-msgstr ""
+msgstr "唉，我從這邊關不掉它們，"
 
 #. FLICS/05D.IFF frame 210 (4/8)
 msgctxt "movie 05D:210"
 msgid "but it looks like there's a door on "
-msgstr ""
+msgstr "不過全息地圖上顯示，"
 
 #. FLICS/05D.IFF frame 233 (5/8)
 msgctxt "movie 05D:233"
 msgid "this holo-map that leads to a maintenance tunnel."
-msgstr ""
+msgstr "有扇門通往維修通道。"
 
 #. FLICS/05D.IFF frame 266 (6/8)
 msgctxt "movie 05D:266"
 msgid "It should be to your east."
-msgstr ""
+msgstr "應該就在你的東邊。"
 
 #. FLICS/05D.IFF frame 299 (7/8)
 msgctxt "movie 05D:299"
 msgid "Hope that'll help ya out, friend."
-msgstr ""
+msgstr "希望能幫上你的忙，老兄。"
 
 #. FLICS/05D.IFF frame 322 (8/8)
 msgctxt "movie 05D:322"
 msgid "Denning out."
-msgstr ""
+msgstr "丹寧完畢。"
 
 #. FLICS/05E.IFF frame 127 (1/7)
 msgctxt "movie 05E:127"
 msgid "Captain! Is that you?"
-msgstr ""
+msgstr "上尉！是你嗎？"
 
 #. FLICS/05E.IFF frame 171 (2/7)
 msgctxt "movie 05E:171"
 msgid "Thank god! We have to get out of here fast."
-msgstr ""
+msgstr "謝天謝地！我們得趕快離開這裡。"
 
 #. FLICS/05E.IFF frame 226 (3/7)
 msgctxt "movie 05E:226"
 msgid "This is Professor Sekada."
-msgstr ""
+msgstr "這位是瀨方教授。"
 
 #. FLICS/05E.IFF frame 243 (4/7)
 msgctxt "movie 05E:243"
 msgid "She knows her way around here."
-msgstr ""
+msgstr "她對這裡的環境很熟。"
 
 #. FLICS/05E.IFF frame 261 (5/7)
 msgctxt "movie 05E:261"
 msgid "I think there's a panel over there, that'll open our cell."
-msgstr ""
+msgstr "那邊好像有個控制面板，可以打開牢房門。"
 
 #. FLICS/05E.IFF frame 302 (6/7)
 msgctxt "movie 05E:302"
 msgid "But I have no idea how to take down this force field."
-msgstr ""
+msgstr "但我不知道該怎麼解除這道防護力場。"
 
 #. FLICS/05E.IFF frame 335 (7/7)
 msgctxt "movie 05E:335"
 msgid "You'd better hurry before the guards come, Captain. "
-msgstr ""
+msgstr "趁警衛還沒來，你最好快點，上尉。"
 
 #. FLICS/05F.IFF frame 73 (1/11)
 msgctxt "movie 05F:73"
 msgid "You're gonna be getting some pretty"
-msgstr ""
+msgstr "馬上就會有一批很棘手的"
 
 #. FLICS/05F.IFF frame 89 (2/11)
 msgctxt "movie 05F:89"
 msgid "heavy company very soon."
-msgstr ""
+msgstr "不速之客找上你了。"
 
 #. FLICS/05F.IFF frame 163 (3/11)
 msgctxt "movie 05F:163"
 msgid "Well, I can't take down the forcefield, "
-msgstr ""
+msgstr "嗯，我沒辦法解除防護力場，"
 
 #. FLICS/05F.IFF frame 205 (4/11)
 msgctxt "movie 05F:205"
 msgid "but I can reroute the telepad near Ely and Sekada "
-msgstr ""
+msgstr "但我能改寫伊萊和瀨方旁邊那座傳送台，"
 
 #. FLICS/05F.IFF frame 247 (5/11)
 msgctxt "movie 05F:247"
 msgid "to get them outta there."
-msgstr ""
+msgstr "把他們傳送出去。"
 
 #. FLICS/05F.IFF frame 349 (6/11)
 msgctxt "movie 05F:349"
 msgid "My net-tap shows another telepad just south of you."
-msgstr ""
+msgstr "我的網路監聽顯示，你正南邊還有另一座傳送台。"
 
 #. FLICS/05F.IFF frame 394 (7/11)
 msgctxt "movie 05F:394"
 msgid "I can reprogram its coordinates to send you"
-msgstr ""
+msgstr "我可以重設它的座標，把你送到"
 
 #. FLICS/05F.IFF frame 423 (8/11)
 msgctxt "movie 05F:423"
 msgid "to the nearest Tubeway."
-msgstr ""
+msgstr "最近的軌道車系統。"
 
 #. FLICS/05F.IFF frame 478 (9/11)
 msgctxt "movie 05F:478"
 msgid "Damn!"
-msgstr ""
+msgstr "可惡！"
 
 #. FLICS/05F.IFF frame 497 (10/11)
 msgctxt "movie 05F:497"
 msgid "Power keeps cutting out. "
-msgstr ""
+msgstr "電力一直在中斷。"
 
 #. FLICS/05F.IFF frame 577 (11/11)
 msgctxt "movie 05F:577"
 msgid "Hurry! Denning out."
-msgstr ""
+msgstr "動作快！丹寧完畢。"
 
 #. FLICS/05G.IFF frame 169 (1/9)
 msgctxt "movie 05G:169"
 msgid "Colonel Ely poses a serious threat to the Consortium!"
-msgstr ""
+msgstr "伊萊上校對經濟聯盟構成了嚴重威脅！"
 
 #. FLICS/05G.IFF frame 237 (2/9)
 msgctxt "movie 05G:237"
 msgid "And you have allowed him to escape!"
-msgstr ""
+msgstr "而妳竟然讓他逃走了！"
 
 #. FLICS/05G.IFF frame 275 (3/9)
 msgctxt "movie 05G:275"
 msgid "Your constant interference in this matter has caused this problem."
-msgstr ""
+msgstr "要不是你一再插手干預，根本不會出這種紕漏。"
 
 #. FLICS/05G.IFF frame 333 (4/9)
 msgctxt "movie 05G:333"
 msgid "I cannot be held responsible."
-msgstr ""
+msgstr "這筆帳不能算在我頭上。"
 
 #. FLICS/05G.IFF frame 360 (5/9)
 msgctxt "movie 05G:360"
 msgid "You certainly can ... and you will."
-msgstr ""
+msgstr "當然能……而且妳逃不掉。"
 
 #. FLICS/05G.IFF frame 462 (6/9)
 msgctxt "movie 05G:462"
 msgid "Alert the Elite Corps."
-msgstr ""
+msgstr "通知精銳軍團進入警戒。"
 
 #. FLICS/05G.IFF frame 507 (7/9)
 msgctxt "movie 05G:507"
 msgid "I want a squadron of Enforcers dispatched here immediately."
-msgstr ""
+msgstr "我要立刻調派一支執法者中隊到這裡來。"
 
 #. FLICS/05G.IFF frame 588 (8/9)
 msgctxt "movie 05G:588"
 msgid "I know that they would relish the opportunity to meet the only traitor "
-msgstr ""
+msgstr "我相信他們一定很樂意會會"
 
 #. FLICS/05G.IFF frame 646 (9/9)
 msgctxt "movie 05G:646"
 msgid "the Corps has ever known."
-msgstr ""
+msgstr "軍團史上唯一的叛徒。"

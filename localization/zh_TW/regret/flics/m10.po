@@ -12,294 +12,294 @@ msgstr ""
 #. FLICS/10A.IFF frame 70 (1/8)
 msgctxt "movie 10A:70"
 msgid "Captain! Change in plans. "
-msgstr ""
+msgstr "上尉！計畫有變。"
 
 #. FLICS/10A.IFF frame 101 (2/8)
 msgctxt "movie 10A:101"
 msgid "All troops pulled back to the LMC Headquarters. "
-msgstr ""
+msgstr "敵軍全數撤回 LMC 總部了。"
 
 #. FLICS/10A.IFF frame 152 (3/8)
 msgctxt "movie 10A:152"
 msgid "This is a golden opportunity."
-msgstr ""
+msgstr "這真是千載難逢的大好機會。"
 
 #. FLICS/10A.IFF frame 187 (4/8)
 msgctxt "movie 10A:187"
 msgid "Get to the reactor on level 4 and damage the core!"
-msgstr ""
+msgstr "殺進第四層的反應爐，破壞核心！"
 
 #. FLICS/10A.IFF frame 237 (5/8)
 msgctxt "movie 10A:237"
 msgid "That should start a chain reaction that'll add"
-msgstr ""
+msgstr "那會引發連鎖反應，替月球表面"
 
 #. FLICS/10A.IFF frame 265 (6/8)
 msgctxt "movie 10A:265"
 msgid "a new crater to the landscape. "
-msgstr ""
+msgstr "再添一座全新的隕石坑。"
 
 #. FLICS/10A.IFF frame 303 (7/8)
 msgctxt "movie 10A:303"
 msgid "I'll contact you again soon. "
-msgstr ""
+msgstr "我很快會再聯絡你。"
 
 #. FLICS/10A.IFF frame 333 (8/8)
 msgctxt "movie 10A:333"
 msgid "Shepherd out."
-msgstr ""
+msgstr "雪佛德完畢。"
 
 #. FLICS/10B.IFF frame 120 (1/13)
 msgctxt "movie 10B:120"
 msgid "You have allowed this rebel scum to take over the mines"
-msgstr ""
+msgstr "你竟然放任這群反抗軍渣滓奪走礦場，"
 
 #. FLICS/10B.IFF frame 179 (2/13)
 msgctxt "movie 10B:179"
 msgid "and half the Earth's supply of Di-Cor. "
-msgstr ""
+msgstr "還丟掉了地球一半的迪科爾供應。"
 
 #. FLICS/10B.IFF frame 219 (3/13)
 msgctxt "movie 10B:219"
 msgid "But, Mr. President, that was under Director Leach's authority."
-msgstr ""
+msgstr "可是總統先生，那是利奇總監的職權範圍。"
 
 #. FLICS/10B.IFF frame 273 (4/13)
 msgctxt "movie 10B:273"
 msgid "I too put my trust in her."
-msgstr ""
+msgstr "我也一樣錯信了她。"
 
 #. FLICS/10B.IFF frame 305 (5/13)
 msgctxt "movie 10B:305"
 msgid "I asked you to handle this rebel threat personally,"
-msgstr ""
+msgstr "我當初要你親自處理這股反抗軍威脅，"
 
 #. FLICS/10B.IFF frame 358 (6/13)
 msgctxt "movie 10B:358"
 msgid "not to pass the buck to Director Leach."
-msgstr ""
+msgstr "而不是把責任推給利奇總監。"
 
 #. FLICS/10B.IFF frame 393 (7/13)
 msgctxt "movie 10B:393"
 msgid "But, your excellency ..."
-msgstr ""
+msgstr "可是，總統閣下……"
 
 #. FLICS/10B.IFF frame 415 (8/13)
 msgctxt "movie 10B:415"
 msgid "You have failed me. "
-msgstr ""
+msgstr "你令我徹底失望了。"
 
 #. FLICS/10B.IFF frame 444 (9/13)
 msgctxt "movie 10B:444"
 msgid "You will remain on the Moon until this problem is taken care of."
-msgstr ""
+msgstr "在這個問題徹底解決之前，你就留在月球上吧。"
 
 #. FLICS/10B.IFF frame 494 (10/13)
 msgctxt "movie 10B:494"
 msgid "When and if you clean up this mess, we might talk again."
-msgstr ""
+msgstr "倘若你能收拾掉這攤爛帳，我們或許還有得談。"
 
 #. FLICS/10B.IFF frame 575 (11/13)
 msgctxt "movie 10B:575"
 msgid "I hope the rebels show no mercy on that"
-msgstr ""
+msgstr "但願反抗軍對你那團"
 
 #. FLICS/10B.IFF frame 617 (12/13)
 msgctxt "movie 10B:617"
 msgid "carpet stain you call a soul. "
-msgstr ""
+msgstr "宛如地毯汙漬的靈魂毫不留情。"
 
 #. FLICS/10B.IFF frame 657 (13/13)
 msgctxt "movie 10B:657"
 msgid "Good day, Chairman Draygan."
-msgstr ""
+msgstr "告辭了，德雷根主席。"
 
 #. FLICS/10C.IFF frame 359 (1/12)
 msgctxt "movie 10C:359"
 msgid "This just in from the Lunar Mining Cartel. "
-msgstr ""
+msgstr "來自月球礦業財團的最新快報。"
 
 #. FLICS/10C.IFF frame 401 (2/12)
 msgctxt "movie 10C:401"
 msgid "The production of Di-Correallium is back on schedule"
-msgstr ""
+msgstr "迪科爾元素的生產已重回正軌，"
 
 #. FLICS/10C.IFF frame 448 (3/12)
 msgctxt "movie 10C:448"
 msgid "and will provide Earth with clean and safe energy"
-msgstr ""
+msgstr "將為地球提供潔淨安全的能源，"
 
 #. FLICS/10C.IFF frame 490 (4/12)
 msgctxt "movie 10C:490"
 msgid "for decades to come. "
-msgstr ""
+msgstr "造福未來數十載。"
 
 #. FLICS/10C.IFF frame 514 (5/12)
 msgctxt "movie 10C:514"
 msgid "In a brief statement, President Gauthier complimented Chairman"
-msgstr ""
+msgstr "高堤耶總統在簡短聲明中，盛讚"
 
 #. FLICS/10C.IFF frame 564 (6/12)
 msgctxt "movie 10C:564"
 msgid "Nathaniel Draygan for his ability to get the production schedule"
-msgstr ""
+msgstr "納撒尼爾・德雷根主席展現卓越手腕，"
 
 #. FLICS/10C.IFF frame 618 (7/12)
 msgctxt "movie 10C:618"
 msgid "back on line in such a short time. "
-msgstr ""
+msgstr "在如此短的時間內讓產線恢復運作。"
 
 #. FLICS/10C.IFF frame 655 (8/12)
 msgctxt "movie 10C:655"
 msgid "Chairman Draygan has been working closely with executives"
-msgstr ""
+msgstr "德雷根主席一直與 LMC 的高層"
 
 #. FLICS/10C.IFF frame 696 (9/12)
 msgctxt "movie 10C:696"
 msgid "of the LMC to adopt new guidelines and to introduce"
-msgstr ""
+msgstr "密切合作，制定全新準則，並導入"
 
 #. FLICS/10C.IFF frame 751 (10/12)
 msgctxt "movie 10C:751"
 msgid "enhanced methods and technologies for Di-Cor mining. "
-msgstr ""
+msgstr "更先進的迪科爾開採技術與工法。"
 
 #. FLICS/10C.IFF frame 801 (11/12)
 msgctxt "movie 10C:801"
 msgid "Apparently with a lot of success. "
-msgstr ""
+msgstr "顯然成果相當豐碩。"
 
 #. FLICS/10C.IFF frame 837 (12/12)
 msgctxt "movie 10C:837"
 msgid "Way to go, Mr. Chairman!"
-msgstr ""
+msgstr "幹得好，主席先生！"
 
 #. FLICS/10D.IFF frame 74 (1/9)
 msgctxt "movie 10D:74"
 msgid "You did it!"
-msgstr ""
+msgstr "你辦到了！"
 
 #. FLICS/10D.IFF frame 91 (2/9)
 msgctxt "movie 10D:91"
 msgid "The chain reaction is in progress, Captain! "
-msgstr ""
+msgstr "連鎖反應已經啟動了，上尉！"
 
 #. FLICS/10D.IFF frame 130 (3/9)
 msgctxt "movie 10D:130"
 msgid "In a few minutes, there will be a new crater "
-msgstr ""
+msgstr "再過幾分鐘，總部這塊地方"
 
 #. FLICS/10D.IFF frame 159 (4/9)
 msgctxt "movie 10D:159"
 msgid "where the Headquarters are. "
-msgstr ""
+msgstr "就會被炸成一座新的隕石坑。"
 
 #. FLICS/10D.IFF frame 185 (5/9)
 msgctxt "movie 10D:185"
 msgid "The only way out is the Tubeway system. "
-msgstr ""
+msgstr "唯一的逃生路線就是軌道車系統。"
 
 #. FLICS/10D.IFF frame 218 (6/9)
 msgctxt "movie 10D:218"
 msgid "The closest station is on level 5. "
-msgstr ""
+msgstr "最近的車站在第五層。"
 
 #. FLICS/10D.IFF frame 254 (7/9)
 msgctxt "movie 10D:254"
 msgid "A tram is on its way to pick you up. "
-msgstr ""
+msgstr "一輛軌道車正趕去接應你。"
 
 #. FLICS/10D.IFF frame 284 (8/9)
 msgctxt "movie 10D:284"
 msgid "Move it, Captain, or else you'll be moon dust! "
-msgstr ""
+msgstr "快跑，上尉，不然你就要化作月球塵埃了！"
 
 #. FLICS/10D.IFF frame 324 (9/9)
 msgctxt "movie 10D:324"
 msgid "Shepherd out."
-msgstr ""
+msgstr "雪佛德完畢。"
 
 #. FLICS/10E.IFF frame 70 (1/8)
 msgctxt "movie 10E:70"
 msgid "Captain!"
-msgstr ""
+msgstr "上尉！"
 
 #. FLICS/10E.IFF frame 93 (2/8)
 msgctxt "movie 10E:93"
 msgid "I'm detecting something moving towards you, "
-msgstr ""
+msgstr "我偵測到有東西正朝你移動，"
 
 #. FLICS/10E.IFF frame 143 (3/8)
 msgctxt "movie 10E:143"
 msgid "two rooms to your north. "
-msgstr ""
+msgstr "就在你往北隔兩個房間的位置。"
 
 #. FLICS/10E.IFF frame 175 (4/8)
 msgctxt "movie 10E:175"
 msgid "I can't make out any more details, "
-msgstr ""
+msgstr "我沒辦法辨識更多細節，"
 
 #. FLICS/10E.IFF frame 203 (5/8)
 msgctxt "movie 10E:203"
 msgid "but it stands between you and the fusion reactors."
-msgstr ""
+msgstr "但它擋在你和核融合反應爐之間。"
 
 #. FLICS/10E.IFF frame 247 (6/8)
 msgctxt "movie 10E:247"
 msgid "Take it out - whatever it is."
-msgstr ""
+msgstr "不管那是什麼東西，解決掉它。"
 
 #. FLICS/10E.IFF frame 266 (7/8)
 msgctxt "movie 10E:266"
 msgid "There is no way around it."
-msgstr ""
+msgstr "沒有路能繞過去。"
 
 #. FLICS/10E.IFF frame 299 (8/8)
 msgctxt "movie 10E:299"
 msgid "Shepherd out."
-msgstr ""
+msgstr "雪佛德完畢。"
 
 #. FLICS/10F.IFF frame 362 (1/9)
 msgctxt "movie 10F:362"
 msgid "Today, in one of the most devastating terrorist attacks in history,"
-msgstr ""
+msgstr "今天發生了史上最慘重的恐怖攻擊之一，"
 
 #. FLICS/10F.IFF frame 422 (2/9)
 msgctxt "movie 10F:422"
 msgid "a group of Resistance fighters destroyed "
-msgstr ""
+msgstr "一群反抗軍分子摧毀了"
 
 #. FLICS/10F.IFF frame 455 (3/9)
 msgctxt "movie 10F:455"
 msgid "the LMC mining station on the moon. "
-msgstr ""
+msgstr "LMC 位於月球的採礦站。"
 
 #. FLICS/10F.IFF frame 494 (4/9)
 msgctxt "movie 10F:494"
 msgid "Thousands of innocent civilians died in the explosion."
-msgstr ""
+msgstr "數千名無辜平民在爆炸中喪生。"
 
 #. FLICS/10F.IFF frame 544 (5/9)
 msgctxt "movie 10F:544"
 msgid "The attack is also responsible for the death "
-msgstr ""
+msgstr "這起襲擊更奪走了當代"
 
 #. FLICS/10F.IFF frame 580 (6/9)
 msgctxt "movie 10F:580"
 msgid "of the most respected civil servant of our time."
-msgstr ""
+msgstr "最受敬重公僕的寶貴性命。"
 
 #. FLICS/10F.IFF frame 631 (7/9)
 msgctxt "movie 10F:631"
 msgid "Chairman Nathaniel Draygan was on the moon "
-msgstr ""
+msgstr "攻擊發生時，納撒尼爾・德雷根主席"
 
 #. FLICS/10F.IFF frame 663 (8/9)
 msgctxt "movie 10F:663"
 msgid "for an inspection when the attack occurred. "
-msgstr ""
+msgstr "正好在月球上進行視察。"
 
 #. FLICS/10F.IFF frame 701 (9/9)
 msgctxt "movie 10F:701"
 msgid "He will be sorely missed by all who knew him."
-msgstr ""
+msgstr "所有認識他的人都將深切緬懷他。"

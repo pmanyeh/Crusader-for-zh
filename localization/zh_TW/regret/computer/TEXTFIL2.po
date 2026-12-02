@@ -12,229 +12,229 @@ msgstr ""
 #. TEXTFIL2 (0A21:0013)
 msgctxt "computer"
 msgid "LMC SECURITY:     ^^Accessing telepad  ^13. Powering up the^grid. *.*.*.*      ^<TELEPAD ACTIVE>   "
-msgstr ""
+msgstr "LMC 保安系統：^^正在存取第 13 號傳送台。正在啟動電網供電。*.*.*.*^<傳送台運作中>"
 
 #. TEXTFIL2 (0A21:0094)
 msgctxt "computer"
 msgid "Delos,             ^I would like that  ^security code      ^changed to:       ^^{num}*^Thanks! You're a ^real pal *...*     ^And one more thing,^if you ever spill  ^hot coffee on me   ^again, you'll wind ^up in the mines.  ^^Steven             "
-msgstr ""
+msgstr "德洛斯，^麻煩把那個安全密碼改成：^^{num}*^謝啦！你真是夠義氣 *……*^還有一件事，要是你下次再把熱咖啡灑到我身上，你就準備被發配去挖礦吧。^^史蒂芬"
 
 #. TEXTFIL2 (0A21:0202)
 msgctxt "computer"
 msgid "ALERT:             ^----------------- ^^Deactivating laser ^barrier *.*.*.*    ^LASER TERMINATED  ^^Yellow alert issued"
-msgstr ""
+msgstr "警報：^-----------------^^正在停用雷射光柵 *.*.*.*^雷射已終止^^已發布黃色警戒"
 
 #. TEXTFIL2 (0A21:02BE)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Vetron BKA735Z     ^Unit is now *.*.*. ^<ONLINE>.          "
-msgstr ""
+msgstr "安全作戰中心^__________________^^正在連線至遠端機器人。*^維特隆機甲 BKA735Z^機體現已 *.*.*.^<上線>。"
 
 #. TEXTFIL2 (0A21:035C)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Force bridge now   ^extended *.*.*.*  ^^WARNING! *         ^Security delay is  ^in effect!         "
-msgstr ""
+msgstr "LMC 安全系統^能量橋現已展開 *.*.*.*^^警告！*^安全延遲生效中！"
 
 #. TEXTFIL2 (0A21:03E6)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Electric grid *...*^Powering down *...*^Grid is now *.*.*.*^<OFFLINE>.          "
-msgstr ""
+msgstr "安全作戰中心^__________________^^電力網 *……*^正在關閉電源 *……*^電網現已 *.*.*.*^<離線>。"
 
 #. TEXTFIL2 (0A21:0479)
 msgctxt "computer"
 msgid "Dmitri,            ^have you seen the  ^new security regs? ^We need to change  ^the damn passcode  ^every hour now!    ^Director Leach is  ^going nuts with    ^with that Silencer^running loose *...*^So anyway, the^latest code is:^{num}^Alexis"
-msgstr ""
+msgstr "德米特里，^你看到新的安全規定了嗎？現在每小時都得換一次該死的通行密碼！那個靜默者在外面到處亂竄，把利奇總監逼得都快發瘋了 *……*^總之，最新的密碼是：^{num}^艾莉克絲"
 
 #. TEXTFIL2 (0A21:05BA)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Elevator F23 *...* ^Security override. ^Destination: Prison^cellblock J12 *...*^Door is now <OPEN>."
-msgstr ""
+msgstr "安全作戰中心^__________________^^F23 號電梯 *……*^安全強制覆寫。^目的地：J12 號監獄牢房區 *……*^閘門現已 <開啟>。"
 
 #. TEXTFIL2 (0A21:0658)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Roaming Susan      ^STA428Y  *.*.*.*   ^Unit is <ONLINE>   "
-msgstr ""
+msgstr "安全作戰中心^__________________^^正在連線至遠端機器人。*^漫遊蘇珊 STA428Y *.*.*.*^機體狀態 <上線>"
 
 #. TEXTFIL2 (0A21:06F6)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Laser barrier *...*^Powering down *...*^Lasers are now ... ^<DEACTIVATED>      "
-msgstr ""
+msgstr "安全作戰中心^__________________^^雷射光柵 *……*^正在關閉電源 *……*^雷射現已……^<停用>"
 
 #. TEXTFIL2 (0A21:0778)
 msgctxt "computer"
 msgid "Bad command or file^name *.*.*.*      ^^File is out of     ^range.             "
-msgstr ""
+msgstr "無效的指令或檔案名稱 *.*.*.*^^檔案超出範圍。"
 
 #. TEXTFIL2 (0A21:07D7)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^LEVEL 3J:         ^^Bypassing computer ^controls *.*.*.    ^Checking diagnostic^system  *.*.*.     ^Diagnostic COMPLETE^Rerouting internal ^parameters *.*.*.* ^Monitor KX-234 is  ^now available.     "
-msgstr ""
+msgstr "LMC 安全系統^3J 層：^^正在繞過電腦控制 *.*.*.^正在檢查診斷系統 *.*.*.^診斷完成^正在重新導向內部參數 *.*.*.*^監視器 KX-234 現已可使用。"
 
 #. TEXTFIL2 (0A21:08CD)
 msgctxt "computer"
 msgid "LMC DETENTION LEVEL^J3:               ^^{num}^: Security code to^access prison door ^KX-3.              "
-msgstr ""
+msgstr "LMC 拘留層 J3：^^{num}^：牢門 KX-3 之安全通行密碼。"
 
 #. TEXTFIL2 (0A21:098E)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^LEVEL 3J:         ^^ACCESS <DENIED>    ^Monitor KX-234 is  ^unavailable.       "
-msgstr ""
+msgstr "LMC 安全系統^3J 層：^^存取 <遭拒>^監視器 KX-234 無法使用。"
 
 #. TEXTFIL2 (0A21:0A0C)
 msgctxt "computer"
 msgid "Henry,             ^we've changed the  ^wall safe passcode ^to: {num}^These new security ^measures are now   ^getting very boring^^As if a rebel is  ^going to show up!  "
-msgstr ""
+msgstr "亨利，^我們已經把壁掛保險箱的密碼改成：{num}^這些新安全措施搞得越來越無聊了。^^說得好像真的會有叛軍冒出來似的！"
 
 #. TEXTFIL2 (0A21:0B18)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Vetron UEB429C     ^Unit is now *.*.*.*^<ONLINE>           "
-msgstr ""
+msgstr "安全作戰中心^__________________^^正在連線至遠端機器人。*^維特隆機甲 UEB429C^機體現已 *.*.*.*^<上線>"
 
 #. TEXTFIL2 (0A21:0BBE)
 msgctxt "computer"
 msgid "Per Mark's         ^instructions,      ^I've changed the   ^wall safe code to: ^{num}^I went ahead and  ^put a full Fusion  ^Battery in the safe^just in case *...* "
-msgstr ""
+msgstr "我已遵照馬克的指示，將壁掛保險箱的密碼改為：^{num}^我還順手在保險箱裡放了一顆滿電的核融合電池，以備不時之需 *……*"
 
 #. TEXTFIL2 (0A21:0CC0)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Vetron JEB173D     ^Unit is <ONLINE>   "
-msgstr ""
+msgstr "安全作戰中心^__________________^^正在連線至遠端機器人。*^維特隆機甲 JEB173D^機體狀態 <上線>"
 
 #. TEXTFIL2 (0A21:0D4A)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Now attempting to  ^interface with     ^remote droid.  *   ^Vetron JEB173D     ^Unit is <DESTROYED>"
-msgstr ""
+msgstr "安全作戰中心^__________________^^正在嘗試連線至遠端機器人。*^維特隆機甲 JEB173D^機體狀態 <已摧毀>"
 
 #. TEXTFIL2 (0A21:0DE9)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Avatron XTC6723D   ^Unit is <ONLINE>   "
-msgstr ""
+msgstr "安全作戰中心^__________________^^正在連線至遠端機器人。*^阿瓦特隆機甲 XTC6723D^機體狀態 <上線>"
 
 #. TEXTFIL2 (0A21:0E7C)
 msgctxt "computer"
 msgid "To: All Employees  ^From: LMC Security^^The LMC Research   ^Facility is under a^maximum security   ^threat from rebel  ^forces. Take note, ^the newest security^code is:           ^{num}.^This message will^be deleted in 24   ^hours.             ^End of Message.    "
-msgstr ""
+msgstr "收件者：全體員工^寄件者：LMC 保安部門^^LMC 研究設施目前正面臨叛軍勢力之最高等級安全威脅。請注意，最新安全密碼為：^{num}。^本訊息將於 24 小時後自動刪除。^訊息結束。"
 
 #. TEXTFIL2 (0A21:0FA8)
 msgctxt "computer"
 msgid "LMC Research       ^Facility           "
-msgstr ""
+msgstr "LMC 研究設施"
 
 #. TEXTFIL2 (0A21:0FE3)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Reflector is now   ^operational *...*  ^Unit is <ONLINE>   "
-msgstr ""
+msgstr "安全作戰中心^__________________^^反射器現已投入運作 *……*^機體狀態 <上線>"
 
 #. TEXTFIL2 (0A21:105A)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Now attempt to     ^interface with     ^remote droid.  *   ^Avatron XTC6723D   ^Unit is <DESTROYED>"
-msgstr ""
+msgstr "安全作戰中心^__________________^^正在嘗試連線至遠端機器人。*^阿瓦特隆機甲 XTC6723D^機體狀態 <已摧毀>"
 
 #. TEXTFIL2 (0A21:1101)
 msgctxt "computer"
 msgid "Erich,             ^I've changed the   ^blast door security^code to :          ^{num}^The captain really^does not want      ^anybody accessing  ^the engineering    ^level.             "
-msgstr ""
+msgstr "艾瑞克，^我已經把防爆門的安全密碼改為：^{num}^船長真的不希望任何人隨便進入工程層。"
 
 #. TEXTFIL2 (0A21:121D)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Now attempting     ^interface with     ^remote droid.  *   ^Unit is <DESTROYED>"
-msgstr ""
+msgstr "安全作戰中心^__________________^^正在嘗試連線至遠端機器人。*^機體狀態 <已摧毀>"
 
 #. TEXTFIL2 (0A21:12B0)
 msgctxt "computer"
 msgid "The Captain has    ^requested that all ^valuables be kept  ^in the floor safe  ^just in case *...* ^The passcode is:   ^{num}"
-msgstr ""
+msgstr "船長要求將所有貴重物品統一存放在地板保險箱裡，以防萬一 *……*^通行密碼為：^{num}"
 
 #. TEXTFIL2 (0A21:1378)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^__________________^^Telepad powering   ^down *.*.*.*       ^Telepad now storing^coordinates *.*.*.*^Telepad is now     ^<OFFLINE>          "
-msgstr ""
+msgstr "LMC 安全系統^__________________^^傳送台正在關閉電力 *.*.*.*^傳送台正在儲存座標 *.*.*.*^傳送台現已^<離線>"
 
 #. TEXTFIL2 (0A21:142B)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing *.*.*.*  ^Please wait *.*.*. ^Electric bridge now^extended.          "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 *.*.*.*^請稍候 *.*.*.^電子橋現已展開。"
 
 #. TEXTFIL2 (0A21:14A2)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing *.*.*.*  ^Please wait *.*.*. ^Electric bridge now^<DEACTIVATED>      "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 *.*.*.*^請稍候 *.*.*.^電子橋現已^<停用>"
 
 #. TEXTFIL2 (0A21:1519)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^ALERT!            ^^Unauthorized use of^this terminal *...*^Initiating security^procedure Omega.   "
-msgstr ""
+msgstr "LMC 安全系統^警報！^^偵測到未經授權使用本終端機 *……*^正在啟動歐米茄安全程序。"
 
 #. TEXTFIL2 (0A21:15A4)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Now attempt to     ^interface with     ^remote droid.  *   ^Solartron UID3780H ^Unit is <ONLINE>   "
-msgstr ""
+msgstr "安全作戰中心^__________________^^正在嘗試連線至遠端機器人。*^太陽能機甲 UID3780H^機體狀態 <上線>"
 
 #. TEXTFIL2 (0A21:1643)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing PG428.   ^Laser barrier now  ^<DEACTIVATED>      "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 PG428。^雷射光柵現已^<停用>"
 
 #. TEXTFIL2 (0A21:16A6)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing PG428.   ^Laser barrier not  ^<ACTIVE>           "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 PG428。^雷射光柵尚未^<啟動>"
 
 #. TEXTFIL2 (0A21:1709)
 msgctxt "computer"
 msgid "Jergen,            ^I've told you time ^and again that it  ^isn't safe to work ^around those damn  ^radices while they ^are on. You need to^make sure you turn ^them off. The new  ^code for that is   ^{num}. Just make sure   ^you are careful.   ^Jessica            "
-msgstr ""
+msgstr "耶爾根，^我跟你說過多少次了，那些該死的雷迪克斯裝置還在開著的時候，在旁邊工作根本不安全。你務必確定先把它們關掉。新的關閉密碼是^{num}。千萬給我小心一點。^潔西卡"
 
 #. TEXTFIL2 (0A21:1841)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing PG538.   ^Please wait *.*.*.*^Unable to comply at^this time. Red     ^Alert in progress. "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 PG538。^請稍候 *.*.*.*^目前無法執行指令。正處於紅色警戒狀態。"
 
 #. TEXTFIL2 (0A21:18C3)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing PG538.   ^Please wait *.*.*.*^Access granted.    "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 PG538。^請稍候 *.*.*.*^存取已核准。"
 
 #. TEXTFIL2 (0A21:1926)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing PG1001.  ^Please wait *.*.*.*^Access granted.    "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 PG1001。^請稍候 *.*.*.*^存取已核准。"
 
 #. TEXTFIL2 (0A21:1989)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing PG *...* ^{num}^^Please wait .*.*.^Sentry shields are ^<DEACTIVATED>      "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 PG *……*^{num}^^請稍候 .*.*.^哨戒砲護盾現已^<停用>"
 
 #. TEXTFIL2 (0A21:1A19)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing PG549 ...^Please wait *.*.*. ^Wallgun shields are^<DEACTIVATED>      "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 PG549……^請稍候 *.*.*.^壁掛砲塔護盾現已^<停用>"
 
 #. TEXTFIL2 (0A21:1A98)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing PG411.   ^MV-4 is now        ^<ACTIVE>           "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 PG411。^MV-4 現已^<啟動>"
 
 #. TEXTFIL2 (0A21:1AF2)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing PG1120.  ^Laser barrier now  ^<DEACTIVATED>      "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 PG1120。^雷射光柵現已^<停用>"
 
 #. TEXTFIL2 (0A21:1B5D)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Recent polls have  ^shown a significant^need for updating  ^passcodes on a more^regular basis. The ^passcode for this  ^week is now        ^{num}.                  "
-msgstr ""
+msgstr "LMC 安全系統^近期民調顯示，有必要更頻繁地更新通行密碼。本週通行密碼現為：^{num}。"
 
 #. TEXTFIL2 (0A21:1C2A)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Radix Lab 316A.    ^Accessing PG4116.  ^SF1517 DEACTIVATED "
-msgstr ""
+msgstr "LMC 安全系統^雷迪克斯實驗室 316A。^正在存取 PG4116。^SF1517 已停用"
 
 #. TEXTFIL2 (0A21:1C8D)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Recent polls have  ^shown a significant^need for updating  ^passcodes on a more^regular basis. The ^passcode for this  ^week is now        ^{num}."
-msgstr ""
+msgstr "LMC 安全系統^近期民調顯示，有必要更頻繁地更新通行密碼。本週通行密碼現為：^{num}。"
 
 #. TEXTFIL2 (0A21:1D52)
 msgctxt "computer"
 msgid "This is a bug. ^Please write this up. ^Love, Mom..."
-msgstr ""
+msgstr "這是個程式錯誤。^請幫忙回報建單。^愛你的老媽留……"

@@ -12,489 +12,489 @@ msgstr ""
 #. FLICS/06A.IFF frame 62 (1/13)
 msgctxt "movie 06A:62"
 msgid "Thanks for getting me out. I'm Professor Sekada."
-msgstr ""
+msgstr "多謝你救我出來。我是瀨方教授，"
 
 #. FLICS/06A.IFF frame 105 (2/13)
 msgctxt "movie 06A:105"
 msgid "Manager of the Lunar Research Division. "
-msgstr ""
+msgstr "月球研究部的主管。"
 
 #. FLICS/06A.IFF frame 141 (3/13)
 msgctxt "movie 06A:141"
 msgid "Our station was set up four years ago "
-msgstr ""
+msgstr "我們的研究站建於四年前，"
 
 #. FLICS/06A.IFF frame 172 (4/13)
 msgctxt "movie 06A:172"
 msgid "to find alternative energy sources, "
-msgstr ""
+msgstr "專門尋找替代能源，"
 
 #. FLICS/06A.IFF frame 207 (5/13)
 msgctxt "movie 06A:207"
 msgid "because Congress feels that the sole"
-msgstr ""
+msgstr "因為國會認為，單純依賴"
 
 #. FLICS/06A.IFF frame 231 (6/13)
 msgctxt "movie 06A:231"
 msgid "dependency on Di-Cor is a dead end."
-msgstr ""
+msgstr "迪科爾根本是條死路。"
 
 #. FLICS/06A.IFF frame 275 (7/13)
 msgctxt "movie 06A:275"
 msgid "We've been making a lot of progress recently"
-msgstr ""
+msgstr "我們最近取得不少進展，"
 
 #. FLICS/06A.IFF frame 307 (8/13)
 msgctxt "movie 06A:307"
 msgid "and we just had a significant breakthrough"
-msgstr ""
+msgstr "而且研究剛剛有了"
 
 #. FLICS/06A.IFF frame 345 (9/13)
 msgctxt "movie 06A:345"
 msgid "in our research. "
-msgstr ""
+msgstr "重大的突破。"
 
 #. FLICS/06A.IFF frame 376 (10/13)
 msgctxt "movie 06A:376"
 msgid "But it seems that Leach had a spy on our staff,"
-msgstr ""
+msgstr "但利奇似乎在我們之中安插了內奸，"
 
 #. FLICS/06A.IFF frame 433 (11/13)
 msgctxt "movie 06A:433"
 msgid "because yesterday a unit of LMC guards "
-msgstr ""
+msgstr "因為昨天有一隊 LMC 警衛"
 
 #. FLICS/06A.IFF frame 470 (12/13)
 msgctxt "movie 06A:470"
 msgid "stormed into the station."
-msgstr ""
+msgstr "強行闖進了研究站。"
 
 #. FLICS/06A.IFF frame 516 (13/13)
 msgctxt "movie 06A:516"
 msgid "They killed everyone but me and took our research."
-msgstr ""
+msgstr "他們殺光了其他人，只留我活口，還奪走了研究資料。"
 
 #. FLICS/06B.IFF frame 45 (1/6)
 msgctxt "movie 06B:45"
 msgid "They must have trained you pretty well "
-msgstr ""
+msgstr "靜默者訓練學校肯定把你"
 
 #. FLICS/06B.IFF frame 66 (2/6)
 msgctxt "movie 06B:66"
 msgid "back in that school for Silencers."
-msgstr ""
+msgstr "操練得非常有一套吧。"
 
 #. FLICS/06B.IFF frame 117 (3/6)
 msgctxt "movie 06B:117"
 msgid "I've never seen anything as efficient as you"
-msgstr ""
+msgstr "我這輩子從沒見過什麼東西"
 
 #. FLICS/06B.IFF frame 144 (4/6)
 msgctxt "movie 06B:144"
 msgid "before in my life."
-msgstr ""
+msgstr "能像你這麼俐落有效率。"
 
 #. FLICS/06B.IFF frame 196 (5/6)
 msgctxt "movie 06B:196"
 msgid "You ain't an android, are you?"
-msgstr ""
+msgstr "你該不會是仿生機器人吧？"
 
 #. FLICS/06B.IFF frame 249 (6/6)
 msgctxt "movie 06B:249"
 msgid "Or did they mess with your genetics?"
-msgstr ""
+msgstr "還是他們動過你的基因？"
 
 #. FLICS/06C.IFF frame 46 (1/26)
 msgctxt "movie 06C:46"
 msgid "Thank you, Captain."
-msgstr ""
+msgstr "謝謝你，上尉。"
 
 #. FLICS/06C.IFF frame 70 (2/26)
 msgctxt "movie 06C:70"
 msgid "That wasn't a bad piece of rescue back there."
-msgstr ""
+msgstr "剛才那場營救行動幹得真漂亮。"
 
 #. FLICS/06C.IFF frame 117 (3/26)
 msgctxt "movie 06C:117"
 msgid "Unfortunately, it may be out own undoing."
-msgstr ""
+msgstr "可惜，這恐怕反倒會害了我們自己。"
 
 #. FLICS/06C.IFF frame 157 (4/26)
 msgctxt "movie 06C:157"
 msgid "My sources tell me that Leach is sending "
-msgstr ""
+msgstr "根據我的線報，利奇正派她手下"
 
 #. FLICS/06C.IFF frame 187 (5/26)
 msgctxt "movie 06C:187"
 msgid "her best troops to hunt us down."
-msgstr ""
+msgstr "最精銳的部隊前來追殺我們。"
 
 #. FLICS/06C.IFF frame 226 (6/26)
 msgctxt "movie 06C:226"
 msgid "Seems as though Colonel Ely and Professor Sekada"
-msgstr ""
+msgstr "看來伊萊上校和瀨方教授"
 
 #. FLICS/06C.IFF frame 265 (7/26)
 msgctxt "movie 06C:265"
 msgid "are very valuable to her."
-msgstr ""
+msgstr "對她來說非常有價值。"
 
 #. FLICS/06C.IFF frame 308 (8/26)
 msgctxt "movie 06C:308"
 msgid "I say we create a diversion "
-msgstr ""
+msgstr "我提議製造一場騷動，"
 
 #. FLICS/06C.IFF frame 331 (9/26)
 msgctxt "movie 06C:331"
 msgid "to take her focus away from us."
-msgstr ""
+msgstr "把她的注意力從我們身上引開。"
 
 #. FLICS/06C.IFF frame 366 (10/26)
 msgctxt "movie 06C:366"
 msgid "What did you have in mind, Colonel?"
-msgstr ""
+msgstr "你心裡有什麼打算，上校？"
 
 #. FLICS/06C.IFF frame 396 (11/26)
 msgctxt "movie 06C:396"
 msgid "If we could stop the production of Di-Cor. "
-msgstr ""
+msgstr "只要我們能讓迪科爾停產，"
 
 #. FLICS/06C.IFF frame 435 (12/26)
 msgctxt "movie 06C:435"
 msgid "The WEC would be on her back."
-msgstr ""
+msgstr "WEC 就會緊盯著她不放。"
 
 #. FLICS/06C.IFF frame 459 (13/26)
 msgctxt "movie 06C:459"
 msgid "She'd have to focus on getting "
-msgstr ""
+msgstr "她勢必得把重心全擺在"
 
 #. FLICS/06C.IFF frame 480 (14/26)
 msgctxt "movie 06C:480"
 msgid "the Di-Cor production back up."
-msgstr ""
+msgstr "讓迪科爾恢復生產上。"
 
 #. FLICS/06C.IFF frame 525 (15/26)
 msgctxt "movie 06C:525"
 msgid "If somebody can blow an Ore Separator. "
-msgstr ""
+msgstr "要是有人能炸毀一座礦石分離機，"
 
 #. FLICS/06C.IFF frame 602 (16/26)
 msgctxt "movie 06C:602"
 msgid "The LMC would lose a two-month supply of Di-Cor."
-msgstr ""
+msgstr "LMC 就會損失兩個月份的迪科爾產量。"
 
 #. FLICS/06C.IFF frame 669 (17/26)
 msgctxt "movie 06C:669"
 msgid "It would cripple their whole operation. "
-msgstr ""
+msgstr "這會徹底癱瘓他們的整體運作。"
 
 #. FLICS/06C.IFF frame 707 (18/26)
 msgctxt "movie 06C:707"
 msgid "They're completely dependent upon it."
-msgstr ""
+msgstr "他們完全離不開那東西。"
 
 #. FLICS/06C.IFF frame 734 (19/26)
 msgctxt "movie 06C:734"
 msgid "This may be our chance to turn this thing around. "
-msgstr ""
+msgstr "這或許就是我們扭轉戰局的良機。"
 
 #. FLICS/06C.IFF frame 781 (20/26)
 msgctxt "movie 06C:781"
 msgid "We need you to make it to the lower Di-Cor mines."
-msgstr ""
+msgstr "我們需要你潛入下層的迪科爾礦區。"
 
 #. FLICS/06C.IFF frame 830 (21/26)
 msgctxt "movie 06C:830"
 msgid "You can blow up an Ore Separator with a FusionPac."
-msgstr ""
+msgstr "你可以用核融合炸藥包炸毀礦石分離機。"
 
 #. FLICS/06C.IFF frame 884 (22/26)
 msgctxt "movie 06C:884"
 msgid "We reestablished contact with Torch, our demolition"
-msgstr ""
+msgstr "我們重新連繫上了爆破專家"
 
 #. FLICS/06C.IFF frame 933 (23/26)
 msgctxt "movie 06C:933"
 msgid "expert. He can guide you through the mines."
-msgstr ""
+msgstr "火炬。他能帶你穿越礦區。"
 
 #. FLICS/06C.IFF frame 985 (24/26)
 msgctxt "movie 06C:985"
 msgid "Good luck."
-msgstr ""
+msgstr "祝你好運。"
 
 #. FLICS/06C.IFF frame 1008 (25/26)
 msgctxt "movie 06C:1008"
 msgid "We're all counting on you."
-msgstr ""
+msgstr "我們全都指望你了。"
 
 #. FLICS/06C.IFF frame 1035 (26/26)
 msgctxt "movie 06C:1035"
 msgid "Gather what you need here and board the tram."
-msgstr ""
+msgstr "在這裡整裝待發，然後搭上軌道車吧。"
 
 #. FLICS/06D.IFF frame 71 (1/8)
 msgctxt "movie 06D:71"
 msgid "Hey, killer! It's been a while!"
-msgstr ""
+msgstr "嘿，殺手！好久不見啦！"
 
 #. FLICS/06D.IFF frame 117 (2/8)
 msgctxt "movie 06D:117"
 msgid "But I had to get rid of two LMC guards"
-msgstr ""
+msgstr "剛才我得先甩掉兩個"
 
 #. FLICS/06D.IFF frame 155 (3/8)
 msgctxt "movie 06D:155"
 msgid "that were hot on my heels."
-msgstr ""
+msgstr "緊咬在我屁股後面的 LMC 警衛。"
 
 #. FLICS/06D.IFF frame 201 (4/8)
 msgctxt "movie 06D:201"
 msgid "There will be a junction just to the north of you."
-msgstr ""
+msgstr "你正北方不遠處有個岔路口。"
 
 #. FLICS/06D.IFF frame 244 (5/8)
 msgctxt "movie 06D:244"
 msgid "Make sure you take the corridor to the east."
-msgstr ""
+msgstr "記得一定要走東邊的走廊。"
 
 #. FLICS/06D.IFF frame 279 (6/8)
 msgctxt "movie 06D:279"
 msgid "The one to the west is a dead end."
-msgstr ""
+msgstr "西邊那條是死路，"
 
 #. FLICS/06D.IFF frame 314 (7/8)
 msgctxt "movie 06D:314"
 msgid "A new dig loaded with exposed Di-Cor. "
-msgstr ""
+msgstr "那是處新開挖的礦坑，到處都是裸露的迪科爾。"
 
 #. FLICS/06D.IFF frame 368 (8/8)
 msgctxt "movie 06D:368"
 msgid "Torch out."
-msgstr ""
+msgstr "火炬完畢。"
 
 #. FLICS/06E.IFF frame 70 (1/8)
 msgctxt "movie 06E:70"
 msgid "What'd ya think, I was kidding?"
-msgstr ""
+msgstr "你以為我是在開玩笑嗎？"
 
 #. FLICS/06E.IFF frame 104 (2/8)
 msgctxt "movie 06E:104"
 msgid "Look, if you hustle out and avoid more exposure,"
-msgstr ""
+msgstr "聽著，只要你趕快撤出來，別再繼續曝露，"
 
 #. FLICS/06E.IFF frame 146 (3/8)
 msgctxt "movie 06E:146"
 msgid "you might make it."
-msgstr ""
+msgstr "說不定還撐得過去。"
 
 #. FLICS/06E.IFF frame 169 (4/8)
 msgctxt "movie 06E:169"
 msgid "The first tunnel to your east has a "
-msgstr ""
+msgstr "你東邊第一條通道裡有一座"
 
 #. FLICS/06E.IFF frame 196 (5/8)
 msgctxt "movie 06E:196"
 msgid "Health Recharge Station that will help "
-msgstr ""
+msgstr "生命回復站，能幫你"
 
 #. FLICS/06E.IFF frame 228 (6/8)
 msgctxt "movie 06E:228"
 msgid "counteract the effects, but try that again, "
-msgstr ""
+msgstr "抵銷輻射影響。但你要是敢再試一次，"
 
 #. FLICS/06E.IFF frame 277 (7/8)
 msgctxt "movie 06E:277"
 msgid "tough guy, and you might end up like me. "
-msgstr ""
+msgstr "硬漢，你下場可能會變得跟我一樣。"
 
 #. FLICS/06E.IFF frame 339 (8/8)
 msgctxt "movie 06E:339"
 msgid "Torch out."
-msgstr ""
+msgstr "火炬完畢。"
 
 #. FLICS/06F.IFF frame 71 (1/8)
 msgctxt "movie 06F:71"
 msgid "Hey, Silencer. "
-msgstr ""
+msgstr "嘿，靜默者。"
 
 #. FLICS/06F.IFF frame 89 (2/8)
 msgctxt "movie 06F:89"
 msgid "Use the conveyer system to the east of you "
-msgstr ""
+msgstr "利用你東邊的輸送帶系統，"
 
 #. FLICS/06F.IFF frame 125 (3/8)
 msgctxt "movie 06F:125"
 msgid "as a short cut to the processing station. "
-msgstr ""
+msgstr "當作捷徑直通處理站。"
 
 #. FLICS/06F.IFF frame 164 (4/8)
 msgctxt "movie 06F:164"
 msgid "Make sure you reverse the direction"
-msgstr ""
+msgstr "記得一定要把輸送帶"
 
 #. FLICS/06F.IFF frame 186 (5/8)
 msgctxt "movie 06F:186"
 msgid "of the conveyer, or you'll find out first hand "
-msgstr ""
+msgstr "反轉方向，不然你很快就會親身領教"
 
 #. FLICS/06F.IFF frame 228 (6/8)
 msgctxt "movie 06F:228"
 msgid "the toxic effects of Di-Cor."
-msgstr ""
+msgstr "迪科爾的劇毒威力了。"
 
 #. FLICS/06F.IFF frame 263 (7/8)
 msgctxt "movie 06F:263"
 msgid "Hang tough, baby, you're almost there. "
-msgstr ""
+msgstr "撐住啊，老兄，你快到了。"
 
 #. FLICS/06F.IFF frame 301 (8/8)
 msgctxt "movie 06F:301"
 msgid "Torch out."
-msgstr ""
+msgstr "火炬完畢。"
 
 #. FLICS/06G.IFF frame 73 (1/3)
 msgctxt "movie 06G:73"
 msgid "If you take out that grate on the floor,"
-msgstr ""
+msgstr "只要把地板上那片鐵柵轟掉，"
 
 #. FLICS/06G.IFF frame 101 (2/3)
 msgctxt "movie 06G:101"
 msgid "you can drop down to the lower mining level."
-msgstr ""
+msgstr "你就能直接跳到下層礦區。"
 
 #. FLICS/06G.IFF frame 138 (3/3)
 msgctxt "movie 06G:138"
 msgid "Torch out."
-msgstr ""
+msgstr "火炬完畢。"
 
 #. FLICS/06H.IFF frame 71 (1/11)
 msgctxt "movie 06H:71"
 msgid "Hey, you made it!"
-msgstr ""
+msgstr "嘿，你辦到了！"
 
 #. FLICS/06H.IFF frame 101 (2/11)
 msgctxt "movie 06H:101"
 msgid "Now, place the FusionPac on the conveyer"
-msgstr ""
+msgstr "現在把核融合炸藥包放上輸送帶，"
 
 #. FLICS/06H.IFF frame 148 (3/11)
 msgctxt "movie 06H:148"
 msgid "and let it fall into the ore separator."
-msgstr ""
+msgstr "讓它掉進礦石分離機裡。"
 
 #. FLICS/06H.IFF frame 188 (4/11)
 msgctxt "movie 06H:188"
 msgid "Just mind you don't go in there with it. "
-msgstr ""
+msgstr "千萬別跟著一塊掉進去啊。"
 
 #. FLICS/06H.IFF frame 230 (5/11)
 msgctxt "movie 06H:230"
 msgid "If you think that ore is nasty, just try the pure stuff."
-msgstr ""
+msgstr "要是你覺得原礦已經夠毒了，那純化品才真要命。"
 
 #. FLICS/06H.IFF frame 282 (6/11)
 msgctxt "movie 06H:282"
 msgid "With the FusionPac in the hopper,"
-msgstr ""
+msgstr "核融合炸藥包一掉進料斗，"
 
 #. FLICS/06H.IFF frame 311 (7/11)
 msgctxt "movie 06H:311"
 msgid "start heading north and don't look back. "
-msgstr ""
+msgstr "就立刻往北狂奔，千萬別回頭。"
 
 #. FLICS/06H.IFF frame 352 (8/11)
 msgctxt "movie 06H:352"
 msgid "You'll have two minutes to make it to the"
-msgstr ""
+msgstr "你只有兩分鐘能衝到"
 
 #. FLICS/06H.IFF frame 375 (9/11)
 msgctxt "movie 06H:375"
 msgid "Tubeway station before the whole area will be slag."
-msgstr ""
+msgstr "軌道車站，否則整片區域都會炸成廢渣。"
 
 #. FLICS/06H.IFF frame 444 (10/11)
 msgctxt "movie 06H:444"
 msgid "You hang tough, buddy."
-msgstr ""
+msgstr "撐住啊，老兄。"
 
 #. FLICS/06H.IFF frame 466 (11/11)
 msgctxt "movie 06H:466"
 msgid "I'm Torch and I'm out."
-msgstr ""
+msgstr "我是火炬，通話完畢。"
 
 #. FLICS/06I.IFF frame 359 (1/9)
 msgctxt "movie 06I:359"
 msgid "The LMC has just released the following statement."
-msgstr ""
+msgstr "LMC 剛剛發布了以下聲明。"
 
 #. FLICS/06I.IFF frame 406 (2/9)
 msgctxt "movie 06I:406"
 msgid "A small group of terrorists was able to "
-msgstr ""
+msgstr "一小撮恐怖分子設法"
 
 #. FLICS/06I.IFF frame 437 (3/9)
 msgctxt "movie 06I:437"
 msgid "damage one of the LMC's Di-Cor separators."
-msgstr ""
+msgstr "破壞了 LMC 的一座迪科爾分離機。"
 
 #. FLICS/06I.IFF frame 484 (4/9)
 msgctxt "movie 06I:484"
 msgid "LMC Director Judith Leach claims that the damage "
-msgstr ""
+msgstr "LMC 茱蒂絲・利奇總監宣稱損害"
 
 #. FLICS/06I.IFF frame 522 (5/9)
 msgctxt "movie 06I:522"
 msgid "is minimal, but acknowledges that certain areas "
-msgstr ""
+msgstr "相當輕微，但也坦言部分地區"
 
 #. FLICS/06I.IFF frame 567 (6/9)
 msgctxt "movie 06I:567"
 msgid "may experience an energy shortage. "
-msgstr ""
+msgstr "可能會面臨能源短缺。"
 
 #. FLICS/06I.IFF frame 609 (7/9)
 msgctxt "movie 06I:609"
 msgid "This latest attack continues a Resistance tradition"
-msgstr ""
+msgstr "這起最新襲擊延續了反抗軍的一貫惡行："
 
 #. FLICS/06I.IFF frame 652 (8/9)
 msgctxt "movie 06I:652"
 msgid "of imparting grief and hardship on the "
-msgstr ""
+msgstr "將悲痛與苦難強加於"
 
 #. FLICS/06I.IFF frame 689 (9/9)
 msgctxt "movie 06I:689"
 msgid "general populace in order to express their radical views."
-msgstr ""
+msgstr "普羅大眾身上，藉此宣揚其激進主張。"
 
 #. FLICS/06J.IFF frame 361 (1/6)
 msgctxt "movie 06J:361"
 msgid "This just in from the Lunar Mining Cartel. "
-msgstr ""
+msgstr "來自月球礦業財團的最新快報。"
 
 #. FLICS/06J.IFF frame 402 (2/6)
 msgctxt "movie 06J:402"
 msgid "The production of Di-Coreallium is back on schedule and"
-msgstr ""
+msgstr "迪科爾元素的生產已重回正軌，"
 
 #. FLICS/06J.IFF frame 445 (3/6)
 msgctxt "movie 06J:445"
 msgid "will provide Earth with clean and safe energy for decades to come."
-msgstr ""
+msgstr "未來數十年都將為地球提供潔淨安全的能源。"
 
 #. FLICS/06J.IFF frame 505 (4/6)
 msgctxt "movie 06J:505"
 msgid "In a brief statement, President Gauthier complimented Chairman "
-msgstr ""
+msgstr "高堤耶總統在簡短聲明中，盛讚"
 
 #. FLICS/06J.IFF frame 557 (5/6)
 msgctxt "movie 06J:557"
 msgid "Nathaniel Draygan for his ability to get the production schedule back"
-msgstr ""
+msgstr "納撒尼爾・德雷根主席展現卓越手腕，"
 
 #. FLICS/06J.IFF frame 611 (6/6)
 msgctxt "movie 06J:611"
 msgid " on line in such a short time. Way to go, Mr. Chairman!"
-msgstr ""
+msgstr "火速讓產線恢復運作。幹得好，主席先生！"

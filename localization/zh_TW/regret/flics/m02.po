@@ -12,269 +12,269 @@ msgstr ""
 #. FLICS/02A.IFF frame 138 (1/10)
 msgctxt "movie 02A:138"
 msgid "Denning told me to expect you."
-msgstr ""
+msgstr "丹寧跟我說你會過來。"
 
 #. FLICS/02A.IFF frame 174 (2/10)
 msgctxt "movie 02A:174"
 msgid "Welcome to Hell!"
-msgstr ""
+msgstr "歡迎來到地獄！"
 
 #. FLICS/02A.IFF frame 206 (3/10)
 msgctxt "movie 02A:206"
 msgid "The Consortium is forcing prisoners here "
-msgstr ""
+msgstr "經濟聯盟強迫這裡的囚犯"
 
 #. FLICS/02A.IFF frame 238 (4/10)
 msgctxt "movie 02A:238"
 msgid "to work in the mines to extract Di-Cor."
-msgstr ""
+msgstr "進礦坑開採迪科爾礦。"
 
 #. FLICS/02A.IFF frame 287 (5/10)
 msgctxt "movie 02A:287"
 msgid "This stuff is so highly radioactive that "
-msgstr ""
+msgstr "這玩意兒的放射性強到離譜，"
 
 #. FLICS/02A.IFF frame 325 (6/10)
 msgctxt "movie 02A:325"
 msgid "my arm rotted off within two years."
-msgstr ""
+msgstr "不到兩年，我的手臂就爛掉了。"
 
 #. FLICS/02A.IFF frame 401 (7/10)
 msgctxt "movie 02A:401"
 msgid "Anyway, the Colonel wants to meet with you."
-msgstr ""
+msgstr "總之，上校想見你一面。"
 
 #. FLICS/02A.IFF frame 458 (8/10)
 msgctxt "movie 02A:458"
 msgid "He said to take the elevator to level 4. "
-msgstr ""
+msgstr "他說搭電梯到第四層，"
 
 #. FLICS/02A.IFF frame 496 (9/10)
 msgctxt "movie 02A:496"
 msgid "He'll find you from there."
-msgstr ""
+msgstr "他會在那裡找你。"
 
 #. FLICS/02A.IFF frame 527 (10/10)
 msgctxt "movie 02A:527"
 msgid "Torch out!"
-msgstr ""
+msgstr "火炬完畢！"
 
 #. FLICS/02B.IFF frame 69 (1/7)
 msgctxt "movie 02B:69"
 msgid "If you run into any Mechs on your way,"
-msgstr ""
+msgstr "如果你在路上碰到任何機甲，"
 
 #. FLICS/02B.IFF frame 102 (2/7)
 msgctxt "movie 02B:102"
 msgid "use the Di-Cor to your advantage."
-msgstr ""
+msgstr "善用迪科爾礦來對付它們。"
 
 #. FLICS/02B.IFF frame 135 (3/7)
 msgctxt "movie 02B:135"
 msgid "It interferes with their neural nets."
-msgstr ""
+msgstr "它會干擾機甲的神經網路。"
 
 #. FLICS/02B.IFF frame 171 (4/7)
 msgctxt "movie 02B:171"
 msgid "Blast the green ore containers and that "
-msgstr ""
+msgstr "打爆那些綠色的礦石容器，"
 
 #. FLICS/02B.IFF frame 206 (5/7)
 msgctxt "movie 02B:206"
 msgid "should take out any that are nearby."
-msgstr ""
+msgstr "就能解決掉附近所有機甲。"
 
 #. FLICS/02B.IFF frame 251 (6/7)
 msgctxt "movie 02B:251"
 msgid "Just don't get caught in it yourself."
-msgstr ""
+msgstr "只是小心別把自己也捲進去了。"
 
 #. FLICS/02B.IFF frame 289 (7/7)
 msgctxt "movie 02B:289"
 msgid "Torch out!"
-msgstr ""
+msgstr "火炬完畢！"
 
 #. FLICS/02C.IFF frame 74 (1/8)
 msgctxt "movie 02C:74"
 msgid "Captain!"
-msgstr ""
+msgstr "上尉！"
 
 #. FLICS/02C.IFF frame 108 (2/8)
 msgctxt "movie 02C:108"
 msgid "Captain, do you copy?"
-msgstr ""
+msgstr "上尉，聽得到嗎？"
 
 #. FLICS/02C.IFF frame 157 (3/8)
 msgctxt "movie 02C:157"
 msgid "There's a high concentration of Di-Cor"
-msgstr ""
+msgstr "有高濃度的迪科爾礦"
 
 #. FLICS/02C.IFF frame 191 (4/8)
 msgctxt "movie 02C:191"
 msgid "to the north of your area."
-msgstr ""
+msgstr "就在你所在區域的北邊。"
 
 #. FLICS/02C.IFF frame 222 (5/8)
 msgctxt "movie 02C:222"
 msgid "It's distorting our comm-bands."
-msgstr ""
+msgstr "它正在干擾我們的通訊波段。"
 
 #. FLICS/02C.IFF frame 260 (6/8)
 msgctxt "movie 02C:260"
 msgid "Try using the conveyor belt to your east. "
-msgstr ""
+msgstr "試試看搭你東邊的輸送帶，"
 
 #. FLICS/02C.IFF frame 301 (7/8)
 msgctxt "movie 02C:301"
 msgid "Should take you safely past the deposits. "
-msgstr ""
+msgstr "應該能帶你安全繞過礦脈。"
 
 #. FLICS/02C.IFF frame 350 (8/8)
 msgctxt "movie 02C:350"
 msgid "Torch out!"
-msgstr ""
+msgstr "火炬完畢！"
 
 #. FLICS/02D.IFF frame 71 (1/4)
 msgctxt "movie 02D:71"
 msgid "Silencer, you'll find a radiation shield"
-msgstr ""
+msgstr "靜默者，你會找到一面防輻射護盾，"
 
 #. FLICS/02D.IFF frame 111 (2/4)
 msgctxt "movie 02D:111"
 msgid "in one of the footlockers to your west. "
-msgstr ""
+msgstr "就在你西邊的其中一個置物箱裡。"
 
 #. FLICS/02D.IFF frame 148 (3/4)
 msgctxt "movie 02D:148"
 msgid "That should counter some of the effects of the Di-Cor."
-msgstr ""
+msgstr "應該能抵消部分迪科爾礦的輻射。"
 
 #. FLICS/02D.IFF frame 196 (4/4)
 msgctxt "movie 02D:196"
 msgid "Torch out."
-msgstr ""
+msgstr "火炬完畢。"
 
 #. FLICS/02E.IFF frame 70 (1/9)
 msgctxt "movie 02E:70"
 msgid "Captain! Several enemies are heading your way."
-msgstr ""
+msgstr "上尉！有好幾個敵人朝你過去了。"
 
 #. FLICS/02E.IFF frame 115 (2/9)
 msgctxt "movie 02E:115"
 msgid "There's a surveillance station nearby "
-msgstr ""
+msgstr "附近有一座監控站，"
 
 #. FLICS/02E.IFF frame 149 (3/9)
 msgctxt "movie 02E:149"
 msgid "where you can activate an Avatron."
-msgstr ""
+msgstr "你可以在那啟動一台阿瓦特隆機甲。"
 
 #. FLICS/02E.IFF frame 187 (4/9)
 msgctxt "movie 02E:187"
 msgid "Use it to take out local forces. "
-msgstr ""
+msgstr "用它清除周邊的敵軍。"
 
 #. FLICS/02E.IFF frame 226 (5/9)
 msgctxt "movie 02E:226"
 msgid "I think I'm being followed. "
-msgstr ""
+msgstr "我覺得我被跟蹤了。"
 
 #. FLICS/02E.IFF frame 245 (6/9)
 msgctxt "movie 02E:245"
 msgid "Don't know when I can contact you again. "
-msgstr ""
+msgstr "不知道下次什麼時候才能聯絡你。"
 
 #. FLICS/02E.IFF frame 276 (7/9)
 msgctxt "movie 02E:276"
 msgid "Get to the elevator on level 4."
-msgstr ""
+msgstr "快去第四層的電梯。"
 
 #. FLICS/02E.IFF frame 319 (8/9)
 msgctxt "movie 02E:319"
 msgid "Good luck."
-msgstr ""
+msgstr "祝你好運。"
 
 #. FLICS/02E.IFF frame 337 (9/9)
 msgctxt "movie 02E:337"
 msgid "Torch out."
-msgstr ""
+msgstr "火炬完畢。"
 
 #. FLICS/02F.IFF frame 153 (1/16)
 msgctxt "movie 02F:153"
 msgid "I've been hearing reports of disturbances in the mines."
-msgstr ""
+msgstr "我聽說礦區最近傳出了騷動。"
 
 #. FLICS/02F.IFF frame 208 (2/16)
 msgctxt "movie 02F:208"
 msgid "Chairman Draygan, you are to work with Director Leach"
-msgstr ""
+msgstr "德雷根主席，你要與利奇總監合作，"
 
 #. FLICS/02F.IFF frame 263 (3/16)
 msgctxt "movie 02F:263"
 msgid "and squelch this minor insurrection immediately."
-msgstr ""
+msgstr "立刻平息這場小小的叛亂。"
 
 #. FLICS/02F.IFF frame 335 (4/16)
 msgctxt "movie 02F:335"
 msgid "The services of Director Leach will not be necessary, Mr. President."
-msgstr ""
+msgstr "總統先生，這件事並不需要勞煩利奇總監。"
 
 #. FLICS/02F.IFF frame 402 (5/16)
 msgctxt "movie 02F:402"
 msgid "You will work with her and combine forces."
-msgstr ""
+msgstr "你必須與她合作，集結雙方力量。"
 
 #. FLICS/02F.IFF frame 466 (6/16)
 msgctxt "movie 02F:466"
 msgid "With all due respect, Mr. President, I am perfectly capable"
-msgstr ""
+msgstr "恕我直言，總統先生，我完全有能力"
 
 #. FLICS/02F.IFF frame 515 (7/16)
 msgctxt "movie 02F:515"
 msgid "of handling the security of my base. "
-msgstr ""
+msgstr "處理我基地的維安問題。"
 
 #. FLICS/02F.IFF frame 553 (8/16)
 msgctxt "movie 02F:553"
 msgid "I can assure you, I have the situation completely under control. "
-msgstr ""
+msgstr "我向您保證，一切都在我的掌控之中。"
 
 #. FLICS/02F.IFF frame 618 (9/16)
 msgctxt "movie 02F:618"
 msgid "It won't take long to eliminate this problem."
-msgstr ""
+msgstr "很快就能徹底解決這個麻煩。"
 
 #. FLICS/02F.IFF frame 659 (10/16)
 msgctxt "movie 02F:659"
 msgid "We cannot tolerate a drop in Di-Correallium production, Director. "
-msgstr ""
+msgstr "總監，我們絕不容許迪科爾礦產量下滑。"
 
 #. FLICS/02F.IFF frame 726 (11/16)
 msgctxt "movie 02F:726"
 msgid "The entire world energy supply depends on it."
-msgstr ""
+msgstr "全世界的能源供應都仰賴它。"
 
 #. FLICS/02F.IFF frame 780 (12/16)
 msgctxt "movie 02F:780"
 msgid "Have I not always satisfied the Consortium's needs?"
-msgstr ""
+msgstr "難道我哪次沒滿足經濟聯盟的需求嗎？"
 
 #. FLICS/02F.IFF frame 832 (13/16)
 msgctxt "movie 02F:832"
 msgid "You have at that, Director. "
-msgstr ""
+msgstr "這點我倒不否認，總監。"
 
 #. FLICS/02F.IFF frame 867 (14/16)
 msgctxt "movie 02F:867"
 msgid "Very well, I trust your efforts will eliminate this problem."
-msgstr ""
+msgstr "好吧，我相信妳能妥善消除這個隱患。"
 
 #. FLICS/02F.IFF frame 925 (15/16)
 msgctxt "movie 02F:925"
 msgid "Good day."
-msgstr ""
+msgstr "就這樣，再會。"
 
 #. FLICS/02F.IFF frame 1004 (16/16)
 msgctxt "movie 02F:1004"
 msgid "Handle it, Director Leach, or I will."
-msgstr ""
+msgstr "把這件事擺平，利奇總監，否則就由我來動手。"

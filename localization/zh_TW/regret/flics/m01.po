@@ -12,434 +12,434 @@ msgstr ""
 #. FLICS/01A.IFF frame 36 (1/14)
 msgctxt "movie 01A:36"
 msgid "I sure hope you're the Silencer that took out"
-msgstr ""
+msgstr "我真希望你就是那個替反抗軍"
 
 #. FLICS/01A.IFF frame 61 (2/14)
 msgctxt "movie 01A:61"
 msgid "the Vigilance Platform for the Resistance,"
-msgstr ""
+msgstr "端掉警戒號軌道平台的靜默者，"
 
 #. FLICS/01A.IFF frame 99 (3/14)
 msgctxt "movie 01A:99"
 msgid "otherwise one of us is gonna have a really bad day."
-msgstr ""
+msgstr "否則我們倆今天肯定有一個要倒大楣了。"
 
 #. FLICS/01A.IFF frame 157 (4/14)
 msgctxt "movie 01A:157"
 msgid "Attention! All personnel, Code 4!"
-msgstr ""
+msgstr "注意！全體人員，四級警報！"
 
 #. FLICS/01A.IFF frame 217 (5/14)
 msgctxt "movie 01A:217"
 msgid "Intruder on level 1. "
-msgstr ""
+msgstr "第 1 層發現入侵者。"
 
 #. FLICS/01A.IFF frame 248 (6/14)
 msgctxt "movie 01A:248"
 msgid "Repeat: Intruder on level 1!"
-msgstr ""
+msgstr "重複一遍：第 1 層發現入侵者！"
 
 #. FLICS/01A.IFF frame 274 (7/14)
 msgctxt "movie 01A:274"
 msgid "Name's Denning."
-msgstr ""
+msgstr "我叫丹寧。"
 
 #. FLICS/01A.IFF frame 296 (8/14)
 msgctxt "movie 01A:296"
 msgid "You've been picked up by an LMC freighter, my friend."
-msgstr ""
+msgstr "老兄，你被一艘 LMC 貨船給撈上來了。"
 
 #. FLICS/01A.IFF frame 356 (9/14)
 msgctxt "movie 01A:356"
 msgid "We're headed back to the Moon where"
-msgstr ""
+msgstr "我們正航向月球，"
 
 #. FLICS/01A.IFF frame 373 (10/14)
 msgctxt "movie 01A:373"
 msgid "the Consortium maintains a mining base."
-msgstr ""
+msgstr "經濟聯盟在那裡設有一座採礦基地。"
 
 #. FLICS/01A.IFF frame 413 (11/14)
 msgctxt "movie 01A:413"
 msgid "But don't worry, I have some associates who'll help you."
-msgstr ""
+msgstr "不過別擔心，我有些門路和夥伴能幫你。"
 
 #. FLICS/01A.IFF frame 465 (12/14)
 msgctxt "movie 01A:465"
 msgid "Get to level 3. I'll contact you there."
-msgstr ""
+msgstr "先殺到第 3 層，我到時候再聯絡你。"
 
 #. FLICS/01A.IFF frame 506 (13/14)
 msgctxt "movie 01A:506"
 msgid "Attention! All personnel. Code 4! Intruder on level 1."
-msgstr ""
+msgstr "注意！全體人員，四級警報！第 1 層發現入侵者。"
 
 #. FLICS/01A.IFF frame 595 (14/14)
 msgctxt "movie 01A:595"
 msgid "What are you waiting for? Go, go, go!"
-msgstr ""
+msgstr "還在等什麼？快走，快走！"
 
 #. FLICS/01B.IFF frame 93 (1/8)
 msgctxt "movie 01B:93"
 msgid "You there, Silencer? "
-msgstr ""
+msgstr "聽得到嗎，靜默者？"
 
 #. FLICS/01B.IFF frame 129 (2/8)
 msgctxt "movie 01B:129"
 msgid "I found a way off of the freighter. "
-msgstr ""
+msgstr "我找到逃離這艘貨船的辦法了。"
 
 #. FLICS/01B.IFF frame 165 (3/8)
 msgctxt "movie 01B:165"
 msgid "Take out the Plasma Turbine "
-msgstr ""
+msgstr "把電漿渦輪機給摧毀掉，"
 
 #. FLICS/01B.IFF frame 188 (4/8)
 msgctxt "movie 01B:188"
 msgid "that's propelling this piece of garbage. "
-msgstr ""
+msgstr "就是推動這堆破銅爛鐵的動力來源。"
 
 #. FLICS/01B.IFF frame 233 (5/8)
 msgctxt "movie 01B:233"
 msgid "That'll start a reaction that'll blow the ship to pieces."
-msgstr ""
+msgstr "那會引發連鎖反應，把整艘船炸得粉身碎骨。"
 
 #. FLICS/01B.IFF frame 336 (6/8)
 msgctxt "movie 01B:336"
 msgid "But hurry, we're getting closer to the moon"
-msgstr ""
+msgstr "但動作要快，我們離月球越來越近了，"
 
 #. FLICS/01B.IFF frame 372 (7/8)
 msgctxt "movie 01B:372"
 msgid "and we have to teleport off of this heap of trouble. "
-msgstr ""
+msgstr "我們必須趕快傳送離開這個是非之地。"
 
 #. FLICS/01B.IFF frame 417 (8/8)
 msgctxt "movie 01B:417"
 msgid "Denning out!"
-msgstr ""
+msgstr "丹寧結束通話！"
 
 #. FLICS/01C.IFF frame 76 (1/7)
 msgctxt "movie 01C:76"
 msgid "Hey, Silencer!"
-msgstr ""
+msgstr "喂，靜默者！"
 
 #. FLICS/01C.IFF frame 93 (2/7)
 msgctxt "movie 01C:93"
 msgid "There is a group of Mechs coming your way."
-msgstr ""
+msgstr "有一群機甲正朝你那邊過去。"
 
 #. FLICS/01C.IFF frame 133 (3/7)
 msgctxt "movie 01C:133"
 msgid "Check the footlocker to your west. "
-msgstr ""
+msgstr "去看看你西邊的儲物箱。"
 
 #. FLICS/01C.IFF frame 170 (4/7)
 msgctxt "movie 01C:170"
 msgid "I stashed a grenade launcher there for  "
-msgstr ""
+msgstr "我在裡面藏了一把榴彈發射器，"
 
 #. FLICS/01C.IFF frame 209 (5/7)
 msgctxt "movie 01C:209"
 msgid "special occasions."
-msgstr ""
+msgstr "專為這種特殊場合準備的。"
 
 #. FLICS/01C.IFF frame 239 (6/7)
 msgctxt "movie 01C:239"
 msgid "Take these bastards out. "
-msgstr ""
+msgstr "把這幫混帳全幹掉吧。"
 
 #. FLICS/01C.IFF frame 266 (7/7)
 msgctxt "movie 01C:266"
 msgid "I'll contact you later."
-msgstr ""
+msgstr "我稍後再聯絡你。"
 
 #. FLICS/01D.IFF frame 78 (1/8)
 msgctxt "movie 01D:78"
 msgid "I hid a blue keycard in a panel "
-msgstr ""
+msgstr "我藏了一張藍色安全門禁卡，"
 
 #. FLICS/01D.IFF frame 107 (2/8)
 msgctxt "movie 01D:107"
 msgid "on the north wall of the next room."
-msgstr ""
+msgstr "就在下個房間北牆的面板裡。"
 
 #. FLICS/01D.IFF frame 137 (3/8)
 msgctxt "movie 01D:137"
 msgid "It allows access to the upper deck. "
-msgstr ""
+msgstr "靠它就能通往上層甲板。"
 
 #. FLICS/01D.IFF frame 173 (4/8)
 msgctxt "movie 01D:173"
 msgid "That's the only way to the Plasma Turbine. "
-msgstr ""
+msgstr "那是前往電漿渦輪機的唯一途徑。"
 
 #. FLICS/01D.IFF frame 232 (5/8)
 msgctxt "movie 01D:232"
 msgid "Watch out though, you gonna encounter "
-msgstr ""
+msgstr "不過小心點，那一層的"
 
 #. FLICS/01D.IFF frame 252 (6/8)
 msgctxt "movie 01D:252"
 msgid "a lot of resistance on that level. "
-msgstr ""
+msgstr "敵人抵抗會相當猛烈。"
 
 #. FLICS/01D.IFF frame 290 (7/8)
 msgctxt "movie 01D:290"
 msgid "Good luck, Silencer!"
-msgstr ""
+msgstr "祝你好運，靜默者！"
 
 #. FLICS/01D.IFF frame 373 (8/8)
 msgctxt "movie 01D:373"
 msgid "Denning out!"
-msgstr ""
+msgstr "丹寧結束通話！"
 
 #. FLICS/01E.IFF frame 67 (1/5)
 msgctxt "movie 01E:67"
 msgid "Whoa! Hold on, killer!"
-msgstr ""
+msgstr "喔！先等等，殺手老兄！"
 
 #. FLICS/01E.IFF frame 96 (2/5)
 msgctxt "movie 01E:96"
 msgid "If you've got an Infrared Imager, use it now."
-msgstr ""
+msgstr "如果你手上有紅外線影像儀，現在就快用吧。"
 
 #. FLICS/01E.IFF frame 134 (3/5)
 msgctxt "movie 01E:134"
 msgid "There're sensors ahead that'll trigger"
-msgstr ""
+msgstr "前面有感應器，一個不留神就會觸發"
 
 #. FLICS/01E.IFF frame 159 (4/5)
 msgctxt "movie 01E:159"
 msgid "50,000 volt welcome mats if you don't watch out. "
-msgstr ""
+msgstr "五萬伏特的高壓電「迎賓地墊」。"
 
 #. FLICS/01E.IFF frame 211 (5/5)
 msgctxt "movie 01E:211"
 msgid "Denning out."
-msgstr ""
+msgstr "丹寧結束通話。"
 
 #. FLICS/01F.IFF frame 77 (1/7)
 msgctxt "movie 01F:77"
 msgid "Hey, you should've listened to me in the first place! "
-msgstr ""
+msgstr "喂，你一開始就該聽我的話嘛！"
 
 #. FLICS/01F.IFF frame 141 (2/7)
 msgctxt "movie 01F:141"
 msgid "Well, now the only way to get out of this mess "
-msgstr ""
+msgstr "好吧，現在擺脫這團爛攤子的唯一方法，"
 
 #. FLICS/01F.IFF frame 169 (3/7)
 msgctxt "movie 01F:169"
 msgid "is to take out the three generators in the corner."
-msgstr ""
+msgstr "就是摧毀角落裡那三台發電機。"
 
 #. FLICS/01F.IFF frame 212 (4/7)
 msgctxt "movie 01F:212"
 msgid "They're the power supply for the floortiles. "
-msgstr ""
+msgstr "它們正是那些電擊地板的電源。"
 
 #. FLICS/01F.IFF frame 330 (5/7)
 msgctxt "movie 01F:330"
 msgid "Next time why don't you try answering"
-msgstr ""
+msgstr "下次資料連結器響的時候，"
 
 #. FLICS/01F.IFF frame 356 (6/7)
 msgctxt "movie 01F:356"
 msgid "your Datalink when it beeps?"
-msgstr ""
+msgstr "怎麼不試著接聽一下呢？"
 
 #. FLICS/01F.IFF frame 393 (7/7)
 msgctxt "movie 01F:393"
 msgid "Denning out!"
-msgstr ""
+msgstr "丹寧結束通話！"
 
 #. FLICS/01G.IFF frame 75 (1/9)
 msgctxt "movie 01G:75"
 msgid "Trouble with those blast doors, hah?"
-msgstr ""
+msgstr "被那些防爆門給擋住了，對吧？"
 
 #. FLICS/01G.IFF frame 147 (2/9)
 msgctxt "movie 01G:147"
 msgid "They've sealed off all vital areas due to the alarm."
-msgstr ""
+msgstr "警報響起後，他們封鎖了所有重要區域。"
 
 #. FLICS/01G.IFF frame 200 (3/9)
 msgctxt "movie 01G:200"
 msgid "Hold on, I'm gonna work on the code."
-msgstr ""
+msgstr "等一下，我來破解密碼。"
 
 #. FLICS/01G.IFF frame 272 (4/9)
 msgctxt "movie 01G:272"
 msgid "I think I got it. Okay. 121!"
-msgstr ""
+msgstr "我想我搞定了。好，是 121！"
 
 #. FLICS/01G.IFF frame 324 (5/9)
 msgctxt "movie 01G:324"
 msgid "No! Scratch that! 122."
-msgstr ""
+msgstr "不！重來！是 122。"
 
 #. FLICS/01G.IFF frame 393 (6/9)
 msgctxt "movie 01G:393"
 msgid "Now get to the Plasma Turbine and make it go boom!"
-msgstr ""
+msgstr "現在快去電漿渦輪機那裡，把它轟上天吧！"
 
 #. FLICS/01G.IFF frame 455 (7/9)
 msgctxt "movie 01G:455"
 msgid "You'd better make it quick! "
-msgstr ""
+msgstr "你最好動作快點！"
 
 #. FLICS/01G.IFF frame 478 (8/9)
 msgctxt "movie 01G:478"
 msgid "We're closing in on the moon. "
-msgstr ""
+msgstr "我們正快速逼近月球。"
 
 #. FLICS/01G.IFF frame 497 (9/9)
 msgctxt "movie 01G:497"
 msgid "Denning out. "
-msgstr ""
+msgstr "丹寧結束通話。"
 
 #. FLICS/01H.IFF frame 77 (1/11)
 msgctxt "movie 01H:77"
 msgid "Yeehaw! Man, you made it! "
-msgstr ""
+msgstr "耶哈！老兄，你辦到了！"
 
 #. FLICS/01H.IFF frame 187 (2/11)
 msgctxt "movie 01H:187"
 msgid "Now you better get outta there fast "
-msgstr ""
+msgstr "現在你最好趕緊撤離那裡，"
 
 #. FLICS/01H.IFF frame 209 (3/11)
 msgctxt "movie 01H:209"
 msgid "because the freighter's gonna blow. "
-msgstr ""
+msgstr "因為這艘貨船馬上就要爆炸了。"
 
 #. FLICS/01H.IFF frame 236 (4/11)
 msgctxt "movie 01H:236"
 msgid "We're in teleport range of the LMC base. "
-msgstr ""
+msgstr "我們已經進入 LMC 基地的傳送範圍了。"
 
 #. FLICS/01H.IFF frame 275 (5/11)
 msgctxt "movie 01H:275"
 msgid "There's a telepad a couple of sectors ahead of you. "
-msgstr ""
+msgstr "你前方幾個區域處有一座傳送台。"
 
 #. FLICS/01H.IFF frame 309 (6/11)
 msgctxt "movie 01H:309"
 msgid "I've set the coordinates to put you down in the mines."
-msgstr ""
+msgstr "我已經把座標設定在礦坑裡了。"
 
 #. FLICS/01H.IFF frame 353 (7/11)
 msgctxt "movie 01H:353"
 msgid "A friend of mine will contact you when you get there."
-msgstr ""
+msgstr "你抵達後，我的一位朋友會與你聯繫。"
 
 #. FLICS/01H.IFF frame 394 (8/11)
 msgctxt "movie 01H:394"
 msgid "He'll guide you through the underground. "
-msgstr ""
+msgstr "他會帶你穿過地下通道。"
 
 #. FLICS/01H.IFF frame 432 (9/11)
 msgctxt "movie 01H:432"
 msgid "Good job, Silencer. "
-msgstr ""
+msgstr "幹得好，靜默者。"
 
 #. FLICS/01H.IFF frame 459 (10/11)
 msgctxt "movie 01H:459"
 msgid "Hope to see you around."
-msgstr ""
+msgstr "希望改天還能再見面。"
 
 #. FLICS/01H.IFF frame 486 (11/11)
 msgctxt "movie 01H:486"
 msgid "Denning out."
-msgstr ""
+msgstr "丹寧結束通話。"
 
 #. FLICS/01I.IFF frame 156 (1/18)
 msgctxt "movie 01I:156"
 msgid "It seems unlikely, that anyone working alone could have caused this."
-msgstr ""
+msgstr "光憑一個人，怎麼可能搞出這種事？"
 
 #. FLICS/01I.IFF frame 206 (2/18)
 msgctxt "movie 01I:206"
 msgid "But apparently, he was able to breach the freighter's security"
-msgstr ""
+msgstr "但顯然他竟然突破了貨船的保安系統，"
 
 #. FLICS/01I.IFF frame 243 (3/18)
 msgctxt "movie 01I:243"
 msgid "and destroy the Plasma Turbine."
-msgstr ""
+msgstr "還摧毀了電漿渦輪機。"
 
 #. FLICS/01I.IFF frame 267 (4/18)
 msgctxt "movie 01I:267"
 msgid "I don't understand it either, Director, but that's what"
-msgstr ""
+msgstr "我也不明白，總監，但這就是"
 
 #. FLICS/01I.IFF frame 311 (5/18)
 msgctxt "movie 01I:311"
 msgid "the freighter's last transmission said."
-msgstr ""
+msgstr "那艘貨船最後一次通訊的內容。"
 
 #. FLICS/01I.IFF frame 369 (6/18)
 msgctxt "movie 01I:369"
 msgid "I'll expect a detailed report later. "
-msgstr ""
+msgstr "稍後我要看到一份詳細報告。"
 
 #. FLICS/01I.IFF frame 488 (7/18)
 msgctxt "movie 01I:488"
 msgid "Chairman Draygan. This is an unexpected pleasure."
-msgstr ""
+msgstr "德雷根主席，真沒想到有幸大駕光臨。"
 
 #. FLICS/01I.IFF frame 561 (8/18)
 msgctxt "movie 01I:561"
 msgid "I'm not here for pleasure, Director Leach. "
-msgstr ""
+msgstr "我可不是來尋歡作樂的，利奇總監。"
 
 #. FLICS/01I.IFF frame 606 (9/18)
 msgctxt "movie 01I:606"
 msgid "I was ordered here by the President to inspect"
-msgstr ""
+msgstr "我是奉總統之命前來視察"
 
 #. FLICS/01I.IFF frame 642 (10/18)
 msgctxt "movie 01I:642"
 msgid "the Di-Cor mining operations."
-msgstr ""
+msgstr "迪科爾採礦作業的。"
 
 #. FLICS/01I.IFF frame 693 (11/18)
 msgctxt "movie 01I:693"
 msgid "But shortly after my arrival, I am forced to witness"
-msgstr ""
+msgstr "結果才剛抵達沒多久，我卻被迫親眼目睹"
 
 #. FLICS/01I.IFF frame 751 (12/18)
 msgctxt "movie 01I:751"
 msgid "an extremely valuable Di-Cor freighter"
-msgstr ""
+msgstr "一艘極其珍貴的迪科爾貨船，"
 
 #. FLICS/01I.IFF frame 798 (13/18)
 msgctxt "movie 01I:798"
 msgid "exploding over the surface of the moon. "
-msgstr ""
+msgstr "就在月球表面上空炸得粉身碎骨。"
 
 #. FLICS/01I.IFF frame 843 (14/18)
 msgctxt "movie 01I:843"
 msgid "It seems that one of my freighters picked up a lifepod"
-msgstr ""
+msgstr "據悉我旗下的一艘貨船打撈到一具救生艙，"
 
 #. FLICS/01I.IFF frame 883 (15/18)
 msgctxt "movie 01I:883"
 msgid "in the vicinity of the former Vigilance Platform. "
-msgstr ""
+msgstr "地點就在原警戒號軌道平台的附近空域。"
 
 #. FLICS/01I.IFF frame 930 (16/18)
 msgctxt "movie 01I:930"
 msgid "According to the messages from the freighter "
-msgstr ""
+msgstr "根據那艘貨船傳回的訊息，"
 
 #. FLICS/01I.IFF frame 968 (17/18)
 msgctxt "movie 01I:968"
 msgid "the ship's destruction was caused by a Silencer."
-msgstr ""
+msgstr "這艘船是被一名靜默者給摧毀的。"
 
 #. FLICS/01I.IFF frame 1043 (18/18)
 msgctxt "movie 01I:1043"
 msgid "A Silencer?"
-msgstr ""
+msgstr "一名靜默者？"

@@ -71,6 +71,12 @@
 - 完成 *Crusader: No Remorse* 全部 25 檔、**1,288 / 1,288 條（100.0%）** 正體中文翻譯（FMV 字幕 1,003 + 終端機／DataLink／VMAIL 221 + UI／武器 64）。
 - 通過 `cru_catalog.py check remorse`（0 error）、`font_coverage.py`（1,595 字元、0 缺字）、`po_compile.py`（`remorse_zh_TW.mo` 180,759 B）與 ScummVM 實機載入（1,288 entries loaded, 0 skipped）。
 
+## v1.8 — 2026-12-02（Phase 6B 完成 — 雙作 2,302 / 2,302 條 100% 完成）
+
+- 依據：[docs/reports/P6B-regret-translation.md](docs/reports/P6B-regret-translation.md)
+- 完成 *Crusader: No Regret* 全部 19 檔、**1,014 / 1,014 條（100.0%）** 正體中文翻譯（FMV 字幕 669 + 終端機／DataLink 279 + UI／武器 66）；雙作合計 **2,302 / 2,302（100.0%）** 全部完成。
+- 通過 `cru_catalog.py check regret`（0 error）、雙作合併 `font_coverage.py`（1,796 不重複字元、0 缺字）、`cru_catalog.py update both`（44 檔全數冪等保留）與 `po_compile.py`（`regret_zh_TW.mo` 141,355 B）。
+
 ---
 
 # 0. Project Mission

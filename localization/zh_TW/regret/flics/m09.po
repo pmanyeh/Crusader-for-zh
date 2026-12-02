@@ -12,149 +12,149 @@ msgstr ""
 #. FLICS/09A.IFF frame 69 (1/9)
 msgctxt "movie 09A:69"
 msgid "Captain, the base is being evacuated. "
-msgstr ""
+msgstr "上尉，基地正在緊急撤離。"
 
 #. FLICS/09A.IFF frame 107 (2/9)
 msgctxt "movie 09A:107"
 msgid "The self-destruction mechanism of the Lunar Base "
-msgstr ""
+msgstr "月球基地的自毀裝置"
 
 #. FLICS/09A.IFF frame 141 (3/9)
 msgctxt "movie 09A:141"
 msgid "has been activated. "
-msgstr ""
+msgstr "已經啟動了。"
 
 #. FLICS/09A.IFF frame 176 (4/9)
 msgctxt "movie 09A:176"
 msgid "That bastard Draygan wants to blow us all to Hell."
-msgstr ""
+msgstr "德雷根那個混帳想把我們全都炸下地獄。"
 
 #. FLICS/09A.IFF frame 220 (5/9)
 msgctxt "movie 09A:220"
 msgid "The place will go up like a fireworks factory in 15 min. "
-msgstr ""
+msgstr "十五分鐘後這裡就會像煙火工廠一樣炸上天。"
 
 #. FLICS/09A.IFF frame 265 (6/9)
 msgctxt "movie 09A:265"
 msgid "You need to get to the Central Computer Core"
-msgstr ""
+msgstr "你必須立刻趕往中央電腦核心，"
 
 #. FLICS/09A.IFF frame 294 (7/9)
 msgctxt "movie 09A:294"
 msgid "and stop that self-destruct."
-msgstr ""
+msgstr "中止自毀程序。"
 
 #. FLICS/09A.IFF frame 337 (8/9)
 msgctxt "movie 09A:337"
 msgid "Our time is running out. Give it your best. "
-msgstr ""
+msgstr "時間所剩無幾，全力以赴吧。"
 
 #. FLICS/09A.IFF frame 391 (9/9)
 msgctxt "movie 09A:391"
 msgid "Shepherd out."
-msgstr ""
+msgstr "雪佛德完畢。"
 
 #. FLICS/09B.IFF frame 72 (1/5)
 msgctxt "movie 09B:72"
 msgid "Watch it, Captain!"
-msgstr ""
+msgstr "小心，上尉！"
 
 #. FLICS/09B.IFF frame 89 (2/5)
 msgctxt "movie 09B:89"
 msgid "I've picked up a couple of Cryotrons ahead of you."
-msgstr ""
+msgstr "我偵測到你前方有幾台冷凍機甲。"
 
 #. FLICS/09B.IFF frame 132 (3/5)
 msgctxt "movie 09B:132"
 msgid "I managed to reroute a teleporter to jump you past"
-msgstr ""
+msgstr "我設法重設了一座傳送台，能把你直接送過"
 
 #. FLICS/09B.IFF frame 175 (4/5)
 msgctxt "movie 09B:175"
 msgid "the area,  you'll have to retrace your steps a bit."
-msgstr ""
+msgstr "這片區域，但你得稍微折返走回頭路。"
 
 #. FLICS/09B.IFF frame 226 (5/5)
 msgctxt "movie 09B:226"
 msgid "Shepherd out."
-msgstr ""
+msgstr "雪佛德完畢。"
 
 #. FLICS/09C.IFF frame 70 (1/6)
 msgctxt "movie 09C:70"
 msgid "Careful, Captain! Mechs ahead!"
-msgstr ""
+msgstr "當心，上尉！前方有機甲！"
 
 #. FLICS/09C.IFF frame 108 (2/6)
 msgctxt "movie 09C:108"
 msgid "Head south to the watch station."
-msgstr ""
+msgstr "往南前往警戒站。"
 
 #. FLICS/09C.IFF frame 141 (3/6)
 msgctxt "movie 09C:141"
 msgid "There's a Mech you can take control of."
-msgstr ""
+msgstr "那裡有一台機甲可供你遠端操控。"
 
 #. FLICS/09C.IFF frame 177 (4/6)
 msgctxt "movie 09C:177"
 msgid "I think you'll like being on the other side "
-msgstr ""
+msgstr "我想你會很樂意偶爾換自己"
 
 #. FLICS/09C.IFF frame 204 (5/6)
 msgctxt "movie 09C:204"
 msgid "of their guns for a while."
-msgstr ""
+msgstr "站到他們槍口後面開火的。"
 
 #. FLICS/09C.IFF frame 235 (6/6)
 msgctxt "movie 09C:235"
 msgid "Shepherd out."
-msgstr ""
+msgstr "雪佛德完畢。"
 
 #. FLICS/09D.IFF frame 71 (1/10)
 msgctxt "movie 09D:71"
 msgid "You did it, Captain."
-msgstr ""
+msgstr "你辦到了，上尉。"
 
 #. FLICS/09D.IFF frame 100 (2/10)
 msgctxt "movie 09D:100"
 msgid "But we've still got some tidying up to do. "
-msgstr ""
+msgstr "但我們還有點善後工作要處理。"
 
 #. FLICS/09D.IFF frame 135 (3/10)
 msgctxt "movie 09D:135"
 msgid "We can't let Draygan get away."
-msgstr ""
+msgstr "絕不能讓德雷根溜了。"
 
 #. FLICS/09D.IFF frame 169 (4/10)
 msgctxt "movie 09D:169"
 msgid "The LMC Headquarters has a landing pad,"
-msgstr ""
+msgstr "LMC 總部設有一座停機坪，"
 
 #. FLICS/09D.IFF frame 201 (5/10)
 msgctxt "movie 09D:201"
 msgid "from which he could take a shuttle and leave."
-msgstr ""
+msgstr "他可能會從那裡搭太空梭逃走。"
 
 #. FLICS/09D.IFF frame 240 (6/10)
 msgctxt "movie 09D:240"
 msgid "We've got to knock it out."
-msgstr ""
+msgstr "我們必須徹底摧毀那裡。"
 
 #. FLICS/09D.IFF frame 264 (7/10)
 msgctxt "movie 09D:264"
 msgid "Get down to the 4th level."
-msgstr ""
+msgstr "下到第四層去，"
 
 #. FLICS/09D.IFF frame 281 (8/10)
 msgctxt "movie 09D:281"
 msgid "You'll find a Tubeway entrance."
-msgstr ""
+msgstr "那裡有個軌道車入口。"
 
 #. FLICS/09D.IFF frame 309 (9/10)
 msgctxt "movie 09D:309"
 msgid "A tram will be waiting for you. "
-msgstr ""
+msgstr "會有一輛軌道車在那裡等你。"
 
 #. FLICS/09D.IFF frame 347 (10/10)
 msgctxt "movie 09D:347"
 msgid "Shepherd out."
-msgstr ""
+msgstr "雪佛德完畢。"

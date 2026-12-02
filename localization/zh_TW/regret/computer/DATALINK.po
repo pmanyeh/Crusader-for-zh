@@ -12,109 +12,109 @@ msgstr ""
 #. DATALINK (04D4:012E) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate and make contact with any possible operatives.^Secure transport back to Earth and make contact with General Maxis."
-msgstr ""
+msgstr "任務目標：^------------------^^找出並聯繫所有可能潛伏的情報人員。^設法取得返回地球的交通工具，並與麥克西斯將軍取得聯繫。"
 
 #. DATALINK (04D4:01E1) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Destroy Plasma Turbine on level 5."
-msgstr ""
+msgstr "任務目標：^------------------^^摧毀第 5 層的電漿渦輪機。"
 
 #. DATALINK (04D4:0219) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate telepad on level 5 to transport to the LMC Lunar Mining Base."
-msgstr ""
+msgstr "任務目標：^------------------^^找出第 5 層的傳送台，傳送前往 LMC 月球採礦基地。"
 
 #. DATALINK (04D4:0296) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate elevator on level 4 to rendezvous with the rebels' colonel."
-msgstr ""
+msgstr "任務目標：^------------------^^找出第 4 層的電梯，與反抗軍上校會合。"
 
 #. DATALINK (04D4:032A) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate Tubeway Guidance Terminal on level 3.^^Insert Trojan Horse program into TGT system."
-msgstr ""
+msgstr "任務目標：^------------------^^找出第 3 層的軌道車導引終端機。^^將特洛伊木馬程式植入 TGT 系統。"
 
 #. DATALINK (04D4:039F) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate transit station and take next available tram.^Take the tram to rebels' rendezvous point."
-msgstr ""
+msgstr "任務目標：^------------------^^找出轉運站並搭乘下一班軌道車。^搭乘軌道車前往反抗軍會合點。"
 
 #. DATALINK (04D4:0456) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate Network Access Terminal^on level 2.^^Download rebel prisoner files from LMC security system."
-msgstr ""
+msgstr "任務目標：^------------------^^找出第 2 層的網路存取終端機。^^從 LMC 安全系統下載反抗軍俘虜檔案。"
 
 #. DATALINK (04D4:04D4) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate closest transit station.^Tram has been programmed to return to the rebel meeting area."
-msgstr ""
+msgstr "任務目標：^------------------^^找出最近的轉運站。^軌道車已設定為返回反抗軍會合區。"
 
 #. DATALINK (04D4:0589) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate rebel prisoners^on level 4^and liberate them."
-msgstr ""
+msgstr "任務目標：^------------------^^找出第 4 層的反抗軍俘虜並加以營救。"
 
 #. DATALINK (04D4:05D3) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate transit station on level 4.^Tram has been programmed to return to rebel meeting area."
-msgstr ""
+msgstr "任務目標：^------------------^^找出第 4 層的轉運站。^軌道車已設定為返回反抗軍會合區。"
 
 #. DATALINK (04D4:0687) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate the Ore Separator^on level 6.^^Place FusionPac on conveyor.^^Exit area quickly."
-msgstr ""
+msgstr "任務目標：^------------------^^找出第 6 層的礦石分離機。^^將核融合炸藥包放置於輸送帶上。^^迅速撤離該區域。"
 
 #. DATALINK (04D4:06F8) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Quickly locate nearest transit station.^FusionPac will detonate shortly."
-msgstr ""
+msgstr "任務目標：^------------------^^迅速找出最近的轉運站。^核融合炸藥包即將引爆。"
 
 #. DATALINK (04D4:0796) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate the MFH canister in the north sector.^Disarm nerve gas^canister before it^contaminates O2^regeneration system."
-msgstr ""
+msgstr "任務目標：^------------------^^找出北區的 MFH 毒氣罐。^在神經毒氣罐污染氧氣再生系統前將其解除。"
 
 #. DATALINK (04D4:0826) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate nearest transit station and enter the next available tram.^Tram has been programmed to return to rebel meeting area."
-msgstr ""
+msgstr "任務目標：^------------------^^找出最近的轉運站並搭乘下一班軌道車。^軌道車已設定為返回反抗軍會合區。"
 
 #. DATALINK (04D4:08F9) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate the^Lunar Defence^Battery on^level 4.^^Destroy WEC troop transport before it lands at Lunar Base."
-msgstr ""
+msgstr "任務目標：^------------------^^找出第 4 層的月球防禦砲台。^^在 WEC 運兵船降落月球基地前將其摧毀。"
 
 #. DATALINK (04D4:097C) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate transit station on level 4.^Tram has been programmed to return to rebel camp."
-msgstr ""
+msgstr "任務目標：^------------------^^找出第 4 層的轉運站。^軌道車已設定為返回反抗軍營地。"
 
 #. DATALINK (04D4:0A28) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate the Central Computer Core on level 1.^^Disarm self-destruction system before Lunar Base is destroyed."
-msgstr ""
+msgstr "任務目標：^------------------^^找出第 1 層的中央電腦核心。^^在月球基地遭到摧毀前解除自毀系統。"
 
 #. DATALINK (04D4:0AAF) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate transit station on 4.^Tram has been programmed to take you to LMC Headquarters."
-msgstr ""
+msgstr "任務目標：^------------------^^找出第 4 層的轉運站。^軌道車已設定為載你前往 LMC 總部。"
 
 #. DATALINK (04D4:0B79) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate the Fusion Reactor on level 4.^Destroy objective with any means available."
-msgstr ""
+msgstr "任務目標：^------------------^^找出第 4 層的核融合反應爐。^不計任何代價摧毀目標。"
 
 #. DATALINK (04D4:0BE5) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate transit station on level 5.^Tram has been programmed to return to Rebel Headquarters."
-msgstr ""
+msgstr "任務目標：^------------------^^找出第 5 層的轉運站。^軌道車已設定為返回反抗軍總部。"
 
 #. DATALINK (04D4:0C6A) complete mission screen
 msgctxt "computer"
 msgid "^REBEL CAMP^__________^^Replenish supplies.^^Talk to officer in charge for next mission."
-msgstr ""
+msgstr "^反抗軍營地^__________^^補充補給品。^^向負責長官報到以領取下一個任務。"
 
 #. DATALINK (04D4:0CD7) complete mission screen
 msgctxt "computer"
 msgid "MISSION OBJECTIVE:^------------------^^Locate Chuck Denning a destroy his bald head.^^Head can only be destroyed by securing DetPacs to his ears."
-msgstr ""
+msgstr "任務目標：^------------------^^找出查克・丹寧並摧毀他的大光頭。^^唯有將遙控炸藥包牢牢貼在他耳朵上，才能摧毀這顆頭。"

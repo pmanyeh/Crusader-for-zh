@@ -12,229 +12,229 @@ msgstr ""
 #. FLICS/08A.IFF frame 30 (1/8)
 msgctxt "movie 08A:30"
 msgid "Leach faked that transmission, the whole thing, "
-msgstr ""
+msgstr "利奇偽造了整段通訊，全是假的，"
 
 #. FLICS/08A.IFF frame 65 (2/8)
 msgctxt "movie 08A:65"
 msgid "just so she could trap us. And we fell for it. "
-msgstr ""
+msgstr "就是為了誘捕我們。而我們還真中計了。"
 
 #. FLICS/08A.IFF frame 101 (3/8)
 msgctxt "movie 08A:101"
 msgid "We can't give up now. A troop transport "
-msgstr ""
+msgstr "我們現在絕不能放棄。一艘運兵艦"
 
 #. FLICS/08A.IFF frame 142 (4/8)
 msgctxt "movie 08A:142"
 msgid "with a squadron of Enforcers will arrive shortly."
-msgstr ""
+msgstr "載著整支執法者中隊，很快就要抵達了。"
 
 #. FLICS/08A.IFF frame 181 (5/8)
 msgctxt "movie 08A:181"
 msgid "Captain, if you can get to the Lunar Defense Battery"
-msgstr ""
+msgstr "上尉，只要你能趕到月球防禦砲台，"
 
 #. FLICS/08A.IFF frame 282 (6/8)
 msgctxt "movie 08A:282"
 msgid "you can take out that ship before it lands."
-msgstr ""
+msgstr "就能在那艘船降落前將它擊落。"
 
 #. FLICS/08A.IFF frame 320 (7/8)
 msgctxt "movie 08A:320"
 msgid "Shepherd and I will draw the LMC's attention."
-msgstr ""
+msgstr "雪佛德和我會去引開 LMC 的注意力。"
 
 #. FLICS/08A.IFF frame 376 (8/8)
 msgctxt "movie 08A:376"
 msgid "It's all or nothing now, Captain."
-msgstr ""
+msgstr "現在是孤注一擲的時候了，上尉。"
 
 #. FLICS/08B.IFF frame 83 (1/6)
 msgctxt "movie 08B:83"
 msgid "Heavily guarded area ahead, Captain. "
-msgstr ""
+msgstr "前方戒備森嚴，上尉。"
 
 #. FLICS/08B.IFF frame 120 (2/6)
 msgctxt "movie 08B:120"
 msgid "But there's a secret passage to the north. "
-msgstr ""
+msgstr "不過北邊有條秘密通道。"
 
 #. FLICS/08B.IFF frame 162 (3/6)
 msgctxt "movie 08B:162"
 msgid "Use passcode 1 - 3 - 8."
-msgstr ""
+msgstr "密碼是 1-3-8。"
 
 #. FLICS/08B.IFF frame 213 (4/6)
 msgctxt "movie 08B:213"
 msgid "I hope you'll be in range of that gun soon, "
-msgstr ""
+msgstr "希望你能盡快趕到那門防禦砲，"
 
 #. FLICS/08B.IFF frame 242 (5/6)
 msgctxt "movie 08B:242"
 msgid "because that troop transport is almost here."
-msgstr ""
+msgstr "因為那艘運兵艦就快到了。"
 
 #. FLICS/08B.IFF frame 284 (6/6)
 msgctxt "movie 08B:284"
 msgid "Ely out."
-msgstr ""
+msgstr "伊萊完畢。"
 
 #. FLICS/08C.IFF frame 74 (1/6)
 msgctxt "movie 08C:74"
 msgid "Things are getting hotter down here."
-msgstr ""
+msgstr "我們這邊的戰況越來越激烈了。"
 
 #. FLICS/08C.IFF frame 99 (2/6)
 msgctxt "movie 08C:99"
 msgid "You'll need to put it in a higher gear "
-msgstr ""
+msgstr "你得加快腳步全力衝刺，"
 
 #. FLICS/08C.IFF frame 116 (3/6)
 msgctxt "movie 08C:116"
 msgid "if you want to stop them."
-msgstr ""
+msgstr "才來得及阻止他們。"
 
 #. FLICS/08C.IFF frame 137 (4/6)
 msgctxt "movie 08C:137"
 msgid "That ship is on final approach, "
-msgstr ""
+msgstr "那艘運兵艦正在進行最後進場，"
 
 #. FLICS/08C.IFF frame 158 (5/6)
 msgctxt "movie 08C:158"
 msgid "so you've only got minutes!"
-msgstr ""
+msgstr "你只剩幾分鐘了！"
 
 #. FLICS/08C.IFF frame 183 (6/6)
 msgctxt "movie 08C:183"
 msgid "Ely out."
-msgstr ""
+msgstr "伊萊完畢。"
 
 #. FLICS/08D.IFF frame 75 (1/4)
 msgctxt "movie 08D:75"
 msgid "Captain, it's too late."
-msgstr ""
+msgstr "上尉，太遲了。"
 
 #. FLICS/08D.IFF frame 128 (2/4)
 msgctxt "movie 08D:128"
 msgid "You didn't make it in on time."
-msgstr ""
+msgstr "你沒能及時趕上。"
 
 #. FLICS/08D.IFF frame 154 (3/4)
 msgctxt "movie 08D:154"
 msgid "The transport has landed ..."
-msgstr ""
+msgstr "運兵艦已經降落了……"
 
 #. FLICS/08D.IFF frame 179 (4/4)
 msgctxt "movie 08D:179"
 msgid "We're being overrun ..."
-msgstr ""
+msgstr "我們守不住了……"
 
 #. FLICS/08E.IFF frame 93 (1/6)
 msgctxt "movie 08E:93"
 msgid "Good work, Captain."
-msgstr ""
+msgstr "幹得好，上尉。"
 
 #. FLICS/08E.IFF frame 132 (2/6)
 msgctxt "movie 08E:132"
 msgid "But I've got a bad feeling about this."
-msgstr ""
+msgstr "不過我心裡有股不祥的預感。"
 
 #. FLICS/08E.IFF frame 175 (3/6)
 msgctxt "movie 08E:175"
 msgid "That was a little too easy."
-msgstr ""
+msgstr "剛才未免順利得有點過頭了。"
 
 #. FLICS/08E.IFF frame 213 (4/6)
 msgctxt "movie 08E:213"
 msgid "Board the tram and I'll contact you there as soon "
-msgstr ""
+msgstr "先搭上軌道車，我一查出更多線索"
 
 #. FLICS/08E.IFF frame 241 (5/6)
 msgctxt "movie 08E:241"
 msgid "as I find out more."
-msgstr ""
+msgstr "就會立刻聯絡你。"
 
 #. FLICS/08E.IFF frame 268 (6/6)
 msgctxt "movie 08E:268"
 msgid "Stay sharp! Ely out."
-msgstr ""
+msgstr "保持警覺！伊萊完畢。"
 
 #. FLICS/08F.IFF frame 262 (1/16)
 msgctxt "movie 08F:262"
 msgid "You wanted to see me, Chairman Draygan?"
-msgstr ""
+msgstr "德雷根主席，您找我？"
 
 #. FLICS/08F.IFF frame 340 (2/16)
 msgctxt "movie 08F:340"
 msgid "Sir, you wanted to see me?"
-msgstr ""
+msgstr "長官，您找我有事嗎？"
 
 #. FLICS/08F.IFF frame 394 (3/16)
 msgctxt "movie 08F:394"
 msgid "Yes, Director Leach."
-msgstr ""
+msgstr "是的，利奇總監。"
 
 #. FLICS/08F.IFF frame 434 (4/16)
 msgctxt "movie 08F:434"
 msgid "Due to your inability to bring order to this base,"
-msgstr ""
+msgstr "鑑於妳無力恢復這座基地的秩序，"
 
 #. FLICS/08F.IFF frame 496 (5/16)
 msgctxt "movie 08F:496"
 msgid "the Consortium has decided to offer you early retirement."
-msgstr ""
+msgstr "經濟聯盟決定讓妳「提早退休」。"
 
 #. FLICS/08F.IFF frame 593 (6/16)
 msgctxt "movie 08F:593"
 msgid "What?"
-msgstr ""
+msgstr "什麼？"
 
 #. FLICS/08F.IFF frame 686 (7/16)
 msgctxt "movie 08F:686"
 msgid "Let me go of me!"
-msgstr ""
+msgstr "放開我！"
 
 #. FLICS/08F.IFF frame 771 (8/16)
 msgctxt "movie 08F:771"
 msgid "Let me go!"
-msgstr ""
+msgstr "快放開我！"
 
 #. FLICS/08F.IFF frame 794 (9/16)
 msgctxt "movie 08F:794"
 msgid "I said let me go!"
-msgstr ""
+msgstr "我叫你們放開我！"
 
 #. FLICS/08F.IFF frame 940 (10/16)
 msgctxt "movie 08F:940"
 msgid "Chairman Draygan, what are you doing?"
-msgstr ""
+msgstr "德雷根主席，你在做什麼？"
 
 #. FLICS/08F.IFF frame 985 (11/16)
 msgctxt "movie 08F:985"
 msgid "Putting an end to this rebel problem once and for all."
-msgstr ""
+msgstr "一勞永逸地解決這群反抗軍的麻煩。"
 
 #. FLICS/08F.IFF frame 1044 (12/16)
 msgctxt "movie 08F:1044"
 msgid "But you'll destroy the Lunar Base!"
-msgstr ""
+msgstr "但你會毀掉整座月球基地的！"
 
 #. FLICS/08F.IFF frame 1103 (13/16)
 msgctxt "movie 08F:1103"
 msgid "Exactly! Take her away!"
-msgstr ""
+msgstr "正是如此！把她帶走！"
 
 #. FLICS/08F.IFF frame 1186 (14/16)
 msgctxt "movie 08F:1186"
 msgid "You can't do this! President Gauthier will hear of this!"
-msgstr ""
+msgstr "你不能這麼做！高堤耶總統一定會知道這件事！"
 
 #. FLICS/08F.IFF frame 1262 (15/16)
 msgctxt "movie 08F:1262"
 msgid "Not where you are going, Director."
-msgstr ""
+msgstr "妳要去的地方可傳不到他耳裡，總監。"
 
 #. FLICS/08F.IFF frame 1410 (16/16)
 msgctxt "movie 08F:1410"
 msgid "Au revoir, you little rebels."
-msgstr ""
+msgstr "再會了，你們這群小叛賊。"

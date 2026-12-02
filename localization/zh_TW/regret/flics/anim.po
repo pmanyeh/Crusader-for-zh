@@ -12,139 +12,139 @@ msgstr ""
 #. FLICS/ANIM01.IFF frame 476 (1/22)
 msgctxt "movie ANIM01:476"
 msgid "Lifepod! Nothing can survive for very long in one of those."
-msgstr ""
+msgstr "救生艙！在這種東西裡，什麼都活不了多久。"
 
 #. FLICS/ANIM01.IFF frame 530 (2/22)
 msgctxt "movie ANIM01:530"
 msgid "What's Command looking for, anyway?"
-msgstr ""
+msgstr "話說回來，指揮部到底在找什麼？"
 
 #. FLICS/ANIM01.IFF frame 560 (3/22)
 msgctxt "movie ANIM01:560"
 msgid "Don't know! Draygan must want it pretty bad, though."
-msgstr ""
+msgstr "不知道！不過德雷根肯定非常想要它。"
 
 #. FLICS/ANIM01.IFF frame 600 (4/22)
 msgctxt "movie ANIM01:600"
 msgid "Every ship in the area has been ordered to assist."
-msgstr ""
+msgstr "這片空域的每艘船都奉命前來協尋。"
 
 #. FLICS/ANIM01.IFF frame 662 (5/22)
 msgctxt "movie ANIM01:662"
 msgid "Radiation yields ... nominal. Tractor crews: please stand by."
-msgstr ""
+msgstr "輻射數值……正常。牽引小組，請待命。"
 
 #. FLICS/ANIM01.IFF frame 757 (6/22)
 msgctxt "movie ANIM01:757"
 msgid "Okay! Shut it down!"
-msgstr ""
+msgstr "好了！關閉系統！"
 
 #. FLICS/ANIM01.IFF frame 793 (7/22)
 msgctxt "movie ANIM01:793"
 msgid "The hull seems intact. Let's open her up."
-msgstr ""
+msgstr "艙殼看起來完好無缺，我們把它切開吧。"
 
 #. FLICS/ANIM01.IFF frame 864 (8/22)
 msgctxt "movie ANIM01:864"
 msgid "Attention! Plasma Talon has been activated. Please stand clear."
-msgstr ""
+msgstr "注意！電漿利爪已啟動，請保持安全距離。"
 
 #. FLICS/ANIM01.IFF frame 1039 (9/22)
 msgctxt "movie ANIM01:1039"
 msgid "Lifepod hull integrity has been compromised. Material disintegrated."
-msgstr ""
+msgstr "救生艙殼結構已破壞，表層材質已瓦解。"
 
 #. FLICS/ANIM01.IFF frame 1125 (10/22)
 msgctxt "movie ANIM01:1125"
 msgid "Alright, let's move in and have a look."
-msgstr ""
+msgstr "好，我們進去瞧瞧吧。"
 
 #. FLICS/ANIM01.IFF frame 1169 (11/22)
 msgctxt "movie ANIM01:1169"
 msgid "I hope it's not a mess like the last one."
-msgstr ""
+msgstr "希望別像上次那樣慘不忍睹。"
 
 #. FLICS/ANIM01.IFF frame 1223 (12/22)
 msgctxt "movie ANIM01:1223"
 msgid "It's one of those Silencers."
-msgstr ""
+msgstr "是那些靜默者之一。"
 
 #. FLICS/ANIM01.IFF frame 1258 (13/22)
 msgctxt "movie ANIM01:1258"
 msgid "He's not moving, either."
-msgstr ""
+msgstr "而且他也一動也不動了。"
 
 #. FLICS/ANIM01.IFF frame 1287 (14/22)
 msgctxt "movie ANIM01:1287"
 msgid "You better notify control. They'll wanna know about this one."
-msgstr ""
+msgstr "你最好通知控制中心，他們一定會想知道這件事。"
 
 #. FLICS/ANIM01.IFF frame 1343 (15/22)
 msgctxt "movie ANIM01:1343"
 msgid "OPs! This is cargo bay 13. We found something!"
-msgstr ""
+msgstr "作戰室！這裡是 13 號貨艙，我們發現東西了！"
 
 #. FLICS/ANIM01.IFF frame 1399 (16/22)
 msgctxt "movie ANIM01:1399"
 msgid "We'll need medical personnel."
-msgstr ""
+msgstr "我們需要醫護人員。"
 
 #. FLICS/ANIM01.IFF frame 1423 (17/22)
 msgctxt "movie ANIM01:1423"
 msgid "I don't think medics are gonna help this one."
-msgstr ""
+msgstr "我看醫護人員也救不了這傢伙。"
 
 #. FLICS/ANIM01.IFF frame 1488 (18/22)
 msgctxt "movie ANIM01:1488"
 msgid "OPs! We have a man down in cargo bay 13."
-msgstr ""
+msgstr "作戰室！13 號貨艙有人倒下了！"
 
 #. FLICS/ANIM01.IFF frame 1527 (19/22)
 msgctxt "movie ANIM01:1527"
 msgid "Requesting immediate assistance!"
-msgstr ""
+msgstr "請求立即支援！"
 
 #. FLICS/ANIM01.IFF frame 1563 (20/22)
 msgctxt "movie ANIM01:1563"
 msgid "Attention! Attention! Intruder located in cargo bay 13."
-msgstr ""
+msgstr "注意！注意！13 號貨艙發現入侵者。"
 
 #. FLICS/ANIM01.IFF frame 1648 (21/22)
 msgctxt "movie ANIM01:1648"
 msgid "Immediate assistance is required."
-msgstr ""
+msgstr "請立即前往支援。"
 
 #. FLICS/ANIM01.IFF frame 1856 (22/22)
 msgctxt "movie ANIM01:1856"
 msgid "Attention! Attention! Defense Condition Alpha is in effect."
-msgstr ""
+msgstr "注意！注意！阿爾法防禦狀態現已生效。"
 
 #. FLICS/ANIM13.IFF frame 391 (1/6)
 msgctxt "movie ANIM13:391"
 msgid "You are a hell of a one man army, Silencer."
-msgstr ""
+msgstr "你真是名副其實的一人軍團，靜默者。"
 
 #. FLICS/ANIM13.IFF frame 426 (2/6)
 msgctxt "movie ANIM13:426"
 msgid "Captain, all these people are finally free - thanks to you."
-msgstr ""
+msgstr "上尉，這一切全虧了你，這些人終於重獲自由了。"
 
 #. FLICS/ANIM13.IFF frame 470 (3/6)
 msgctxt "movie ANIM13:470"
 msgid "But we still have a lot of work ahead of us, "
-msgstr ""
+msgstr "但我們眼前還有漫長的路要走，"
 
 #. FLICS/ANIM13.IFF frame 505 (4/6)
 msgctxt "movie ANIM13:505"
 msgid "and I'm sure that President Gauthier will not sit idly by"
-msgstr ""
+msgstr "而且我敢肯定，高堤耶總統絕不會坐視不管，"
 
 #. FLICS/ANIM13.IFF frame 549 (5/6)
 msgctxt "movie ANIM13:549"
 msgid "while we're dismantling the WEC. "
-msgstr ""
+msgstr "眼睜睜看我們瓦解 WEC。"
 
 #. FLICS/ANIM13.IFF frame 596 (6/6)
 msgctxt "movie ANIM13:596"
 msgid "Ely out."
-msgstr ""
+msgstr "伊萊結束通話。"

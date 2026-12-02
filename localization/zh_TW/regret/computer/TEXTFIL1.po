@@ -12,309 +12,309 @@ msgstr ""
 #. TEXTFIL1 (0A1F:0013)
 msgctxt "computer"
 msgid "ATTENTION:         ^The telepads have  ^been temporarily   ^disabled. In case  ^of an emergency,   ^use passcode:     ^^{num}.                  ^Thank you.         "
-msgstr ""
+msgstr "注意：^傳送台目前已暫時停用。若遇緊急情況，請使用通行密碼：^^{num}。^謝謝合作。"
 
 #. TEXTFIL1 (0A1F:00D1)
 msgctxt "computer"
 msgid "The laser barriers ^have now been      ^deactivated.       "
-msgstr ""
+msgstr "雷射光柵現已解除。"
 
 #. TEXTFIL1 (0A1F:0127)
 msgctxt "computer"
 msgid "The mining doors   ^have been locked   ^due to an intruder ^that has been      ^sighted.          ^^The access number  ^was changed to: **^^{num}."
-msgstr ""
+msgstr "因發現入侵者，採礦區大門均已封鎖。^^通行密碼已變更為：**^^{num}。"
 
 #. TEXTFIL1 (0A1F:01CE)
 msgctxt "computer"
 msgid "61 Generic -       ^No Passcode        "
-msgstr ""
+msgstr "61 通用訊息 -^無通行密碼"
 
 #. TEXTFIL1 (0A1F:0210)
 msgctxt "computer"
 msgid "To activate the    ^additional telepad,^use passcode:      ^{num}.                  "
-msgstr ""
+msgstr "若要啟動備用傳送台，請使用通行密碼：^{num}。"
 
 #. TEXTFIL1 (0A1F:0279)
 msgctxt "computer"
 msgid "62 Generic -       ^No Passcode        "
-msgstr ""
+msgstr "62 通用訊息 -^無通行密碼"
 
 #. TEXTFIL1 (0A1F:02B3)
 msgctxt "computer"
 msgid "Vetron is unable to^comply to control  ^request.           "
-msgstr ""
+msgstr "維特隆機甲無法回應控制請求。"
 
 #. TEXTFIL1 (0A1F:0301)
 msgctxt "computer"
 msgid "Vetron Status: Busy"
-msgstr ""
+msgstr "維特隆機甲狀態：忙碌中"
 
 #. TEXTFIL1 (0A1F:0327)
 msgctxt "computer"
 msgid "Taking control of ^Vetron            "
-msgstr ""
+msgstr "正在接管維特隆機甲"
 
 #. TEXTFIL1 (0A1F:035F)
 msgctxt "computer"
 msgid "Retaking control of^Vetron             "
-msgstr ""
+msgstr "正在重新接管維特隆機甲"
 
 #. TEXTFIL1 (0A1F:0399)
 msgctxt "computer"
 msgid "Now in phase 1 of  ^laser deactivation."
-msgstr ""
+msgstr "現已進入雷射停用第 1 階段。"
 
 #. TEXTFIL1 (0A1F:03D3)
 msgctxt "computer"
 msgid "Phase 2 of laser   ^deactivation is now^entered.           "
-msgstr ""
+msgstr "現已進入雷射停用第 2 階段。"
 
 #. TEXTFIL1 (0A1F:0421)
 msgctxt "computer"
 msgid "The lasers have    ^been temporarily   ^deactivated.       "
-msgstr ""
+msgstr "雷射已暫時停用。"
 
 #. TEXTFIL1 (0A1F:046F)
 msgctxt "computer"
 msgid "SECURITY ACCESS NOW^DENIED *.*.*.*    ^^Anti-saboteur      ^precautions now in ^effect.            "
-msgstr ""
+msgstr "安全存取權限現已拒絕 *.*.*.*^^防破壞應變措施已生效。"
 
 #. TEXTFIL1 (0A1F:04E5)
 msgctxt "computer"
 msgid "Alan,              ^please remember to ^lock the safe      ^tonight.          ^^You know as well as^I do that Leach    ^will have our heads^if those security  ^cards disappear.  ^^Chuck"
-msgstr ""
+msgstr "艾倫，^今晚請記得鎖好保險箱。^^你我都很清楚，要是那些安全門禁卡不見了，利奇肯定會要了我們的腦袋。^^查克"
 
 #. TEXTFIL1 (0A1F:05B1)
 msgctxt "computer"
 msgid "LMC SECURITY       ^DIVISION:         ^^------------      ^^ACCESSING DATABASE:^^Permission to     ^activate CAMETRON  ^534A *.*.*.*      ^^<<APPROVED>>       "
-msgstr ""
+msgstr "LMC 保安部門：^^------------^^正在存取資料庫：^^申請啟動監視機甲 534A *.*.*.*^^<<已核准>>"
 
 #. TEXTFIL1 (0A1F:0663)
 msgctxt "computer"
 msgid "LMC SECURITY       ^DIVISION:         ^^------------      ^^ACCESSING DATABASE:^^Permission to     ^activate CAMETRON  ^534A *.*.*.*      ^^<<UNIT OFFLINE>>   "
-msgstr ""
+msgstr "LMC 保安部門：^^------------^^正在存取資料庫：^^申請啟動監視機甲 534A *.*.*.*^^<<機組已離線>>"
 
 #. TEXTFIL1 (0A1F:0715)
 msgctxt "computer"
 msgid "Alright, Isaac,    ^I solved your      ^little puzzle.    ^^Now I've changed   ^the passcode to the^closet. I hope you ^know the exact     ^temperature at     ^which paper burns.^^Bradbury."
-msgstr ""
+msgstr "好啦，艾薩克，^我解開你的小謎題了。^^現在我換掉了儲藏室的密碼。希望你知道紙張燃燒的精確溫度。^^布萊伯利"
 
 #. TEXTFIL1 (0A1F:07E5)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^NETLINK ACCESS:*.*^^Now resetting the  ^anti-saboteur      ^precautions.       "
-msgstr ""
+msgstr "LMC 安全系統^網路連線存取：*.*^^正在重置防破壞應變措施。"
 
 #. TEXTFIL1 (0A1F:0863)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Unable to access   ^PG445 *.*.*.*     ^^Red Alert is in    ^progress           "
-msgstr ""
+msgstr "LMC 安全系統^無法存取 PG445 *.*.*.*^^目前處於紅色警戒狀態"
 
 #. TEXTFIL1 (0A1F:08D1)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing PG445    ^Please wait *.*.*.*^Electric bridge    ^is now extended    "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 PG445^請稍候 *.*.*.*^電動橋現已伸展"
 
 #. TEXTFIL1 (0A1F:0947)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^LMCKP1153 code is  ^currently listed at^204. *.*.*.*       ^This code expires  ^upon use, and will ^no longer be valid ^at this site.      "
-msgstr ""
+msgstr "LMC 安全系統^LMCKP1153 目前登錄之密碼為 204。*.*.*.*^此密碼一經使用即失效，無法再於此處通行。"
 
 #. TEXTFIL1 (0A1F:0A01)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Due to breaches in ^LMC Security, we   ^now enforce keypad ^usage to enable all^security systems. ^^LMCSS151 is set at ^105.               "
-msgstr ""
+msgstr "LMC 安全系統^鑑於 LMC 保安系統屢遭入侵，現強制規定所有安全系統均須透過密碼鍵盤啟用。^^LMCSS151 目前設定為 105。"
 
 #. TEXTFIL1 (0A1F:0AC7)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing SEC0     ^{num}.^^Please wait .*.*^Access complete.  *^Thresher Cannon    ^shields 1 and 3 now^<DEACTIVATED>      "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 SEC0^{num}。^^請稍候 .*.*^存取完成。*^長尾鯊防禦砲 1 號與 3 號護盾現已^<停用>"
 
 #. TEXTFIL1 (0A1F:0B80)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing SEC0730  ^Please wait .*.*.* ^Access complete.  *^Thresher Cannon    ^shields 1 and 3 now^<DEACTIVATED>      "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 SEC0730^請稍候 .*.*.*^存取完成。*^長尾鯊防禦砲 1 號與 3 號護盾現已^<停用>"
 
 #. TEXTFIL1 (0A1F:0C26)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Barrier wall is now^<DEACTIVATED>      "
-msgstr ""
+msgstr "LMC 安全系統^屏障牆現已^<停用>"
 
 #. TEXTFIL1 (0A1F:0C6C)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Current status:    ^TC1217             "
-msgstr ""
+msgstr "LMC 安全系統^目前狀態：^TC1217"
 
 #. TEXTFIL1 (0A1F:0CC2)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Power generator has^been destroyed.   ^^Barrier wall is no ^longer operational."
-msgstr ""
+msgstr "LMC 安全系統^發電機已被摧毀。^^屏障牆無法運作。"
 
 #. TEXTFIL1 (0A1F:0D40)
 msgctxt "computer"
 msgid "Tutley,            ^your telepad is now^working. It can be ^manually shut off, ^or turned on if you^wish to teleport.  ^The code is:  ***  ^{num}^Enjoy! Jym        "
-msgstr ""
+msgstr "塔特利，^你的傳送台修好了。你可以手動關閉，或是在需要傳送時開啟。^密碼是：***^{num}^好好享用吧！吉姆"
 
 #. TEXTFIL1 (0A1F:0E09)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Medichamber now    ^open.             ^^<ACCESS GRANTED>   "
-msgstr ""
+msgstr "LMC 安全系統^醫療艙現已開啟。^^<准許存取>"
 
 #. TEXTFIL1 (0A1F:0E7B)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Unable to access   ^PG295.            ^^Red Alert in now   ^progress.          "
-msgstr ""
+msgstr "LMC 安全系統^無法存取 PG295。^^目前正處於紅色警戒狀態。"
 
 #. TEXTFIL1 (0A1F:0EE9)
 msgctxt "computer"
 msgid "Generic text here  "
-msgstr ""
+msgstr "此處為通用文字"
 
 #. TEXTFIL1 (0A1F:0F07)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Accessing PG295    ^Please wait *.*.*. ^Door is now open.  "
-msgstr ""
+msgstr "LMC 安全系統^正在存取 PG295^請稍候 *.*.*.^門現已開啟。"
 
 #. TEXTFIL1 (0A1F:0F71)
 msgctxt "computer"
 msgid "Mr. Gump,          ^You can now access ^the security panel ^on level 6. The    ^code is 153.       ^P. Zimber          "
-msgstr ""
+msgstr "甘普先生，^您現在可以存取第 6 層的安全控制面板。密碼為 153。^P. 辛伯"
 
 #. TEXTFIL1 (0A1F:0FF3)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^Solartron ID #MAR26^<ONLINE>           "
-msgstr ""
+msgstr "LMC 安全系統^太陽能機甲編號 #MAR26^<已上線>"
 
 #. TEXTFIL1 (0A1F:1041)
 msgctxt "computer"
 msgid "Security door 14J  ^has been activated."
-msgstr ""
+msgstr "14J 安全門已啟動。"
 
 #. TEXTFIL1 (0A1F:107B)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Attempted interface^with remote droid *^Unit has been:    *^<DESTROYED>        "
-msgstr ""
+msgstr "保安行動系統^__________________^^嘗試連線至遠端機器人 *^該機組已：*^<遭到摧毀>"
 
 #. TEXTFIL1 (0A1F:1105)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid *^BKA1710C. Unit is:*^<ONLINE>           "
-msgstr ""
+msgstr "保安行動系統^__________________^^正在連線至遠端機器人 *BKA1710C。機組狀態：*^<已上線>"
 
 #. TEXTFIL1 (0A1F:1197)
 msgctxt "computer"
 msgid "FROM: Marcus Shaltz^Karen,             ^I realize you're   ^getting married    ^soon, but that's no^excuse for shoddy  ^security procedures.^^I would like the ^elevator passcode  ^changed to:       ^^{num}*^Just remember to ^follow protocol or ^you'll wind up     ^digging Di-Cor for ^a living...        "
-msgstr ""
+msgstr "寄件者：馬庫斯・夏爾茨^凱倫，^我知道妳快結婚了，但這絕不是敷衍保安程序的藉口。^^請把電梯通行密碼更改為：^^{num}*^切記照規定辦事，否則妳的下場就是去挖迪科爾礦討生活..."
 
 #. TEXTFIL1 (0A1F:12F0)
 msgctxt "computer"
 msgid "LMC: SECURED AREA  "
-msgstr ""
+msgstr "LMC：安全管制區"
 
 #. TEXTFIL1 (0A1F:1316)
 msgctxt "computer"
 msgid "Denise,            ^I put a few things ^in the floor safe  ^for good measure.  ^Reset the code to  ^247 and let's get  ^out of here ASAFP! "
-msgstr ""
+msgstr "丹妮絲，^為了以防萬一，我在地板保險箱裡藏了點東西。把密碼重設為 247，我們立刻火速撤離這裡！"
 
 #. TEXTFIL1 (0A1F:13B4)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Attempting to      ^interface with     ^remote droid *.*.*.^Unit has been      ^<DESTROYED>        "
-msgstr ""
+msgstr "保安行動系統^__________________^^正在嘗試連線至遠端機器人 *.*.*.^該機組已^<遭到摧毀>"
 
 #. TEXTFIL1 (0A1F:1452)
 msgctxt "computer"
 msgid "SECURITY OPERATIONS^__________________^^Lowering power for ^security gun *...* ^Shield is now      ^<DEACTIVATED>.     "
-msgstr ""
+msgstr "保安行動系統^__________________^^正在降低保安機砲電力 *...*^護盾現已^<停用>。"
 
 #. TEXTFIL1 (0A1F:14DC)
 msgctxt "computer"
 msgid "Heather,           ^don't wait for the ^signal! Get out of ^the base as soon as^you can!          ^^Upper management is^going berserk.     ^Something's        ^definitely wrong.  ^Take the supplies  ^from the floor safe^and leave now!    ^^Kevin              "
-msgstr ""
+msgstr "海瑟，^別等信號了！能逃多快就快逃出基地！^^高層全都發瘋了，肯定出了大事。拿走地板保險箱裡的物資，現在立刻離開！^^凱文"
 
 #. TEXTFIL1 (0A1F:15F2)
 msgctxt "computer"
 msgid "Safe is empty...   "
-msgstr ""
+msgstr "保險箱是空的..."
 
 #. TEXTFIL1 (0A1F:1618)
 msgctxt "computer"
 msgid "LMC SECURITY       ^OPERATIONS:       ^^Terminating power  ^to Radix shields.**^Power now has been ^rerouted to field  ^containment.      ^^Radix units K35    ^through K41 still  ^operational.       "
-msgstr ""
+msgstr "LMC 保安行動系統：^^正在切斷 Radix 護盾電力。**^電力現已重新導向至力場抑制系統。^^Radix 機組 K35 至 K41 仍在運作中。"
 
 #. TEXTFIL1 (0A1F:16FA)
 msgctxt "computer"
 msgid "The new code is:   ^{num}.                 ^Have a nice day.  "
-msgstr ""
+msgstr "新密碼為：^{num}。^祝您有愉快的一天。"
 
 #. TEXTFIL1 (0A1F:1752)
 msgctxt "computer"
 msgid "Secured door is now^open.              "
-msgstr ""
+msgstr "安全門現已開啟。"
 
 #. TEXTFIL1 (0A1F:1794)
 msgctxt "computer"
 msgid "Mr. Homey,         ^The repairs to the ^upstairs safe have ^been completed. The^code has been      ^reprogrammed to:   ^{num}.                  ^Have a nice day.   "
-msgstr ""
+msgstr "霍米先生，^樓上保險箱的維修作業已經完成。密碼已重新設定為：^{num}。^祝您有愉快的一天。"
 
 #. TEXTFIL1 (0A1F:1852)
 msgctxt "computer"
 msgid "No passcode is     ^available.         "
-msgstr ""
+msgstr "目前無可用通行密碼。"
 
 #. TEXTFIL1 (0A1F:1894)
 msgctxt "computer"
 msgid "To conserve energy,^the telepads in    ^this area have been^disabled. To enable^them, use passcode:^{num}.^                 ^Thank you.         "
-msgstr ""
+msgstr "為節約能源，本區域之傳送台均已停用。若要啟用，請使用通行密碼：^{num}。^^謝謝合作。"
 
 #. TEXTFIL1 (0A1F:193E)
 msgctxt "computer"
 msgid "Null message 102.  "
-msgstr ""
+msgstr "空白訊息 102。"
 
 #. TEXTFIL1 (0A1F:1964)
 msgctxt "computer"
 msgid "The mining door    ^ahead of you has   ^the passcode 22.   "
-msgstr ""
+msgstr "前方採礦區大門的通行密碼為 22。"
 
 #. TEXTFIL1 (0A1F:19BA)
 msgctxt "computer"
 msgid "<<WARNING>>      **^An intruder has    ^been sighted. All  ^alarm systems are  ^<ACTIVE>           "
-msgstr ""
+msgstr "<<警告>> **^已發現入侵者。所有警報系統均已^<啟動>"
 
 #. TEXTFIL1 (0A1F:1A28)
 msgctxt "computer"
 msgid "Currently, all     ^systems are normal.^Alarm systems are  ^<OFFLINE>          "
-msgstr ""
+msgstr "目前所有系統均運作正常。警報系統處於^<離線狀態>"
 
 #. TEXTFIL1 (0A1F:1A8A)
 msgctxt "computer"
 msgid "Mr. Wantaburger,** ^in memory of you, I^set the combination^to 011, your IQ. **^I also locked a    ^computer security  ^system with the    ^number 022, just   ^because I can.     "
-msgstr ""
+msgstr "萬塔柏格先生，**^為了紀念你，我把密碼設成了 011，剛好是你的智商。**^另外我也順手用 022 鎖住了一套電腦安全系統，純粹因為我爽。"
 
 #. TEXTFIL1 (0A1F:1B50)
 msgctxt "computer"
 msgid "Access accepted.   ^Now opening the    ^doors.             "
-msgstr ""
+msgstr "存取已核准。^正在開啟大門。"
 
 #. TEXTFIL1 (0A1F:1B9E)
 msgctxt "computer"
 msgid "Access denied      ^--------------    ^^Terminal lockout   ^is effective.     ^^Further attempts to^access the terminal^without proper     ^authorization will ^result in immediate^termination.       "
-msgstr ""
+msgstr "存取遭拒^--------------^^終端機封鎖機制已生效。^^任何未經合法授權而再次嘗試存取終端機之行為，均將導致當場處決。"
 
 #. TEXTFIL1 (0A1F:1C78)
 msgctxt "computer"
 msgid "Access accepted    ^---------------   ^^Code Red: Engaged  "
-msgstr ""
+msgstr "存取已核准^---------------^^紅色代碼：已啟動"
 
 #. TEXTFIL1 (0A1F:1CC6)
 msgctxt "computer"
 msgid "Access Accepted    ^---------------   ^^Code Red: Disabled ^Generator shields  ^are now INACTIVE   "
-msgstr ""
+msgstr "存取已核准^---------------^^紅色代碼：已解除^發電機護盾現已停用"
 
 #. TEXTFIL1 (0A1F:1D34)
 msgctxt "computer"
 msgid "Bad command or file name...^Message is out of range."
-msgstr ""
+msgstr "錯誤的指令或檔案名稱...^訊息超出範圍。"
 
 #. TEXTFIL1 (0A1F:1D7A)
 msgctxt "computer"
 msgid "Bad command or file name...^File is out of range."
-msgstr ""
+msgstr "錯誤的指令或檔案名稱...^檔案超出範圍。"

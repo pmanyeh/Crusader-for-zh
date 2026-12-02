@@ -12,69 +12,69 @@ msgstr ""
 #. MONITNS (0102:0039)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM-----------------^^Unable to Access Monitor^Red Alert in Progress"
-msgstr ""
+msgstr "LMC 安全系統^-----------------^^無法存取監視器^目前正處於紅色警戒狀態"
 
 #. MONITNS (0102:01CA)
 msgctxt "computer"
 msgid "There is more than one Value box in range with the same link"
-msgstr ""
+msgstr "範圍內存在多個相同連結的數值方塊"
 
 #. ELEVATOR (0190:0087)
 msgctxt "computer"
 msgid "Quality is less than 100!"
-msgstr ""
+msgstr "品質數值低於 100！"
 
 #. TELEPAD (01DB:0228)
 msgctxt "computer"
 msgid "SORRY, NO CODE!"
-msgstr ""
+msgstr "抱歉，查無密碼！"
 
 #. SECURNS (03FB:0302)
 msgctxt "computer"
 msgid "NETLINK BUSY. ^^Attempt to connect at a later time."
-msgstr ""
+msgstr "網路連線忙碌中。^^請稍後再嘗試連線。"
 
 #. SECURNS (03FB:0385)
 msgctxt "computer"
 msgid "OUT OF ORDER"
-msgstr ""
+msgstr "故障維修中"
 
 #. SECUREW (043D:0302)
 msgctxt "computer"
 msgid "NETLIMK BUSY. ^^Attempt to connect at a later time."
-msgstr ""
+msgstr "網路連線忙碌中。^^請稍後再嘗試連線。"
 
 #. KEYPADNS (044B:00BB)
 msgctxt "computer"
 msgid "Cheaters Menu^_____________^^Select a mission^number (1-10)^and Col. Shepherd^will assign it to you."
-msgstr ""
+msgstr "作弊選單^_____________^^請選擇任務編號（1-10），^雪佛德上校將會指派該任務給你。"
 
 #. KEYPADNS (044B:0157)
 msgctxt "computer"
 msgid "Wow! Mission {num} sounds fun. Good luck!"
-msgstr ""
+msgstr "哇！任務 {num} 聽起來真刺激。祝你好運！"
 
 #. KEYPADNS (044B:0308)
 msgctxt "computer"
 msgid "VIDEO PLAYER^_____________^^Mission video 0-72^Mission MVAs 73-89^Game Flicks  90-102"
-msgstr ""
+msgstr "影片播放器^_____________^^任務影片 0-72^任務 MVA 73-89^遊戲動畫 90-102"
 
 #. WATCHNS (04C6:00FB)
 msgctxt "computer"
 msgid "SECURITY OPS^_____________^^CODE RED IN PROGRESS.^UNABLE TO ACCESS CENTRAL SECURITY."
-msgstr ""
+msgstr "安全作戰中心^_____________^^紅色警戒發布中。^無法存取中央安全系統。"
 
 #. WATCHEW (04DE:00FB)
 msgctxt "computer"
 msgid "SECURITY OPS^_____________^^^CODE RED IN PROGRESS.^UNABLE TO ACCESS CENTRAL SECURITY."
-msgstr ""
+msgstr "安全作戰中心^_____________^^^紅色警戒發布中。^無法存取中央安全系統。"
 
 #. MORPH_5 (0605:0171)
 msgctxt "computer"
 msgid "LMC SECURITY SYSTEM^^ ^You have now activated the Morphing Security System.^ ^Have a nice day!"
-msgstr ""
+msgstr "LMC 安全系統^^您現已啟動變形安全系統。^^祝您有愉快的一天！"
 
 #. DOOR3 (0A06:24AE)
 msgctxt "computer"
 msgid "MISSING DOOR EDGE"
-msgstr ""
+msgstr "缺少門框邊緣"

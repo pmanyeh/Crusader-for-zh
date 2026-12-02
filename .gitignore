@@ -9,8 +9,9 @@
 # ScummVM checkout/worktree: separate git repo (pmanyeh/scummvm)
 /scummvm-src/
 
-# Scratch
+# Scratch & local recordings
 /scratch/
+*.mp4
 
 # Python
 __pycache__/

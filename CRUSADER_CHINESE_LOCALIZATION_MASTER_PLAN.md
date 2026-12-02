@@ -77,6 +77,13 @@
 - 完成 *Crusader: No Regret* 全部 19 檔、**1,014 / 1,014 條（100.0%）** 正體中文翻譯（FMV 字幕 669 + 終端機／DataLink 279 + UI／武器 66）；雙作合計 **2,302 / 2,302（100.0%）** 全部完成。
 - 通過 `cru_catalog.py check regret`（0 error）、雙作合併 `font_coverage.py`（1,796 不重複字元、0 缺字）、`cru_catalog.py update both`（44 檔全數冪等保留）與 `po_compile.py`（`regret_zh_TW.mo` 141,355 B）。
 
+## v1.9 — 2026-12-03（Phase 6C Checkpoint v1 — 現代操控模式、IME 保護與鏡頭修復）
+
+- 依據：[docs/reports/P6C-modern-controls.md](docs/reports/P6C-modern-controls.md)、[docs/HANDOFF.md](docs/HANDOFF.md)
+- 引擎分支 `crusader-zh-tw-dev` @ `c615b0e586` 新增可開關之 `modern_controls`（`GUIO_GAMEOPTIONS18`）與 `crusader_modern` 按鍵表：WASD 8 向移動、純唯讀等角反推 16 向滑鼠瞄準與準星游標、左鍵即時／緩衝射擊、右鍵舉槍與相對橫移、空白鍵翻滾／短跳、`E` 一鍵互動、`Tab` 呼叫 DataLink、滾輪換槍、45° 沿牆滑走，並停用現代模式下的左鍵拖曳核心暫停。
+- 修正 SDL2 中文輸入法（IME）吃鍵問題（引擎啟動停用 `SDL_StopTextInput`，文字框聚焦時自動恢復），並修復上游 `SnapProcess` 每 tick 重建鏡頭與 `CameraProcess::itemMoved` 之 `pt.z` 筆誤。
+- 本階段建立 Checkpoint v1 與交接文件，後續依使用者進一步實玩回饋持續調整後再進入 Phase 7 封裝發布。
+
 ---
 
 # 0. Project Mission

@@ -1,6 +1,6 @@
 # Crusader 雙作正體中文化 & 現代操控改良 — Session Handoff
 
-**更新日期：** 2026-12-03  
+**更新日期：** 2026-12-04  
 **專案目標：** 於 ScummVM `ultima8` 引擎上完成 *Crusader: No Remorse*（《鐵血十字軍：無怨無悔》）與 *Crusader: No Regret*（《鐵血十字軍：絕不後悔》）雙作完整正體中文化（Presentation-Time Localization，零修改原始遊戲檔案與存檔格式），並提供可開關的現代操控模式（`modern_controls`），最終封裝 Windows / macOS 可攜版發布包。
 
 ---
@@ -10,7 +10,7 @@
 | 項目 | 路徑 | 分支 | 最新 Commit | 備註 |
 |---|---|---|---|---|
 | 主專案 Repo | `D:\git\Crusader for zh` | `main` | *(見本次提交)* | 含計畫書、工具鏈、雙作 100% PO、權威術語檔、報告與本 Handoff |
-| ScummVM 引擎 Worktree | `D:\git\Crusader for zh\scummvm-src` | `crusader-zh-tw-dev` | `c615b0e586` | 源自 `pmanyeh/scummvm` (`ultima8-zh-tw-dev`)，維持 100% Ultima VIII 相容 |
+| ScummVM 引擎 Worktree | `D:\git\Crusader for zh\scummvm-src` | `crusader-zh-tw-dev` | `be00ccf1ec` | 源自 `pmanyeh/scummvm` (`ultima8-zh-tw-dev`)，維持 100% Ultima VIII 相容 |
 | GOG 原始資料（**嚴禁修改**） | `D:\MyGames\Gog Galaxy\games\Crusader No Remorse`<br>`D:\MyGames\Gog Galaxy\games\Crusader No Regret` | — | — | 只讀來源（Remorse V1.21 / Regret V1.06） |
 | 本地測試資料（不入版控） | `D:\git\Crusader for zh\private_test\` | — | — | 內含解包遊戲、`extra/*.mo`、`jf-openhuninn-2.1.ttf`、`scummvm-dev.ini`、啟動 bat |
 
@@ -30,7 +30,7 @@
 | **Phase 5** | PASS | 主選單、難度選單（含高解析置中）、離開確認、Weasel 按鈕程式中文覆蓋；修復上游 IFF 2-byte 對齊 Bug（找回 Regret 107 句字幕） | [P5-bitmap-ui.md](reports/P5-bitmap-ui.md) |
 | **Phase 6A** | PASS (100%) | *No Remorse* 全部 25 檔 **1,288 / 1,288（100%）** 翻譯完成，0 錯 0 缺字，已編譯 `remorse_zh_TW.mo` | [P6A-remorse-translation.md](reports/P6A-remorse-translation.md) |
 | **Phase 6B** | PASS (100%) | *No Regret* 全部 19 檔 **1,014 / 1,014（100%）** 翻譯完成（雙作合計 **2,302 / 2,302 = 100%**），0 錯 0 缺字，已編譯 `regret_zh_TW.mo` | [P6B-regret-translation.md](reports/P6B-regret-translation.md) |
-| **Phase 6C** | **Checkpoint v1** | 現代操控模式（`modern_controls`）、SDL2 IME 防攔截、上游鏡頭追蹤雙 Bug 修復、現代沿牆滑走與防左鍵拖曳暫停（詳見下方待續項目） | [P6C-modern-controls.md](reports/P6C-modern-controls.md) |
+| **Phase 6C** | **Checkpoint v2** | 現代操控模式、雙搖桿＋防飄移死區、密碼鎖／軍火商方向鍵導航、30Hz 等角平滑鏡頭、狀態列武器／物件名稱顯示、四項執行期密技開關、Release x64 掌機可攜測試包 | [P6C-modern-controls.md](reports/P6C-modern-controls.md) |
 | **Phase 7** | **Pending** | 完整回歸矩陣（雙作 ZH↔EN 存檔互通、U8 零回歸、Fail-Open）、Release x64 編譯、玩家文件與 Windows/macOS 打包 | — |
 
 ---
@@ -53,6 +53,25 @@
   - `engines/ultima/ultima8/world/snap_process.cpp`（修復 `camera_on_player` 誤用 `new CameraProcess(pt)` 每秒重建 30 次鏡頭的 Bug，改為 `new CameraProcess(controlled->getObjId())`）
   - `engines/ultima/ultima8/world/camera_process.cpp`（修復 `CameraProcess::itemMoved()` 上游 `abs(_e.x - pt.z)` → `abs(_e.x - pt.x)` 筆誤）
   - `backends/events/sdl/sdl-events.h` & `backends/platform/sdl/sdl.cpp`（SDL2 遊戲執行期間 `SDL_StopTextInput()` 防止中文輸入法吃鍵，文字框聚焦 `kFeatureVirtualKeyboard` 時自動恢復 `SDL_StartTextInput()`）
+
+### Phase 6C Checkpoint v2 新增引擎改動（`scummvm-src` @ `be00ccf1ec`，27 檔）
+- **互動與瞄準修正：**
+  - `world/item.cpp`：修復上游 `Item::getCentre()` 筆誤（`pt.y += shapeinfo->_z * 4` → `pt.z += shapeinfo->_z * 4`），解決互動點位移。
+  - `world/item_selection_process.{h,cpp}`：新增游標優先 `smartUseItem()`（含反抗軍基地 NPC 互動）並修復 `avatarMoved()` Z 軸與 3+ 物品輪巡 Bug。
+  - `world/actors/cru_avatar_mover_process.{h,cpp}`：修正 `computeMouseAim()` 槍口高度支點與準心 `0x4CC` 視覺中心對齊。
+- **30Hz 等角平滑鏡頭（`smooth_camera`，預設開啟，可即時開關）：**
+  - `world/snap_process.cpp`：修復 `camera->getItemNum()` 遮蔽成 0 的 Bug，改為 `camera->getTrackedItem()`。
+  - `world/camera_process.{h,cpp}`：改採 30Hz 邏輯幀同步的等角 `(u = x - y, v = x + y, z)` 阻尼平滑與 4/8 倍數對齊，消除水平移動上下抖動與 120Hz 掌機重影；絕不覆蓋主角位置補間以保留原版貼圖 `_xoff` 步距鎖定。
+- **完整雙搖桿與介面導航（`ui_dpad_nav`，預設開啟，可即時開關）：**
+  - `ultima8/metaengine.{h,cpp}`、`ultima8.{h,cpp}`、`cru_avatar_mover_process.{h,cpp}`、`main_actor.{h,cpp}`：以 `EVENT_JOYAXIS_MOTION` + 圓形死區（≥25%）取代 Keymapper 半軸綁定，支援左搖桿移動、右搖桿 16 向瞄準、十字鍵上下換武器／左右換物件、`X` 使用物件、`A` 互動與介面點擊、`B`/`RB` 翻滾、`Y` 引爆炸彈、`RT` 開火、`LT` 瞄準橫移。
+  - `gumps/keypad_gump.{h,cpp}`、`gumps/weasel_gump.{h,cpp}`：新增密碼鎖與軍火商方向鍵／十字鍵焦點導航與直啟 CLI 的 GUI Keymap 同步。
+- **狀態列名稱顯示與四項執行期密技開關（皆可於 ScummVM 引擎選項即時開關，零存檔汙染）：**
+  - `gumps/cru_status_gump.cpp`：新增帶快取的 `CruHudNameBadge` 顯示武器與物件名稱（`hud_item_name`，預設開啟）。
+  - `world/actors/{actor,main_actor,cru_avatar_mover_process,auto_firer_process}.cpp`、`gumps/weasel_gump.cpp`：新增四項預設關閉的純執行期密技：`cheat_invincible`（無敵）、`cheat_infinite_ammo`（無限彈藥與能量）、`cheat_free_shop`（軍火商免費購物，僅 Remorse）、`cheat_infinite_items`（道具無限使用）。
+  - `world/item_sorter.cpp`：多筆異常貼圖警告去重，避免 Console 刷屏。
+- **Windows 掌機 Release x64 測試經驗備忘：**
+  - `dist/Crusader-ZH-TW-Test-Win64/` 已驗證可攜打包（附 VC145 CRT DLL、純 ASCII+CRLF `.bat`、`--no-console` + 失敗自動停住印 `last-run.log`）。
+  - Windows 11 掌機上 `fullscreen=false` + `window_maximized=true` + `vsync=true` + `gfx_mode=opengl` 可保留高解析中文字且不觸發 OpenGL 全螢幕閃屏；未簽章自編 exe 若遇系統 Device Guard 封鎖，為 Windows 11 智慧應用程式控制（Smart App Control）所致。
 
 ### 目前現代操控按鍵配置（`crusader_modern`）
 - `WASD` / 方向鍵：8 方向自由移動｜`Shift`：衝刺｜`Space`：戰鬥翻滾／短跳｜`C` / `Ctrl`：蹲下

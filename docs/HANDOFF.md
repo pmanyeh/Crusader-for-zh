@@ -9,10 +9,11 @@
 
 | 項目 | 路徑 | 分支 | 最新 Commit | 備註 |
 |---|---|---|---|---|
-| 主專案 Repo | `D:\git\Crusader for zh` | `main` | *(見本次提交)* | 含計畫書、工具鏈、雙作 100% PO、權威術語檔、報告與本 Handoff |
-| ScummVM 引擎 Worktree | `D:\git\Crusader for zh\scummvm-src` | `crusader-zh-tw-dev` | `be00ccf1ec` | 源自 `pmanyeh/scummvm` (`ultima8-zh-tw-dev`)，維持 100% Ultima VIII 相容 |
+| 主專案 Repo | `D:\git\Crusader for zh` | `main` | *(見本次提交)* | 已推送至 `https://github.com/pmanyeh/Crusader-for-zh`（含 `README.md`、`docs/TESTER_GUIDE_ZH.md`、工具鏈、雙作 100% PO、權威術語檔與報告） |
+| ScummVM 引擎 Worktree | `D:\git\Crusader for zh\scummvm-src` | `crusader-zh-tw-dev` | `be00ccf1ec` | 源自 `pmanyeh/scummvm`（`origin` 尚未 push，需待使用者明確要求）；維持 100% Ultima VIII 相容 |
 | GOG 原始資料（**嚴禁修改**） | `D:\MyGames\Gog Galaxy\games\Crusader No Remorse`<br>`D:\MyGames\Gog Galaxy\games\Crusader No Regret` | — | — | 只讀來源（Remorse V1.21 / Regret V1.06） |
-| 本地測試資料（不入版控） | `D:\git\Crusader for zh\private_test\` | — | — | 內含解包遊戲、`extra/*.mo`、`jf-openhuninn-2.1.ttf`、`scummvm-dev.ini`、啟動 bat |
+| 本地測試資料（不入版控） | `D:\git\Crusader for zh\private_test\` | — | — | 內含解包遊戲、`extra/*.mo`、`jf-openhuninn-2.1.ttf`、`scummvm-dev.ini`、開發版啟動 bat |
+| 掌機／夥伴可攜測試包（不入版控） | `D:\git\Crusader for zh\dist\Crusader-ZH-TW-Test-Win64.zip` | — | 88.71 MB | Release x64（對應 `be00ccf1ec`）+ 全部 DLL（含 VC145 CRT）+ 中文資產／介面 + 純 ASCII CRLF 啟動檔 + `README_安裝與使用說明.txt` |
 
 > **Git 推送規則：** 嚴禁推送到官方 `upstream`（`scummvm/scummvm`），也不要未經要求推送到個人 `origin`；僅在使用者明確要求時推送個人遠端。
 
@@ -73,30 +74,34 @@
   - `dist/Crusader-ZH-TW-Test-Win64/` 已驗證可攜打包（附 VC145 CRT DLL、純 ASCII+CRLF `.bat`、`--no-console` + 失敗自動停住印 `last-run.log`）。
   - Windows 11 掌機上 `fullscreen=false` + `window_maximized=true` + `vsync=true` + `gfx_mode=opengl` 可保留高解析中文字且不觸發 OpenGL 全螢幕閃屏；未簽章自編 exe 若遇系統 Device Guard 封鎖，為 Windows 11 智慧應用程式控制（Smart App Control）所致。
 
+### 目前所有新增 ScummVM 引擎選項（僅 Crusader，皆可於 `Ctrl+F5 → 選項 → 引擎` 即時開關）
+- `GUIO_GAMEOPTIONS18` (`gameOptionI` / `modern_controls`，預設 `true`)：現代操控模式
+- `GUIO_GAMEOPTIONS19` (`gameOptionJ` / `smooth_camera`，預設 `true`)：平滑鏡頭跟隨
+- `GUIO_GAMEOPTIONS20` (`gameOptionK` / `ui_dpad_nav`，預設 `true`)：介面方向鍵導航（密碼鎖／軍火商）
+- `GUIO_GAMEOPTIONS21` (`gameOptionL` / `hud_item_name`，預設 `true`)：狀態列顯示武器與物件名稱
+- `GUIO_GAMEOPTIONS22` (`gameOptionM` / `cheat_invincible`，預設 `false`)：密技：無敵模式
+- `GUIO_GAMEOPTIONS23` (`gameOptionN` / `cheat_infinite_ammo`，預設 `false`)：密技：無限彈藥與能量
+- `GUIO_GAMEOPTIONS24` (`gameOptionO` / `cheat_free_shop`，預設 `false`，僅 `remorse`)：密技：軍火商免費購物
+- `GUIO_GAMEOPTIONS25` (`gameOptionP` / `cheat_infinite_items`，預設 `false`)：密技：道具無限使用
+
 ### 目前現代操控按鍵配置（`crusader_modern`）
-- `WASD` / 方向鍵：8 方向自由移動｜`Shift`：衝刺｜`Space`：戰鬥翻滾／短跳｜`C` / `Ctrl`：蹲下
-- 滑鼠移動：16 向瞄準｜左鍵：開火（按住連發）｜右鍵按住：舉槍瞄準＋相對方向橫移｜滾輪 / `Q`：換槍
-- `E` / `Enter`：一鍵互動／拾取｜`G`：掃地撿物｜`R`：切換目標｜`Tab`：DataLink
-- `1` / `m`：醫療包｜`2`：能量方塊｜`3` / `i`：切換道具｜`4` / `u`：使用道具｜`B`：引爆炸彈｜`X`：手動拔收槍｜`Z`：鏡頭置中｜`H`：高亮物品｜`F1`/`F5`/`F7`：快存／存／讀｜`Esc`：選單／解除機甲控制
+- **鍵鼠**：`WASD` / 方向鍵（8 向移動）｜`Shift`（衝刺）｜`Space`（翻滾／短跳）｜`C` / `Ctrl`（蹲下）｜滑鼠（16 向瞄準）｜左鍵（開火）｜右鍵按住（舉槍瞄準＋橫移）｜滾輪 / `Q`（換槍）｜`E` / `Enter`（游標優先互動／拾取／NPC 對話）｜`G`（掃地撿物）｜`R`（切換目標）｜`Tab`（DataLink）｜`1`/`M`（醫療包）｜`2`（能量方塊）｜`3`/`I`（切物件）｜`4`/`U`（用物件）｜`B`（引爆炸彈）｜`F1`/`F5`/`F7`（快存／存／讀）｜`Esc`（選單／解除機甲）
+- **搖桿**：左搖桿（8 向移動＋≥25% 圓形死區）｜右搖桿（16 向瞄準）｜`RT`（開火）｜`LT`（瞄準橫移）｜`LB`/`L3`（衝刺）｜`B`/`RB`（翻滾）｜`R3`（蹲下）｜`A`（互動／拾取／對話／介面點擊）｜十字鍵 上下（上／下一把武器）｜十字鍵 左右（上／下一個物件）｜`X`（使用物件）｜`Y`（引爆炸彈）｜`Back`（DataLink）｜`Start`（選單／解除機甲）
 
 ---
 
-## 4. 下個 Session 優先處理方向（使用者預告「還有很多東西要改」）
+## 4. 下個 Session 優先處理方向
 
-使用者確認先以目前狀態建立 Handoff 與 Commit，下一輪會繼續提出要調整的清單。建議開工時直接先聽取使用者條列的調整需求，可能涉及的方向包括：
-1. **現代操控手感與細節打磨（Phase 6C v2+）**：
-   - 走跑與射擊銜接、邊走邊射（strafe-shoot）或自動切換舉槍／收槍策略
-   - 狹窄門框／斜角通過性、障礙物碰撞體驗
-   - 武器切換、裝彈、蹲姿、翻滾、投擲／炸彈、機甲遙控等動作手感
-   - 滑鼠游標在不同介面（CRT 終端機、密碼鎖、選單）與世界互動（點擊物件／門／屍體）的行為
-   - 兩代差異實測（尤其 *No Regret* 高解析模式、特有武器與關卡機關）
-2. **中文化介面與譯文實玩微調**：
-   - 實玩中若發現任何文字溢出、換行不順、UI 位置或譯名可優化處，直接改 `localization/zh_TW/{remorse,regret}/**/*.po` 後重跑 `po_compile.py` 與 `cru_catalog.py check both` 即可生效。
-3. **Phase 7 收尾與正式發布封裝**（待所有調整皆獲使用者確認滿意後執行）：
-   - 雙作 ZH ↔ EN 存檔互通矩陣 + `save_text_check.py` 0 CJK 驗證 + U8 零回歸驗證 + Fail-Open（英文模式／缺字型）驗證
-   - `tools\build\build_release.bat` 編譯 Release x64 執行檔
-   - 撰寫玩家文件（`package/README_ZH.md`、`package/CONTROLS_ZH.md`、`package/LICENSES.md`、GOG `GAME.GOG` 解包指南與腳本）
-   - 建立 `tools/package/make_package.ps1` 與 macOS 腳本範本，產出 `dist/` 可攜包並撰寫 `docs/reports/P7-release-packaging.md`
+目前雙作翻譯已 100% 完成，Phase 6C v2 已達可對外測試狀態（並已產出 `dist/Crusader-ZH-TW-Test-Win64.zip` 供掌機與夥伴測試，線上文件見 `README.md` 與 `docs/TESTER_GUIDE_ZH.md`）。新 Session 建議優先方向：
+1. **蒐集並處理夥伴／掌機實測回饋**：
+   - 針對《無怨無悔》與《絕不後悔》在桌機鍵鼠與 Windows 掌機／搖桿上的操控手感、UI 排版、譯文細節微調。
+   - 若使用者要求，可將 `scummvm-src` 的 `crusader-zh-tw-dev` 分支推送至個人 `origin`（`pmanyeh/scummvm`），讓 `README.md` 連結的引擎原始碼與本機 `be00ccf1ec` 完全同步。
+2. **兩代完整實測（特別是 *No Regret*）**：
+   - 實測 *No Regret* 高解析模式、特有武器、機關、DataLink、過場字幕與搖桿操作。
+3. **Phase 7 收尾與正式發布封裝**（待所有測試回饋收斂後執行）：
+   - 雙作 ZH ↔ EN 存檔互通矩陣 + `save_text_check.py` 0 CJK 驗證 + U8 零回歸驗證 + Fail-Open（英文模式／缺字型）驗證。
+   - 建立自動化封裝腳本 `tools/package/make_package.ps1`（納入本次驗證過的 VC145 CRT、純 ASCII CRLF `.bat`、掌機安全預設 `scummvm.ini` 與 `LICENSES.md`）與 macOS 封裝範本。
+   - 撰寫 `docs/reports/P7-release-packaging.md` 並更新 `docs/reports/P6C-modern-controls.md`（記錄 v2 實作細節）。
 
 ---
 
@@ -124,15 +129,17 @@ python tools\validate\save_text_check.py private_test\saves\remorse\*.00* privat
 ```
 
 ### 開發版實機啟動器（請使用者自行操作）
-- 《絕不寬恕》：`private_test\launch-remorse-dev.bat`
+- 《無怨無悔》：`private_test\launch-remorse-dev.bat`
 - 《絕不後悔》：`private_test\launch-regret-dev.bat`
-- 設定檔：`private_test\scummvm-dev.ini`（已含 `modern_controls=true` 與 `gameOptionI`）
+- 設定檔：`private_test\scummvm-dev.ini`（已含 `gameOptionI`～`P` 全部新選項）
 
 ---
 
 ## 6. 重要注意事項（踩坑備忘）
-1. **切勿直接終止使用者開啟的遊戲視窗**：若編譯遇 `LNK1168`，請提醒使用者先關閉 ScummVM 視窗再連結。
-2. **暫存錄影檔**：根目錄下的 `錄製內容 2026-12-02 *.mp4` 已由 `.gitignore` 的 `*.mp4` 規則忽略，不會進入版控；可依需要自行刪除。
+1. **切勿直接終止使用者開啟的遊戲視窗**：若編譯遇 `LNK1168`，請提醒使用者先關閉 ScummVM 視窗再連結；編譯前先用 `Get-Process scummvm` 確認。
+2. **暫存錄影檔**：根目錄下的 `錄製內容 *.mp4` 已由 `.gitignore` 的 `*.mp4` 規則忽略，不會進入版控；可依需要自行刪除。
 3. **`No Regret` 的 `ADGF_UNSTABLE` 彈窗**：上游 ScummVM 對 `regret` 標有測試中警告彈窗，因此 `startup_check.ps1` 僅能無人值守測試 `remorse`，`regret` 需由使用者點選繼續進入。
 4. **不可在 `CruAvatarMoverProcess::run()` 內呼叫 `GameMapGump::GetLocationOfItem()`**：該函式會提前呼叫 `Item::setupLerp(frameNum)` 造成角色與鏡頭補間錯亂。
-5. **嚴禁修改原始遊戲資料與存檔二進位格式**：所有翻譯皆為 Presentation-Time，所有現代操控新增成員欄位均為非序列化執行期狀態。
+5. **嚴禁對 Crusader 主角套用位置補間（`Item::doLerp` 或週期覆蓋）**：原版美工把 `-f._deltaDir` 直接烤進每張跨步貼圖的 `_xoff` 裡，只會在 `lerp_factor = 256` 時與位移抵銷；若對主角做子幀位置補間，每踏一步就會來回彈跳 ±24px。平滑鏡頭必須採 **30Hz 同頻更新** + **等角 `(u = x - y, v = x + y, z)` 4/8 對齊**（避免水平移動上下抖動與 120Hz 掌機重影）。
+6. **Windows 打包 `.bat` 必須是純 ASCII + CRLF（`\r\n`）**：含 UTF-8 中文且用 LF 換行的 `.bat` 會導致 `cmd.exe` 解析位元組位移錯亂；另外做煙霧測試時**切勿直接把 `scummvm.exe` 指向 `dist\...\scummvm.ini`**，否則 ScummVM 會把開發機的 `last_fullscreen_mode_width/height` 寫進發布設定檔（應改用 scratch 暫存 ini）。
+7. **所有額外加入的功能都必須可在 ScummVM「遊戲選項 → 引擎」自由開關**，且**嚴禁修改原始遊戲資料與存檔二進位格式**（所有新欄位皆為非序列化執行期狀態，Ultima VIII 100% 不受影響）。

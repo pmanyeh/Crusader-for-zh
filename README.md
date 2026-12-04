@@ -3,7 +3,8 @@
 **Crusader: No Remorse（《鐵血十字軍：無怨無悔》）＆ Crusader: No Regret（《鐵血十字軍：絕不後悔》）**  
 基於 [ScummVM](https://www.scummvm.org/) `ultima8` 引擎的**零修改原始檔正體中文化（Presentation-Time Localization）**、**現代鍵鼠與雙搖桿操控**、**平滑鏡頭**與**可開關輔助功能**專案。
 
-> 配套 ScummVM 引擎原始碼分支：[`pmanyeh/scummvm` (`crusader-zh-tw-dev`)](https://github.com/pmanyeh/scummvm/tree/crusader-zh-tw-dev)（維持 100%《創世紀 8：異教徒》相容、不改動任何存檔二進位格式）。
+> 配套 ScummVM 引擎原始碼分支：[`pmanyeh/scummvm` (`crusader-zh-tw-dev`)](https://github.com/pmanyeh/scummvm/tree/crusader-zh-tw-dev)（維持 100%《創世紀 8：異教徒》相容、不改動任何存檔二進位格式）。  
+> **測試夥伴請先閱讀：** [**詳細安裝、GOG 遊戲檔準備、操作教學與常見問題指南 (`docs/TESTER_GUIDE_ZH.md`)**](docs/TESTER_GUIDE_ZH.md)
 
 ---
 

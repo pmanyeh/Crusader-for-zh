@@ -67,7 +67,7 @@ msgstr "失控狂徒"
 #. DifficultyGump: difficulty 4 (Remorse hardest, shape 77)
 msgctxt "ui"
 msgid "NO REMORSE"
-msgstr "無怨無悔"
+msgstr "義無反顧"
 
 #. QuitGump: quit confirmation prompt
 msgctxt "ui"

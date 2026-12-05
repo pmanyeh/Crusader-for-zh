@@ -1,6 +1,6 @@
 # Crusader 雙作正體中文化 & 現代操控改良計畫
 
-**Crusader: No Remorse（《鐵血十字軍：無怨無悔》）＆ Crusader: No Regret（《鐵血十字軍：絕不後悔》）**  
+**Crusader: No Remorse（《十字軍：義無反顧》）＆ Crusader: No Regret（《十字軍：絕不後悔》）**  
 基於 [ScummVM](https://www.scummvm.org/) `ultima8` 引擎的**零修改原始檔正體中文化（Presentation-Time Localization）**、**現代鍵鼠與雙搖桿操控**、**平滑鏡頭**與**可開關輔助功能**專案。
 
 > 配套 ScummVM 引擎原始碼分支：[`pmanyeh/scummvm` (`crusader-zh-tw-dev`)](https://github.com/pmanyeh/scummvm/tree/crusader-zh-tw-dev)（維持 100%《創世紀 8：異教徒》相容、不改動任何存檔二進位格式）。  
@@ -30,12 +30,13 @@
 | **平滑鏡頭跟隨** | `smooth_camera` | 開 | 搭配「鏡頭跟隨 Silencer」，採 30Hz 同頻等角 `(u, v, z)` 阻尼平滑，消除水平移動上下抖動與高更新率螢幕重影 |
 | **介面方向鍵導航** | `ui_dpad_nav` | 開 | 密碼鎖與軍火商（Weasel）介面支援十字鍵／方向鍵焦點跳轉與搖桿 A 鍵點擊 |
 | **狀態列顯示武器與物件名稱** | `hud_item_name` | 開 | 在畫面下方狀態列的武器與道具欄上方即時顯示中文名稱 |
+| **寬螢幕模式 16:9 / 16:10** | `widescreen` | 開 | 採 Hor+ 真寬螢幕左右視野擴展（1:1 正方形像素零變形；16:9 為 `854×480`／`1280×720`、16:10 為 `768×480`／`1152×720`），全介面置中與過場黑邊自動適配，支援即時切換 |
 | **戰術地圖與小地圖雷達** | `tactical_map` | 開 | 45° 等角科幻藍圖右上角半透明雷達＋獨立完整戰術大地圖，具牆壁／關門真視線遮擋迷霧與外部 sidecar 記錄（零存檔汙染） |
 | **地圖雷達顯示敵我訊號** | `tactical_map_radar` | 開 | 於戰術地圖上顯示偵測半徑內的活體敵人／砲塔紅點與友方 NPC 綠點 |
 | **地圖全圖顯示／關閉迷霧** | `tactical_map_reveal` | 關 | 顯示整層關卡地形藍圖（亦可在大地圖介面內按 `F` / `Y` 一鍵切換迷霧或全圖） |
 | **密技：無敵模式** | `cheat_invincible` | 關 | 純執行期判定（不寫入存檔），免疫敵人火力、陷阱、爆炸與腳本扣血 |
 | **密技：無限彈藥與能量** | `cheat_infinite_ammo` | 關 | 實彈與能量武器射擊不扣彈藥／能量，護盾吸收傷害不消耗能量 |
-| **密技：軍火商免費購物** | `cheat_free_shop` | 關 | 僅適用於《無怨無悔》Weasel 商店，無視信用點餘額免費購買武器與彈藥 |
+| **密技：軍火商免費購物** | `cheat_free_shop` | 關 | 僅適用於《十字軍：義無反顧》Weasel 商店，無視信用點餘額免費購買武器與彈藥 |
 | **密技：道具無限使用** | `cheat_infinite_items` | 關 | 醫療包、能量電池、炸彈、蜘蛛機器人等消耗品使用後不減少數量 |
 
 ---
@@ -51,12 +52,12 @@
 ### 搖桿（Xbox / Windows 掌機即插即用）
 - **戰鬥與探索**：
   - 左搖桿：8 向移動（內建圓形防飄移死區）｜右搖桿：16 向雙搖桿瞄準
-  - `RT`：開火｜`LT`：舉槍瞄準／橫移鎖定｜`LB` / `L3`：衝刺｜`B` / `RB`：翻滾／短跳｜`R3`：蹲下
+  - `RT`：開火｜`LT`：舉槍瞄準／橫移鎖定｜`LB`：按住衝刺｜`L3`：切換跑步鎖定（鎖定時 HUD 右側顯示提示）｜`B` / `RB`：翻滾／短跳｜`R3`：蹲下
   - `A`：一鍵互動／拾取／與 NPC 對話｜`X`：使用目前道具｜`Y`：引爆炸彈（DET PAC）
   - 十字鍵 上／下：切換上一把／下一把武器｜十字鍵 左／右：切換上一個／下一個道具
   - `Back` / `View`：**短按**開啟完整戰術地圖｜**長按**開啟 DataLink｜`Start` / `Menu`：遊戲選單／解除機甲遙控
 - **完整戰術地圖介面**：
-  - 平移：滑鼠拖曳 / `WASD` / 方向鍵 / 左搖桿 / 十字鍵｜縮放：滾輪 / `+` `-` / `LB` `RB`｜置中主角：`C` / `Space` / `L3`｜切換迷霧／全圖：`F` / `Y`｜開關小地圖：`H` / `X`｜關閉：`Tab` / `Esc` / `Back` / `B`
+  - 平移：滑鼠拖曳 / `WASD` / 方向鍵 / 左搖桿 / 十字鍵｜縮放：滾輪 / `+` `-` / `LB` `RB`｜置中主角：`C` / `Space` / `L3`｜切換迷霧／全圖：`F` / `Y`｜開關小地圖：`H` / `X`｜開關雷達訊號：`R` / `R3`｜關閉：`Tab` / `Esc` / `Back` / `B`
 - **密碼鎖 & 軍火商介面**：
   - 十字鍵／左搖桿：移動焦點或切換商品｜`A`：點擊確認｜`B` / `Y`：取消／離開｜`LB`：軍火商切換武器／彈藥分頁
 
@@ -76,8 +77,8 @@
 | **Phase 5** | 完成 | 主選單、難度選單、Weasel 按鈕中文覆蓋與上游 IFF 字幕修復 | [P5-bitmap-ui.md](docs/reports/P5-bitmap-ui.md) |
 | **Phase 6A** | 完成 | *No Remorse* 全部 25 檔 **1,288 / 1,288（100%）** 譯完零缺字 | [P6A-remorse-translation.md](docs/reports/P6A-remorse-translation.md) |
 | **Phase 6B** | 完成 | *No Regret* 全部 19 檔 **1,014 / 1,014（100%）** 譯完零缺字 | [P6B-regret-translation.md](docs/reports/P6B-regret-translation.md) |
-| **Phase 6C** | 進行中 (v3) | 現代鍵鼠與雙搖桿操控、30Hz 等角平滑鏡頭、45° 科幻戰術地圖（真視線迷霧＋雷達＋大圖）、介面導航、HUD 名稱、即時音訊同步與四項密技開關 | [P6C-modern-controls.md](docs/reports/P6C-modern-controls.md) |
-| **Phase 7** | 待辦 | 完整跨語系存檔回歸矩陣、U8 零回歸驗證與 Windows / macOS 正式發布封裝 | — |
+| **Phase 6C** | 完成 (v4 Beta) | 現代鍵鼠與雙搖桿操控、L3 跑步鎖定、搖桿隱藏游標、可跨過敵方屍體、Hor+ 寬螢幕、動態 HD 中文字、45° 科幻戰術地圖（真視線迷霧＋雷達＋大圖）、介面導航、HUD 名稱、即時音訊同步與四項密技開關 | [P6C-modern-controls.md](docs/reports/P6C-modern-controls.md) |
+| **Phase 7** | 進行中 | Linux / macOS 跨平台建置、完整跨語系存檔回歸矩陣、U8 零回歸驗證與三平台正式發布封裝 | — |
 
 ---
 

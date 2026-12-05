@@ -11,8 +11,8 @@
 #   note        Context, lore note, or alternative options
 category	game	english	translation	status	note
 # === Game Titles ===
-title	remorse	Crusader: No Remorse	鐵血十字軍：無怨無悔	approved	台灣老玩家慣用譯名（官方譯名：十字軍：義無反顧）
-title	regret	Crusader: No Regret	鐵血十字軍：絕不後悔	approved	系列續作，延用「鐵血十字軍」主標題
+title	remorse	Crusader: No Remorse	十字軍：義無反顧	approved	台灣當年官方發行譯名
+title	regret	Crusader: No Regret	十字軍：絕不後悔	approved	台灣當年官方發行譯名
 # === Factions & Core Roles ===
 faction	both	World Economic Consortium	世界經濟聯盟	approved	統治地球的巨型企業政權（簡稱 WEC / Consortium）
 faction	both	Consortium	經濟聯盟	approved	World Economic Consortium 簡稱（語境明確時亦可簡稱「聯盟」）
@@ -178,7 +178,7 @@ ui	both	DIFFICULTY LEVEL	選擇難度	approved	難度選單標題（GUMPS.FLX sh
 ui	both	MAMA'S BOY	輕鬆上手	approved	難度 1（最簡單，GUMPS.FLX shape 74 實測原文）
 ui	both	WEEKEND WARRIOR	週末戰士	approved	難度 2（普通）
 ui	both	LOOSE CANNON	失控狂徒	approved	難度 3（困難）
-ui	remorse	NO REMORSE	無怨無悔	approved	Remorse 難度 4（最高難度，呼應副標題）
+ui	remorse	NO REMORSE	義無反顧	approved	Remorse 難度 4（最高難度，呼應副標題）
 ui	regret	NO REGRET	絕不後悔	approved	Regret 難度 4（最高難度，呼應副標題）
 ui	both	QUIT TO DOS?	確定要離開遊戲嗎？	approved	離開確認視窗問句
 ui	remorse	BUY	購買	approved	Weasel 商店按鈕

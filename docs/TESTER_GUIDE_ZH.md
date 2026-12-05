@@ -1,13 +1,13 @@
-# 鐵血十字軍 雙作正體中文版 — 測試夥伴安裝與使用指南
+# 十字軍 雙作正體中文版 — Beta 測試版安裝與使用指南
 
-歡迎參與 *Crusader: No Remorse*（《鐵血十字軍：無怨無悔》）與 *Crusader: No Regret*（《鐵血十字軍：絕不後悔》）正體中文＆現代操控測試版！  
+歡迎參與 *Crusader: No Remorse*（《十字軍：義無反顧》）與 *Crusader: No Regret*（《十字軍：絕不後悔》）正體中文＆現代操控 Beta 測試版！  
 本測試包為 **Windows 64 位元免安裝可攜版**，已內附 Release 版 ScummVM 主程式、全部相依 DLL（含 VC++ 執行檔）、雙作 100% 正體中文翻譯檔、高解析中文字型與中文啟動介面。
 
 ---
 
 ## 一、事前準備
 
-1. **測試壓縮包**：取得 `Crusader-ZH-TW-Test-Win64.zip`。
+1. **Beta 測試壓縮包**：取得 `Crusader-ZH-TW-Beta-Win64.zip`。
 2. **個人合法遊戲資料**（二擇一或兩代皆可）：
    - GOG.com 購買的 *Crusader: No Remorse*（V1.21）與／或 *Crusader: No Regret*（V1.06）
    - 原版 DOS 光碟安裝資料
@@ -19,7 +19,7 @@
 ## 二、安裝步驟（約 2 分鐘）
 
 ### 步驟 1：解除封鎖並解壓縮測試包
-1. 若 `Crusader-ZH-TW-Test-Win64.zip` 是從網路／雲端下載的，建議先對壓縮檔**按右鍵 → 內容**，若底部出現 **「解除封鎖」** 核取方塊，請勾選後按「確定」。
+1. 若 `Crusader-ZH-TW-Beta-Win64.zip` 是從網路／雲端下載的，建議先對壓縮檔**按右鍵 → 內容**，若底部出現 **「解除封鎖」** 核取方塊，請勾選後按「確定」。
 2. 將壓縮檔**完整解壓縮**到電腦或 Windows 掌機的任意資料夾，例如：
    ```text
    C:\Games\Crusader-ZH-TW\
@@ -28,17 +28,17 @@
 
 解壓後會看到以下結構：
 ```text
-Crusader-ZH-TW-Test-Win64/
+Crusader-ZH-TW-Beta-Win64/
 ├── scummvm.exe               # 客製版 ScummVM (Release x64)
 ├── scummvm.ini               # 預先調校好的可攜設定檔
 ├── Launch-ScummVM.bat        # 開啟 ScummVM 中文啟動器
-├── Launch-NoRemorse.bat      # 直接啟動《無怨無悔》
-├── Launch-NoRegret.bat       # 直接啟動《絕不後悔》
+├── Launch-NoRemorse.bat      # 直接啟動《十字軍：義無反顧》
+├── Launch-NoRegret.bat       # 直接啟動《十字軍：絕不後悔》
 ├── extra/                    # 正體中文翻譯 (.mo) 與粉圓字型 (.ttf)
 ├── themes/                   # ScummVM 中文介面佈景與語系檔
 ├── games/
-│   ├── remorse/              # ← 《無怨無悔》遊戲檔放這裡
-│   └── regret/               # ← 《絕不後悔》遊戲檔放這裡
+│   ├── remorse/              # ← 《十字軍：義無反顧》遊戲檔放這裡
+│   └── regret/               # ← 《十字軍：絕不後悔》遊戲檔放這裡
 └── saves/                    # 測試存檔自動保存在此（不影響系統其他位置）
 ```
 
@@ -49,7 +49,7 @@ Crusader-ZH-TW-Test-Win64/
 #### 情況 A：你已經拿到解包好的遊戲資料夾（散檔）
 直接將檔案複製進對應資料夾，並**確認資料夾層級完全正確**（最常見錯誤是多包了一層資料夾！）：
 
-- **《無怨無悔 (No Remorse)》** 放到 `games\remorse\`：
+- **《十字軍：義無反顧 (No Remorse)》** 放到 `games\remorse\`：
   ```text
   games\remorse\
   ├── flics\       (過場影片與字幕)
@@ -58,7 +58,7 @@ Crusader-ZH-TW-Test-Win64/
   └── usecode\
       └── eusecode.flx   ← 必須在這個位置！
   ```
-- **《絕不後悔 (No Regret)》** 放到 `games\regret\`：
+- **《十字軍：絕不後悔 (No Regret)》** 放到 `games\regret\`：
   ```text
   games\regret\
   ├── flics\
@@ -74,10 +74,10 @@ GOG 版把過場影片與字幕放在 `GAME.GOG` 光碟映像檔內，而把更�
 
 若電腦裝有 Python 3，可以直接使用本專案附的唯讀解包腳本 `tools/setup/prepare_gog_data.py`（不會修改你的 GOG 原資料夾）：
 ```powershell
-# 解包《無怨無悔》(No Remorse)
+# 解包《十字軍：義無反顧》(No Remorse)
 python tools/setup/prepare_gog_data.py --game remorse --src "你的GOG目錄\Crusader No Remorse" --dst "C:\Games\Crusader-ZH-TW\games\remorse"
 
-# 解包《絕不後悔》(No Regret)
+# 解包《十字軍：絕不後悔》(No Regret)
 python tools/setup/prepare_gog_data.py --game regret  --src "你的GOG目錄\Crusader No Regret"  --dst "C:\Games\Crusader-ZH-TW\games\regret"
 ```
 執行成功時腳本會自動驗證 `USECODE/EUSECODE.FLX` 的 MD5 與版本是否正確。
@@ -90,9 +90,9 @@ python tools/setup/prepare_gog_data.py --game regret  --src "你的GOG目錄\Cru
 ---
 
 ### 步驟 3：啟動遊戲
-- **`Launch-NoRemorse.bat`**：直接進入《鐵血十字軍：無怨無悔》
-- **`Launch-NoRegret.bat`**：直接進入《鐵血十字軍：絕不後悔》
-  > 註：ScummVM 上游將《絕不後悔》標記為測試中，啟動時會跳出一次提示視窗，直接點 **「開始遊戲」**（或按搖桿 `A` / 鍵盤 `Enter`）即可進入。
+- **`Launch-NoRemorse.bat`**：直接進入《十字軍：義無反顧》
+- **`Launch-NoRegret.bat`**：直接進入《十字軍：絕不後悔》
+  > 註：ScummVM 上游將《十字軍：絕不後悔》標記為測試中，啟動時會跳出一次提示視窗，直接點 **「開始遊戲」**（或按搖桿 `A` / 鍵盤 `Enter`）即可進入。
 - **`Launch-ScummVM.bat`**：開啟 ScummVM 中文啟動器，適合切換遊戲、調整圖形解析度、或調整引擎開關。
 
 ---
@@ -131,7 +131,8 @@ python tools/setup/prepare_gog_data.py --game regret  --src "你的GOG目錄\Cru
 | | 16 方向雙搖桿瞄準 | 右類比搖桿 |
 | | 開火（按住連發） | `RT`（右板機） |
 | | 舉槍瞄準／橫移鎖定 | `LT`（左板機） |
-| | 衝刺（奔跑） | `LB` 或 `L3`（壓左蘑菇頭） |
+| | 衝刺（按住奔跑） | `LB` |
+| | 切換跑步鎖定（再按解除） | `L3`（壓左蘑菇頭） |
 | | 戰鬥翻滾／短跳 | `B` 或 `RB` |
 | | 蹲下／站起 | `R3`（壓右蘑菇頭） |
 | | 一鍵互動／拾取／NPC 對話 | `A` |
@@ -142,7 +143,7 @@ python tools/setup/prepare_gog_data.py --game regret  --src "你的GOG目錄\Cru
 | | 戰術地圖（短按）／ DataLink（長按） | `Back` / `View` |
 | | 遊戲選單／解除機甲遙控 | `Start` / `Menu` |
 | **戰術大地圖介面** | 平移 / 縮放 | 左搖桿或十字鍵 / `LB`・`RB` |
-| | 切換迷霧或全圖 / 開關小地圖 / 置中 | `Y` / `X` / `L3` |
+| | 切換迷霧或全圖 / 開關小地圖 / 雷達 / 置中 | `Y` / `X` / `R3` / `L3` |
 | | 關閉戰術地圖 | `Back` 或 `B` |
 | **密碼鎖 & 軍火商介面** | 在按鍵或商品間移動 | 十字鍵 或 左搖桿 |
 | | 點擊／確認 | `A` |
@@ -164,6 +165,7 @@ python tools/setup/prepare_gog_data.py --game regret  --src "你的GOG目錄\Cru
 - **平滑鏡頭跟隨（`smooth_camera`）**：搭配「鏡頭跟隨 Silencer」，讓鏡頭平順跟隨主角。
 - **介面方向鍵導航（`ui_dpad_nav`）**：密碼鎖與軍火商支援方向鍵／十字鍵焦點跳轉。
 - **狀態列顯示武器與物件名稱（`hud_item_name`）**：在底部武器與物件格上方顯示中文名稱。
+- **寬螢幕模式 16:9 / 16:10（`widescreen`）**：自動配合螢幕比例左右擴展真寬螢幕視野（1:1 像素零變形；16:9 為 `854×480`、16:10 為 `768×480`），支援遊戲中即時切換。
 - **戰術地圖與小地圖雷達（`tactical_map`）**：右上角半透明 45° 等角科幻藍圖小地圖與獨立完整大地圖，具備牆壁／關門真視線探索迷霧，並自動將迷霧進度存為獨立外部檔案（不影響原版存檔）。
 - **地圖雷達顯示敵我訊號（`tactical_map_radar`）**：於戰術地圖上顯示偵測範圍內的活體敵人／砲塔與友方 NPC。
 - **地圖全圖顯示／關閉迷霧（`tactical_map_reveal`，預設關閉）**：開啟後直接顯示整層關卡地形，亦可於大地圖內按 `F`／`Y` 即時切換。
@@ -171,7 +173,7 @@ python tools/setup/prepare_gog_data.py --game regret  --src "你的GOG目錄\Cru
 ### 測試用密技開關（預設關閉，純執行期生效、絕不寫死到存檔）
 - **密技：無敵模式（`cheat_invincible`）**：免受敵人火力、陷阱、爆炸與腳本傷害；關閉後立刻恢復正常受傷。
 - **密技：無限彈藥與能量（`cheat_infinite_ammo`）**：射擊不消耗子彈與能量，護盾擋傷害不扣能量。
-- **密技：軍火商免費購物（`cheat_free_shop`，僅《無怨無悔》）**：Weasel 商店價格顯示為 0，無視餘額免費購買武器與彈藥。
+- **密技：軍火商免費購物（`cheat_free_shop`，僅《十字軍：義無反顧》）**：Weasel 商店價格顯示為 0，無視餘額免費購買武器與彈藥。
 - **密技：道具無限使用（`cheat_infinite_items`）**：醫療包、能量電池、炸彈、蜘蛛機器人等使用後不減少數量。
 - （原版內建密碼鎖萬能密碼：**`74697689`**，在任意密碼鎖輸入皆可直接解鎖。）
 
@@ -197,7 +199,7 @@ python tools/setup/prepare_gog_data.py --game regret  --src "你的GOG目錄\Cru
 
 ### Q4：測試過程中發現翻譯問題、排版溢出或操作 Bug，該怎麼回報？
 歡迎將以下資訊提供給開發者，能幫我們最快定位與修正：
-1. **遊戲代數與場景**：《無怨無悔》或《絕不後悔》、第幾關／哪段劇情或介面。
+1. **遊戲代數與場景**：《十字軍：義無反顧》或《十字軍：絕不後悔》、第幾關／哪段劇情或介面。
 2. **問題描述與截圖／短錄影**：例如哪句字幕漏翻、字體裁切、按鍵或搖桿異常。
 3. **使用的環境與設定**：桌機鍵鼠或哪款掌機／搖桿、開啟了哪些引擎選項。
 4. **錯誤記錄檔**：若發生啟動失敗或閃退，請一併附上套件資料夾內自動產生的 **`last-run.log`**。

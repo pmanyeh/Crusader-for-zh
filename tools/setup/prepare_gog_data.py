@@ -26,17 +26,19 @@ import struct
 import sys
 from pathlib import Path
 
+REPO_ROOT = Path(__file__).resolve().parents[2]
+
 EXPECTED = {
     "remorse": {
         "default_src": Path(r"D:\MyGames\Gog Galaxy\games\Crusader No Remorse"),
-        "default_dst": Path(r"D:\git\Crusader for zh\private_test\games\remorse"),
+        "default_dst": REPO_ROOT / "private_test" / "games" / "remorse",
         "eusecode_size": 556613,
         "eusecode_md5": "0a0f64507adc4f280129c735ee9cad42",
         "iso_dirs": ("FLICS", "SOUND", "STATIC"),
     },
     "regret": {
         "default_src": Path(r"D:\MyGames\Gog Galaxy\games\Crusader No Regret"),
-        "default_dst": Path(r"D:\git\Crusader for zh\private_test\games\regret"),
+        "default_dst": REPO_ROOT / "private_test" / "games" / "regret",
         "eusecode_size": 481652,
         "eusecode_md5": "1bb360156b7240a1f05eb9bda01c54db",
         "iso_dirs": ("FLICS", "SOUND", "STATIC"),

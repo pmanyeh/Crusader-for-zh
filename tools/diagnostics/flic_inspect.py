@@ -4,9 +4,11 @@ import struct
 import sys
 from pathlib import Path
 
+REPO_ROOT = Path(__file__).resolve().parents[2]
+
 GAMES = {
-    "remorse": Path(r"D:\git\Crusader for zh\private_test\games\remorse"),
-    "regret": Path(r"D:\git\Crusader for zh\private_test\games\regret"),
+    "remorse": REPO_ROOT / "private_test" / "games" / "remorse",
+    "regret": REPO_ROOT / "private_test" / "games" / "regret",
 }
 
 

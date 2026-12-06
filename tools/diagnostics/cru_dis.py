@@ -22,9 +22,11 @@ import struct
 import sys
 from pathlib import Path
 
+REPO_ROOT = Path(__file__).resolve().parents[2]
+
 GAME_USECODE = {
-    "remorse": Path(r"D:\git\Crusader for zh\private_test\games\remorse\USECODE\EUSECODE.FLX"),
-    "regret": Path(r"D:\git\Crusader for zh\private_test\games\regret\USECODE\EUSECODE.FLX"),
+    "remorse": REPO_ROOT / "private_test" / "games" / "remorse" / "USECODE" / "EUSECODE.FLX",
+    "regret": REPO_ROOT / "private_test" / "games" / "regret" / "USECODE" / "EUSECODE.FLX",
 }
 
 # Known text/movie/UI intrinsics from remorse_intrinsics.h (V1.21) & regret_intrinsics.h (V1.06)

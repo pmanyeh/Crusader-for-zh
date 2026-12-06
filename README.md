@@ -77,8 +77,8 @@
 | **Phase 5** | 完成 | 主選單、難度選單、Weasel 按鈕中文覆蓋與上游 IFF 字幕修復 | [P5-bitmap-ui.md](docs/reports/P5-bitmap-ui.md) |
 | **Phase 6A** | 完成 | *No Remorse* 全部 25 檔 **1,288 / 1,288（100%）** 譯完零缺字 | [P6A-remorse-translation.md](docs/reports/P6A-remorse-translation.md) |
 | **Phase 6B** | 完成 | *No Regret* 全部 19 檔 **1,014 / 1,014（100%）** 譯完零缺字 | [P6B-regret-translation.md](docs/reports/P6B-regret-translation.md) |
-| **Phase 6C** | 完成 (v4 Beta) | 現代鍵鼠與雙搖桿操控、L3 跑步鎖定、搖桿隱藏游標、可跨過敵方屍體、Hor+ 寬螢幕、動態 HD 中文字、45° 科幻戰術地圖（真視線迷霧＋雷達＋大圖）、介面導航、HUD 名稱、即時音訊同步與四項密技開關 | [P6C-modern-controls.md](docs/reports/P6C-modern-controls.md) |
-| **Phase 7** | 進行中 | Linux / macOS 跨平台建置、完整跨語系存檔回歸矩陣、U8 零回歸驗證與三平台正式發布封裝 | — |
+| **Phase 6C** | 完成 (v4) | 現代鍵鼠與雙搖桿操控、L3 跑步鎖定、搖桿隱藏游標、可跨過敵方屍體、Hor+ 寬螢幕、動態 HD 中文字、45° 科幻戰術地圖（真視線迷霧＋雷達＋大圖）、介面導航、HUD 名稱、即時音訊同步與四項密技開關 | [P6C-modern-controls.md](docs/reports/P6C-modern-controls.md) |
+| **Phase 7** | 完成 | 13/13 自動化回歸矩陣（跨語系存檔互通、Fail-Open、U8 零回歸）、Windows Release x64 可攜包封裝與煙霧驗證、Linux / macOS 打包腳本與 GitHub Actions CI | [P7-release-packaging.md](docs/reports/P7-release-packaging.md) |
 
 ---
 
@@ -124,14 +124,20 @@ python tools\catalog\cru_catalog.py check both
 python tools\catalog\progress.py
 
 # 編譯雙作正體中文 .mo 檔案
-python tools\catalog\po_compile.py --po-dir localization\zh_TW\remorse --out private_test\extra\remorse_zh_TW.mo
-python tools\catalog\po_compile.py --po-dir localization\zh_TW\regret  --out private_test\extra\regret_zh_TW.mo
+python tools\catalog\po_compile.py -o private_test\extra\remorse_zh_TW.mo zh_TW localization\zh_TW\remorse
+python tools\catalog\po_compile.py -o private_test\extra\regret_zh_TW.mo  zh_TW localization\zh_TW\regret
 
 # 驗證字型涵蓋率（確保 0 缺字）
-python tools\validate\font_coverage.py --font "private_test\extra\jf-openhuninn-2.1.ttf"
+python tools\validate\font_coverage.py private_test\extra\jf-openhuninn-2.1.ttf localization\zh_TW
 
 # 驗證存檔 0 CJK（確保無汙染原版存檔格式）
-python tools\validate\save_text_check.py private_test\saves\remorse\*.00* private_test\saves\regret\*.00*
+python tools\validate\save_text_check.py private_test\saves\remorse private_test\saves\regret
+
+# 執行 Phase 7 全套 13 項自動化回歸驗證矩陣
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\validate\run_p7_matrix.ps1 -BuildType Release
+
+# 封裝 Windows Release x64 可攜發布包（含煙霧測試）
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\package\make_package.ps1 -Version v1.0.0 -SmokeTest
 ```
 
 ### 3. 編譯 ScummVM（Windows MSVC + vcpkg x64）

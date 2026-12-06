@@ -1,0 +1,140 @@
+name: Build Portable Packages (Linux & macOS)
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release package version tag (e.g. v1.0.0)"
+        required: true
+        default: "v1.0.0"
+      scummvm_ref:
+        description: "Branch or commit of pmanyeh/scummvm to build"
+        required: true
+        default: "crusader-zh-tw-dev"
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  validate-localization:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Crusader-for-zh
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download jf-openhuninn-2.1.ttf
+        run: |
+          mkdir -p scratch
+          curl -fL "https://github.com/justfont/open-huninn-font/releases/download/v2.1/jf-openhuninn-2.1.ttf" \
+            -o scratch/jf-openhuninn-2.1.ttf
+          echo "9d5bf4932d31fe94c18cd8cfddc98bc1b14ce10f4e354c682179db290a99c825  scratch/jf-openhuninn-2.1.ttf" | sha256sum -c -
+
+      - name: Verify PO catalogs, progress, and font coverage
+        run: |
+          python3 tools/catalog/cru_catalog.py check both
+          python3 tools/catalog/progress.py
+          python3 tools/validate/font_coverage.py scratch/jf-openhuninn-2.1.ttf localization/zh_TW
+
+  build-linux-x86_64:
+    needs: validate-localization
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout Crusader-for-zh
+        uses: actions/checkout@v4
+
+      - name: Checkout pmanyeh/scummvm
+        uses: actions/checkout@v4
+        with:
+          repository: pmanyeh/scummvm
+          ref: ${{ inputs.scummvm_ref || 'crusader-zh-tw-dev' }}
+          path: scummvm-src
+          fetch-depth: 1
+
+      - name: Install Linux build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            build-essential pkg-config python3 \
+            libsdl2-dev libsdl2-net-dev libfreetype-dev libfribidi-dev \
+            libpng-dev libjpeg-dev zlib1g-dev libflac-dev libvorbis-dev \
+            libogg-dev libfluidsynth-dev libcurl4-openssl-dev libbz2-dev
+
+      - name: Download jf-openhuninn-2.1.ttf
+        run: |
+          mkdir -p scratch
+          curl -fL "https://github.com/justfont/open-huninn-font/releases/download/v2.1/jf-openhuninn-2.1.ttf" \
+            -o scratch/jf-openhuninn-2.1.ttf
+          echo "9d5bf4932d31fe94c18cd8cfddc98bc1b14ce10f4e354c682179db290a99c825  scratch/jf-openhuninn-2.1.ttf" | sha256sum -c -
+
+      - name: Build and package Linux x86_64 release
+        run: |
+          VERSION="${{ inputs.version || github.ref_name }}"
+          chmod +x tools/package/make_linux_package.sh
+          ./tools/package/make_linux_package.sh \
+            --version "$VERSION" \
+            --build \
+            --font scratch/jf-openhuninn-2.1.ttf
+          ./dist/Crusader-ZH-TW-"$VERSION"-Linux-x86_64/scummvm --version
+
+      - name: Upload Linux x86_64 package artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Crusader-ZH-TW-Linux-x86_64
+          path: dist/*.tar.gz
+
+  build-macos:
+    needs: validate-localization
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: macos-14
+            arch: arm64
+          - runner: macos-15-intel
+            arch: x86_64
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - name: Checkout Crusader-for-zh
+        uses: actions/checkout@v4
+
+      - name: Checkout pmanyeh/scummvm
+        uses: actions/checkout@v4
+        with:
+          repository: pmanyeh/scummvm
+          ref: ${{ inputs.scummvm_ref || 'crusader-zh-tw-dev' }}
+          path: scummvm-src
+          fetch-depth: 1
+
+      - name: Install Homebrew dependencies
+        run: |
+          brew update
+          brew install sdl2 sdl2_net freetype fribidi libpng jpeg-turbo flac libvorbis libogg fluid-synth dylibbundler
+
+      - name: Download jf-openhuninn-2.1.ttf
+        run: |
+          mkdir -p scratch
+          curl -fL "https://github.com/justfont/open-huninn-font/releases/download/v2.1/jf-openhuninn-2.1.ttf" \
+            -o scratch/jf-openhuninn-2.1.ttf
+          echo "9d5bf4932d31fe94c18cd8cfddc98bc1b14ce10f4e354c682179db290a99c825  scratch/jf-openhuninn-2.1.ttf" | shasum -a 256 -c -
+
+      - name: Build and package macOS ${{ matrix.arch }} bundle
+        run: |
+          VERSION="${{ inputs.version || github.ref_name }}"
+          chmod +x tools/package/make_macos_bundle.sh
+          ./tools/package/make_macos_bundle.sh \
+            --version "$VERSION" \
+            --arch "${{ matrix.arch }}" \
+            --build \
+            --font scratch/jf-openhuninn-2.1.ttf
+          ./dist/Crusader-ZH-TW-"$VERSION"-macOS-"${{ matrix.arch }}"/Crusader-ZH-TW.app/Contents/MacOS/scummvm --version
+
+      - name: Upload macOS ${{ matrix.arch }} package artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Crusader-ZH-TW-macOS-${{ matrix.arch }}
+          path: dist/*.zip

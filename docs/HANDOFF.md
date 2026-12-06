@@ -9,8 +9,8 @@
 
 | 項目 | 路徑 | 分支 | 最新 Commit | 備註 |
 |---|---|---|---|---|
-| 主專案 Repo | `D:\git\Crusader-for-zh` | `main` | *(含 Phase 7 本地改動，待使用者確認推送)* | 遠端：`https://github.com/pmanyeh/Crusader-for-zh` |
-| ScummVM 引擎目錄 | `D:\git\Crusader-for-zh\scummvm-src` | `crusader-zh-tw-dev` | `1737a40055` | 遠端：`pmanyeh/scummvm`；已完成 Debug x64 & Release x64 編譯 |
+| 主專案 Repo | `D:\git\Crusader-for-zh` | `main` | *(已同步推送至 `origin/main`)* | 遠端：`https://github.com/pmanyeh/Crusader-for-zh` |
+| ScummVM 引擎目錄 | `D:\git\Crusader-for-zh\scummvm-src` | `crusader-zh-tw-dev` | `6602a59c85` | 遠端：`pmanyeh/scummvm`（已推送）；含漂移抗閃爍、搖桿優先撿物、炸彈鏡頭穩定與反抗軍基地 DataLink 修正 |
 | 本地測試資料（不入版控） | `D:\git\Crusader-for-zh\private_test\` | — | — | 內含雙作解包遊戲（MD5 驗證 PASS）、48 筆實戰存檔、`extra/*.mo`、`jf-openhuninn-2.1.ttf`、`ultima8.dat`、`scummvm-dev.ini`、開發版啟動 `.bat` |
 | Windows Release 可攜發布包（不入版控） | `D:\git\Crusader-for-zh\dist\Crusader-ZH-TW-v1.0.0-Win64.zip` | — | 88.93 MB | Release x64（對應 `1737a40055`）+ 全部 DLL（含 VC145 CRT）+ 中文資產／介面 + 純 ASCII CRLF 啟動檔 + 完整 `LICENSES.md` / `LICENSES/` + `prepare_gog_data.py` |
 | Ultima VIII 回歸參考來源（只讀） | `G:\GOG Galaxy\Games\Ultima 8\ENGLISH` | — | — | 用於 `--detect` 與啟動零回歸驗證 |
@@ -38,6 +38,11 @@
 
 ## 3. 本次 Phase 7 新增與更新項目
 
+- **Phase 6C v4.1 實機修正（`scummvm-src` @ `6602a59c85`，13 檔，已推送至 `pmanyeh/scummvm`）**：
+  - **抗漂移搖桿游標隱藏＋`VirtualMouse` 歸零**（`virtual-mouse.{h,cpp}`、`keymapper.{h,cpp}`、`default-events.{h,cpp}`、`common/events.h`、`ultima8.{h,cpp}`）：切換 Keymap／選單／暫停時歸零 `VirtualMouse` 殘留速度，偵測到搖桿即自動隱藏游標，實體滑鼠位移 `≥ 4` 遊戲像素或點擊才顯示，並採各軸基準點免疫搖桿原地漂移搶回游標。
+  - **搖桿優先拾取散落物**（`item_selection_process.cpp`）：游標隱藏期間忽略隱形游標座標，且無可見游標指定目標時優先拾取門禁卡／道具／彈藥／武器（解決桌上門禁卡被旁邊終端機遮蔽無法以搖桿 `A` 撿起的問題；若已滿／重複自動略過轉而互動終端機）。
+  - **放置炸彈／醫療站鏡頭穩定與小地圖不閃爍**（`snap_process.cpp`、`cru_tactical_map_gump.cpp`）：`camera_on_player` 開啟時進入 `in_stasis` 維持當前鏡頭不跳去 SnapEgg，且右上角小地圖改同步原生 `CruStatusGump` 顯示狀態。
+  - **修復原版 1995 *No Remorse* 反抗軍基地 `DATALINK` 隱藏 HUD Bug**（`main_actor.cpp`、`ultima8.cpp`）：在反抗軍基地（`map > 30`）略過呼叫原版漏掉 `I_showStatusGump()` 的 `DATALINK` 腳本，並於讀檔時自動復原已受影響的既有存檔。
 - **建置與工具腳本去硬編碼**：
   - `tools/build/build_dev.bat`、`tools/build/build_release.bat`：自動透過 `vswhere` 偵測 Visual Studio、自動尋訪含 `x64-windows` 的 `vcpkg` 目錄、自動以 CMake 建置 `create_project.exe`，不再綁死舊路徑 `D:\git\Crusader for zh`。
   - `tools/setup/prepare_gog_data.py`、`tools/diagnostics/cru_dis.py`、`tools/diagnostics/flic_inspect.py`：改以相對 `REPO_ROOT` 解析測試目錄。

@@ -2,7 +2,7 @@
 
 **階段狀態：** **PASS（Windows Release x64 封裝與全 13 項自動化回歸門檻通過；Linux / macOS 打包腳本與 GitHub Actions CI 工作流已就緒）**  
 **日期：** 2026-12-06  
-**引擎分支與提交：** `pmanyeh/scummvm` (`crusader-zh-tw-dev`) @ `6602a59c85`（前版基準 `1737a40055` + v4.1 實機修正 4 項）  
+**引擎分支與提交：** `pmanyeh/scummvm` (`crusader-zh-tw-dev`) @ `c4f6609adb`（前版基準 `1737a40055` + v4.1 / v4.2 實機修正）  
 **建置環境（本機 Windows）：** Visual Studio 18 Community (MSVC 19.51 / VC145 CRT)、vcpkg (`D:\git\vcpkg\installed_scummvm`，36 套件)、ScummVM `2026.3.1git` (SDL 2.32.10, FreeType2, FriBiDi, FluidSynth, OpenGL with shaders)
 
 ---

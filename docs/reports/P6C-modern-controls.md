@@ -8,6 +8,7 @@
 - Checkpoint v3：`9fa4be7d7d`（14 檔）— 45° 科幻戰術藍圖地圖、真視線迷霧與外部 sidecar、系統設定即時生效、Weasel 按鈕修復
 - Checkpoint v4：`1737a40055`（33 檔）— Hor+ 16:9/16:10 寬螢幕、視窗縮放動態重建 HD 中文字、戰術地圖 360 射線 DDA 精準迷霧與崩潰修復、L3 跑步鎖定、搖桿自動隱藏游標、可跨過敵方屍體、影片字幕黑底對齊、按鍵對應繁體中文修復
 - Checkpoint v4.1：`6602a59c85`（13 檔）— 抗漂移搖桿游標隱藏與 `VirtualMouse` 切換歸零、`smartUseItem()` 忽略隱形游標並優先拾取桌上門禁卡／道具、放置遙控炸彈／蜘蛛炸彈鏡頭穩定不跳 SnapEgg 且小地圖同步 `CruStatusGump` 不閃爍、修復原版 1995 *No Remorse* 反抗軍基地 `DATALINK` 銷毀底部 HUD Bug 並於讀檔自動復原
+- Checkpoint v4.2：`c4f6609adb`（3 檔）— 密碼鎖介面（`KeypadGump`）原生搖桿導航（停用 `VirtualMouse` 攔截、防漂移左搖桿連發＋十字鍵 3×4 移動）與金黃色雙層高亮框／按壓亮綠回饋
 
 **測試目標：** *Crusader: No Remorse*（GOG V1.21）＆ *Crusader: No Regret*（GOG V1.06），維持 **Ultima VIII: Pagan 100% 零回歸** 與 **0 存檔格式改動**。
 

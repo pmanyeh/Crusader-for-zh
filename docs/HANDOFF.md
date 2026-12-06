@@ -10,7 +10,7 @@
 | 項目 | 路徑 | 分支 | 最新 Commit | 備註 |
 |---|---|---|---|---|
 | 主專案 Repo | `D:\git\Crusader-for-zh` | `main` | *(已同步推送至 `origin/main`)* | 遠端：`https://github.com/pmanyeh/Crusader-for-zh` |
-| ScummVM 引擎目錄 | `D:\git\Crusader-for-zh\scummvm-src` | `crusader-zh-tw-dev` | `6602a59c85` | 遠端：`pmanyeh/scummvm`（已推送）；含漂移抗閃爍、搖桿優先撿物、炸彈鏡頭穩定與反抗軍基地 DataLink 修正 |
+| ScummVM 引擎目錄 | `D:\git\Crusader-for-zh\scummvm-src` | `crusader-zh-tw-dev` | `c4f6609adb` | 遠端：`pmanyeh/scummvm`（已推送）；含漂移抗閃爍、搖桿優先撿物、炸彈鏡頭穩定、反抗軍基地 DataLink 修正與密碼鎖高亮搖桿導航 |
 | 本地測試資料（不入版控） | `D:\git\Crusader-for-zh\private_test\` | — | — | 內含雙作解包遊戲（MD5 驗證 PASS）、48 筆實戰存檔、`extra/*.mo`、`jf-openhuninn-2.1.ttf`、`ultima8.dat`、`scummvm-dev.ini`、開發版啟動 `.bat` |
 | Windows Release 可攜發布包（不入版控） | `D:\git\Crusader-for-zh\dist\Crusader-ZH-TW-v1.0.0-Win64.zip` | — | 88.93 MB | Release x64（對應 `1737a40055`）+ 全部 DLL（含 VC145 CRT）+ 中文資產／介面 + 純 ASCII CRLF 啟動檔 + 完整 `LICENSES.md` / `LICENSES/` + `prepare_gog_data.py` |
 | Ultima VIII 回歸參考來源（只讀） | `G:\GOG Galaxy\Games\Ultima 8\ENGLISH` | — | — | 用於 `--detect` 與啟動零回歸驗證 |
@@ -38,6 +38,8 @@
 
 ## 3. 本次 Phase 7 新增與更新項目
 
+- **Phase 6C v4.2 密碼鎖原生搖桿與高亮（`scummvm-src` @ `c4f6609adb`，3 檔，已推送至 `pmanyeh/scummvm`）**：
+  - `keypad_gump.{h,cpp}`、`ultima8.cpp`：開啟密碼鎖時（`ui_dpad_nav=true`）停用 `VirtualMouse` 攔截並隱藏游標，自動高亮數字 `1` 並繪製金黃色雙層外框與按壓亮綠閃爍；支援左搖桿（含防漂移遲滯死區與長按連發）／十字鍵 3×4 格狀移動、`A` 輸入、`X` 退格、`B` 退格／關閉、`Start` 直接送出、`Y`/`Back` 立即取消，鍵鼠仍可完全共存。
 - **Phase 6C v4.1 實機修正（`scummvm-src` @ `6602a59c85`，13 檔，已推送至 `pmanyeh/scummvm`）**：
   - **抗漂移搖桿游標隱藏＋`VirtualMouse` 歸零**（`virtual-mouse.{h,cpp}`、`keymapper.{h,cpp}`、`default-events.{h,cpp}`、`common/events.h`、`ultima8.{h,cpp}`）：切換 Keymap／選單／暫停時歸零 `VirtualMouse` 殘留速度，偵測到搖桿即自動隱藏游標，實體滑鼠位移 `≥ 4` 遊戲像素或點擊才顯示，並採各軸基準點免疫搖桿原地漂移搶回游標。
   - **搖桿優先拾取散落物**（`item_selection_process.cpp`）：游標隱藏期間忽略隱形游標座標，且無可見游標指定目標時優先拾取門禁卡／道具／彈藥／武器（解決桌上門禁卡被旁邊終端機遮蔽無法以搖桿 `A` 撿起的問題；若已滿／重複自動略過轉而互動終端機）。

@@ -1,6 +1,6 @@
 # Crusader 雙作正體中文化 & 現代操控改良 — Session Handoff
 
-**更新日期：** 2026-12-06  
+**更新日期：** 2026-12-11  
 **專案目標：** 於 ScummVM `ultima8` 引擎上完成 *Crusader: No Remorse*（《十字軍：義無反顧》）與 *Crusader: No Regret*（《十字軍：絕不後悔》）雙作完整正體中文化（Presentation-Time Localization，零修改原始遊戲檔案與存檔格式），並提供可開關的現代操控模式（`modern_controls`）、戰術地圖與 16:9 / 16:10 寬螢幕支援，最終封裝 Windows / Linux / macOS 可攜版發布包。
 
 ---
@@ -10,9 +10,9 @@
 | 項目 | 路徑 | 分支 | 最新 Commit | 備註 |
 |---|---|---|---|---|
 | 主專案 Repo | `D:\git\Crusader-for-zh` | `main` | *(已同步推送至 `origin/main`)* | 遠端：`https://github.com/pmanyeh/Crusader-for-zh` |
-| ScummVM 引擎目錄 | `D:\git\Crusader-for-zh\scummvm-src` | `crusader-zh-tw-dev` | `c4f6609adb` | 遠端：`pmanyeh/scummvm`（已推送）；含漂移抗閃爍、搖桿優先撿物、炸彈鏡頭穩定、反抗軍基地 DataLink 修正與密碼鎖高亮搖桿導航 |
-| 本地測試資料（不入版控） | `D:\git\Crusader-for-zh\private_test\` | — | — | 內含雙作解包遊戲（MD5 驗證 PASS）、48 筆實戰存檔、`extra/*.mo`、`jf-openhuninn-2.1.ttf`、`ultima8.dat`、`scummvm-dev.ini`、開發版啟動 `.bat` |
-| Windows Release 可攜發布包（不入版控） | `D:\git\Crusader-for-zh\dist\Crusader-ZH-TW-v1.0.0-Win64.zip` | — | 88.93 MB | Release x64（對應 `1737a40055`）+ 全部 DLL（含 VC145 CRT）+ 中文資產／介面 + 純 ASCII CRLF 啟動檔 + 完整 `LICENSES.md` / `LICENSES/` + `prepare_gog_data.py` |
+| ScummVM 引擎目錄 | `D:\git\Crusader for zh\scummvm-src` | `crusader-zh-tw-dev` | `30fe4e43fc` | 遠端：`pmanyeh/scummvm`（已推送）；含雙作全破驗證與《絕不後悔》6 項上游引擎修復（`Xxan` 影片色彩、蜘蛛雷、無底洞卡死、`ASFX` 電梯音效、連續動畫重疊、DataLink HUD 消失） |
+| 本地測試資料（不入版控） | `D:\git\Crusader for zh\private_test\` | — | — | 內含雙作解包遊戲（MD5 驗證 PASS）、48 筆實戰存檔、`extra/*.mo`、`jf-openhuninn-2.1.ttf`、`ultima8.dat`、`scummvm-dev.ini`、開發版啟動 `.bat` |
+| Windows Release 可攜發布包（不入版控） | `D:\git\Crusader for zh\dist\Crusader-ZH-TW-Beta-Win64.zip` | — | 88.98 MB | Release x64（對應 `30fe4e43fc`）+ 全部 DLL（含 VC145 CRT）+ 中文資產／介面 + 純 ASCII CRLF 啟動檔 + 完整 `LICENSES.md` / `LICENSES/` + `prepare_gog_data.py`（通過 SmokeTest） |
 | Ultima VIII 回歸參考來源（只讀） | `G:\GOG Galaxy\Games\Ultima 8\ENGLISH` | — | — | 用於 `--detect` 與啟動零回歸驗證 |
 
 > **Git 推送規則：** 嚴禁推送到官方 `upstream`（`scummvm/scummvm`），也不要未經要求推送到個人 `origin`；僅在使用者明確要求時推送個人遠端。
@@ -36,8 +36,17 @@
 
 ---
 
-## 3. 本次 Phase 7 新增與更新項目
+## 3. 近期實戰通關修復與 Phase 7 項目
 
+- **雙作實機完整通關驗證（2026-12-10 ～ 2026-12-11）**：
+  - *Crusader: No Remorse*（《十字軍：義無反顧》）：使用者實機完整打通。
+  - *Crusader: No Regret*（《十字軍：絕不後悔》）：使用者實機完整打通，並於通關測試期間修復 6 項 ScummVM 上游引擎／編解碼器 Bug（`scummvm-src` @ `d413a22fa7`、`30fe4e43fc`，共 11 檔，已推送至 `pmanyeh/scummvm`）：
+    1. **`Xxan` 過場影片色彩異常**（`image/codecs/xan.{h,cpp}`）：改為自動偵測 WC4 16-bit 壓縮色度表與 8-bit `(U,V)` 色度表（取代原本寫死 `_wc4Mode = false`），將 `_ubuf`/`_vbuf` 初始化為中性灰 `0x80`，並將 5-bit 擴展限定於 WC4 分支且收緊邊界檢查（全 97 支 AVI / 43,052 幀驗證 0 誤判）。
+    2. **蜘蛛地雷無限掉落／存檔閃退／放置後不動**（`item.cpp`、`actor_anim_process.{h,cpp}`、`regret_intrinsics.h`、`actor.cpp`、`cru_avatar_mover_process.cpp`）：在 `I_legalMoveToPoint` 加入 `uint8` Z 軸下溢保護（`start.z < 16 && z >= 248`）；修復 `ActorAnimProcess::_tracker` 釋放後未歸零導致存檔／銷毀 UAF 閃退；補接 `regret` intrinsic `0x61`（Demo `0x66`）至 `Actor::I_isKneeling`；在 `Actor::doAnim` 解析 `crusaderAbsoluteAnimFlag` 讓蹲姿旗標正確設定，並於 `CruAvatarMoverProcess` 待機時保留蹲姿。
+    3. **開啟無敵跳入無底洞（`PIT`）卡死凍結**（`actor.cpp`）：在 `Actor::receiveHitCru` 放行 `No Regret` 的 `PIT` 致命陷阱（`other == 0 && damage_type == 8`），避免 `PIT` 同步 `while (!actor->isDead())` 迴圈在 `cheat_invincible` 下無窮鎖死。
+    4. **電梯關門播放前作殘留慘叫聲**（`sound_flex.cpp`）：改從 20-byte `ASFX` 檔頭 offset `+4` 讀取正確 `sampleLen`（原 ScummVM 忽略檔頭長度並直接讀整個 Flex 條目），修復《絕不後悔》原地覆寫前作 `SOUND.FLX` 槽位造成的 53 個殘留尾音（含電梯 `ELEVDCLM`/`ELEVDCLS` 尾端殘留前作 `FEMBURN5`/`FEMBURN3` 尖叫）。
+    5. **連續過場動畫重疊與電腦終端提前繼續**（`movie_gump.cpp`、`computer_gump.cpp`）：在 `MovieGump::I_playMovieCutsceneRegret` 與 `ComputerGump::I_readComputer` 建立 `GumpNotifyProcess` 並讓呼叫中 `Process` 呼叫 `waitFor()`，解決第 5 關結尾 `05E` → `05F` 等連續影片疊播雙聲道與 `ComputerGump` → `KeypadGump` 重疊問題。
+    6. **關卡中使用 DataLink 後下方 HUD 消失**（`regret_intrinsics.h`）：將 `0x00B6`（Demo `0x0073`、德文 `0x00B6`）由空實作 `UCMachine::I_true` 改接為 `CruStatusGump::I_showStatusGump`，讓 DataLink 退出時正常恢復底部狀態欄。
 - **Phase 6C v4.2 密碼鎖原生搖桿與高亮（`scummvm-src` @ `c4f6609adb`，3 檔，已推送至 `pmanyeh/scummvm`）**：
   - `keypad_gump.{h,cpp}`、`ultima8.cpp`：開啟密碼鎖時（`ui_dpad_nav=true`）停用 `VirtualMouse` 攔截並隱藏游標，自動高亮數字 `1` 並繪製金黃色雙層外框與按壓亮綠閃爍；支援左搖桿（含防漂移遲滯死區與長按連發）／十字鍵 3×4 格狀移動、`A` 輸入、`X` 退格、`B` 退格／關閉、`Start` 直接送出、`Y`/`Back` 立即取消，鍵鼠仍可完全共存。
 - **Phase 6C v4.1 實機修正（`scummvm-src` @ `6602a59c85`，13 檔，已推送至 `pmanyeh/scummvm`）**：
@@ -62,8 +71,8 @@
 
 ## 4. 下一步建議
 
-1. **使用者實機檢驗 *No Regret***：執行 `private_test\launch-regret-dev.bat`（或 `dist\Crusader-ZH-TW-v1.0.0-Win64\Launch-NoRegret.bat`）確認高解析、冰凍槍碎裂、DataLink、過場字幕與搖桿操作。
-2. **提交並推送 `main`、觸發 GitHub Actions 產出 Linux / macOS 包**：待使用者確認 commit 與 push 後，即可從 GitHub Actions 執行 `Build Portable Packages (Linux & macOS)` 下載雙平台發布包；若亦想在本機 WSL2 Ubuntu 編譯 Linux 版，先於 WSL2 安裝 `build-essential` 與 `libsdl2-dev` 等套件（見 `make_linux_package.sh` 開頭註解）再執行 `./tools/package/make_linux_package.sh --build`。
+1. **整理《絕不後悔》後半段其餘小問題**：依使用者通關回饋挑選想修正的小瑕疵，驗證後一併納入下一次提交。
+2. **正式 v1.0.0 Windows 打包與跨平台（Linux / macOS）建置**：執行 `tools\validate\run_p7_matrix.ps1 -BuildType Release` 與 `tools\package\make_package.ps1 -Version "v1.0.0" -SmokeTest`，並可透過 WSL2 Ubuntu（`./tools/package/make_linux_package.sh --build`）或 GitHub Actions（`Build Portable Packages (Linux & macOS)`）產出 Linux 與 macOS 可攜版。
 
 ---
 

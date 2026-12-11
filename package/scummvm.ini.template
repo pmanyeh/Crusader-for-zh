@@ -80,5 +80,6 @@ widescreen=true
 cheat_invincible=false
 cheat_infinite_ammo=false
 cheat_infinite_items=false
+always_christmas=false
 usehighres=false
 guioptions=sndNoMIDI gameOption2 gameOption3 gameOption4 gameOption5 gameOptionA gameOptionB gameOptionC gameOptionE gameOptionI gameOptionJ gameOptionK gameOptionL gameOptionM gameOptionN gameOptionP gameOptionQ gameOptionR gameOptionS gameOptionT lang_English plat_pc

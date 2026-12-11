@@ -10,9 +10,9 @@
 | 項目 | 路徑 | 分支 | 最新 Commit | 備註 |
 |---|---|---|---|---|
 | 主專案 Repo | `D:\git\Crusader-for-zh` | `main` | *(已同步推送至 `origin/main`)* | 遠端：`https://github.com/pmanyeh/Crusader-for-zh` |
-| ScummVM 引擎目錄 | `D:\git\Crusader for zh\scummvm-src` | `crusader-zh-tw-dev` | `30fe4e43fc` | 遠端：`pmanyeh/scummvm`（已推送）；含雙作全破驗證與《絕不後悔》6 項上游引擎修復（`Xxan` 影片色彩、蜘蛛雷、無底洞卡死、`ASFX` 電梯音效、連續動畫重疊、DataLink HUD 消失） |
+| ScummVM 引擎目錄 | `D:\git\Crusader for zh\scummvm-src` | `crusader-zh-tw-dev` | `8d74dff7c3` | 遠端：`pmanyeh/scummvm`（已推送）；含雙作全破驗證與 8 項上游引擎修復（`Xxan` 影片色彩、蜘蛛雷、無底洞卡死、`ASFX` 電梯音效、連續動畫重疊、DataLink HUD 消失、聖誕音樂彩蛋改預設關閉與通關選單防卡死） |
 | 本地測試資料（不入版控） | `D:\git\Crusader for zh\private_test\` | — | — | 內含雙作解包遊戲（MD5 驗證 PASS）、48 筆實戰存檔、`extra/*.mo`、`jf-openhuninn-2.1.ttf`、`ultima8.dat`、`scummvm-dev.ini`、開發版啟動 `.bat` |
-| Windows Release 可攜發布包（不入版控） | `D:\git\Crusader for zh\dist\Crusader-ZH-TW-Beta-Win64.zip` | — | 88.98 MB | Release x64（對應 `30fe4e43fc`）+ 全部 DLL（含 VC145 CRT）+ 中文資產／介面 + 純 ASCII CRLF 啟動檔 + 完整 `LICENSES.md` / `LICENSES/` + `prepare_gog_data.py`（通過 SmokeTest） |
+| Windows Release 可攜發布包（不入版控） | `D:\git\Crusader for zh\dist\Crusader-ZH-TW-v1.0.0-Win64.zip` | — | Release v1.0.0 | Release x64（對應 `8d74dff7c3`）+ 全部 DLL（含 VC145 CRT）+ 中文資產／介面 + 純 ASCII CRLF 啟動檔 + 完整 `LICENSES.md` / `LICENSES/` + `prepare_gog_data.py`（通過 13/13 回歸矩陣與 SmokeTest） |
 | Ultima VIII 回歸參考來源（只讀） | `G:\GOG Galaxy\Games\Ultima 8\ENGLISH` | — | — | 用於 `--detect` 與啟動零回歸驗證 |
 
 > **Git 推送規則：** 嚴禁推送到官方 `upstream`（`scummvm/scummvm`），也不要未經要求推送到個人 `origin`；僅在使用者明確要求時推送個人遠端。
@@ -47,6 +47,8 @@
     4. **電梯關門播放前作殘留慘叫聲**（`sound_flex.cpp`）：改從 20-byte `ASFX` 檔頭 offset `+4` 讀取正確 `sampleLen`（原 ScummVM 忽略檔頭長度並直接讀整個 Flex 條目），修復《絕不後悔》原地覆寫前作 `SOUND.FLX` 槽位造成的 53 個殘留尾音（含電梯 `ELEVDCLM`/`ELEVDCLS` 尾端殘留前作 `FEMBURN5`/`FEMBURN3` 尖叫）。
     5. **連續過場動畫重疊與電腦終端提前繼續**（`movie_gump.cpp`、`computer_gump.cpp`）：在 `MovieGump::I_playMovieCutsceneRegret` 與 `ComputerGump::I_readComputer` 建立 `GumpNotifyProcess` 並讓呼叫中 `Process` 呼叫 `waitFor()`，解決第 5 關結尾 `05E` → `05F` 等連續影片疊播雙聲道與 `ComputerGump` → `KeypadGump` 重疊問題。
     6. **關卡中使用 DataLink 後下方 HUD 消失**（`regret_intrinsics.h`）：將 `0x00B6`（Demo `0x0073`、德文 `0x00B6`）由空實作 `UCMachine::I_true` 改接為 `CruStatusGump::I_showStatusGump`，讓 DataLink 退出時正常恢復底部狀態欄。
+    7. **《絕不後悔》聖誕節音樂彩蛋改為預設關閉且可即時切換**（`scummvm-src` @ `8d74dff7c3`：`metaengine.cpp`、`cru_music_process.{h,cpp}`、`ultima8.cpp`、`package/scummvm.ini.template`）：修正上游 `always_christmas` 預設誤為 `true` 導致全年播放聖誕鈴聲的問題，改為預設 `false` 並完全由引擎選項控制，支援遊戲中即時切換且載入舊存檔自動恢復原關卡配樂。
+    8. **雙作通關人員清單後主選單防 `ESC` 卡黑畫面**（`scummvm-src` @ `8d74dff7c3`：`menu_gump.{h,cpp}`、`main_menu_process.cpp`、`cru_menu_gump.{h,cpp}`、`ultima8.cpp`、`cru_tactical_map_gump.cpp`）：`MainMenuProcess` 開啟的主選單（通關結局／陣亡／Demo 結束）設為 `allowClose = false`，禁止以 `ESC`／`ACTION_MENU` 關閉並於 `cruStasis` 隱藏小地圖，同時修復 `cru_menu_gump.h` 與 `weasel_gump.h` 重複 header guard。
 - **Phase 6C v4.2 密碼鎖原生搖桿與高亮（`scummvm-src` @ `c4f6609adb`，3 檔，已推送至 `pmanyeh/scummvm`）**：
   - `keypad_gump.{h,cpp}`、`ultima8.cpp`：開啟密碼鎖時（`ui_dpad_nav=true`）停用 `VirtualMouse` 攔截並隱藏游標，自動高亮數字 `1` 並繪製金黃色雙層外框與按壓亮綠閃爍；支援左搖桿（含防漂移遲滯死區與長按連發）／十字鍵 3×4 格狀移動、`A` 輸入、`X` 退格、`B` 退格／關閉、`Start` 直接送出、`Y`/`Back` 立即取消，鍵鼠仍可完全共存。
 - **Phase 6C v4.1 實機修正（`scummvm-src` @ `6602a59c85`，13 檔，已推送至 `pmanyeh/scummvm`）**：
@@ -71,8 +73,8 @@
 
 ## 4. 下一步建議
 
-1. **整理《絕不後悔》後半段其餘小問題**：依使用者通關回饋挑選想修正的小瑕疵，驗證後一併納入下一次提交。
-2. **正式 v1.0.0 Windows 打包與跨平台（Linux / macOS）建置**：執行 `tools\validate\run_p7_matrix.ps1 -BuildType Release` 與 `tools\package\make_package.ps1 -Version "v1.0.0" -SmokeTest`，並可透過 WSL2 Ubuntu（`./tools/package/make_linux_package.sh --build`）或 GitHub Actions（`Build Portable Packages (Linux & macOS)`）產出 Linux 與 macOS 可攜版。
+1. **跨平台 v1.0.0（Linux / macOS）建置**：可透過 WSL2 Ubuntu（`./tools/package/make_linux_package.sh --build`）測試 Linux 建置，或於 GitHub Actions 執行 `Build Portable Packages (Linux & macOS)`（或推送 `v1.0.0` tag）自動產出 Linux x86_64 與 macOS arm64 / x86_64 發布包交由夥伴測試。
+2. **正式發布打包**：將 Windows（`dist/Crusader-ZH-TW-v1.0.0-Win64.zip`）、Linux、macOS 三平台可攜包與 SHA256 校驗碼整理至 GitHub Release `v1.0.0`。
 
 ---
 

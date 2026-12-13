@@ -1,4 +1,4 @@
-﻿<#
+<#
 .SYNOPSIS
 Build a self-contained Windows x64 portable package for Crusader: No Remorse & No Regret (zh_TW).
 
@@ -179,7 +179,8 @@ foreach ($tf in $themeFiles) {
 
 # 4. Copy docs, licenses, and GOG helper script
 Write-Host "[4/7] Copying documentation, licenses, and GOG helper..."
-Copy-Item (Join-Path $RepoRoot "docs\TESTER_GUIDE_ZH.md") "$OutDir\README_安裝與使用說明.txt" -Force
+$readmeZhName = "README_" + (-join ([char[]](0x5B89,0x88DD,0x8207,0x4F7F,0x7528,0x8AAA,0x660E))) + ".txt"
+Copy-Item (Join-Path $RepoRoot "docs\TESTER_GUIDE_ZH.md") (Join-Path $OutDir $readmeZhName) -Force
 Copy-Item (Join-Path $RepoRoot "package\LICENSES.md") "$OutDir\LICENSES.md" -Force
 Copy-Item (Join-Path $RepoRoot "package\CHANGELOG.md") "$OutDir\CHANGELOG.md" -Force
 Copy-Item (Join-Path $RepoRoot "package\TRANSLATION_CREDITS.md") "$OutDir\TRANSLATION_CREDITS.md" -Force

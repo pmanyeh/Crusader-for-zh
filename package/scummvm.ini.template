@@ -40,12 +40,13 @@ tactical_map=true
 tactical_map_radar=true
 tactical_map_reveal=false
 widescreen=true
+hq_movies=true
 cheat_invincible=false
 cheat_infinite_ammo=false
 cheat_free_shop=false
 cheat_infinite_items=false
 usehighres=false
-guioptions=sndNoMIDI gameOption2 gameOption3 gameOption4 gameOption5 gameOptionA gameOptionC gameOptionE gameOptionI gameOptionJ gameOptionK gameOptionL gameOptionM gameOptionN gameOptionO gameOptionP gameOptionQ gameOptionR gameOptionS gameOptionT lang_English plat_pc
+guioptions=sndNoMIDI gameOption2 gameOption3 gameOption4 gameOption5 gameOptionA gameOptionC gameOptionE gameOptionI gameOptionJ gameOptionK gameOptionL gameOptionM gameOptionN gameOptionO gameOptionP gameOptionQ gameOptionR gameOptionS gameOptionT gameOptionU lang_English plat_pc
 
 [regret]
 description=Crusader: No Regret - 十字軍：絕不後悔
@@ -77,10 +78,11 @@ tactical_map=true
 tactical_map_radar=true
 tactical_map_reveal=false
 widescreen=true
+hq_movies=true
 cheat_invincible=false
 cheat_infinite_ammo=false
 cheat_infinite_items=false
 always_christmas=false
 enable_unsupported_game_warning=false
 usehighres=false
-guioptions=sndNoMIDI gameOption2 gameOption3 gameOption4 gameOption5 gameOptionA gameOptionB gameOptionC gameOptionE gameOptionI gameOptionJ gameOptionK gameOptionL gameOptionM gameOptionN gameOptionP gameOptionQ gameOptionR gameOptionS gameOptionT lang_English plat_pc
+guioptions=sndNoMIDI gameOption2 gameOption3 gameOption4 gameOption5 gameOptionA gameOptionB gameOptionC gameOptionE gameOptionI gameOptionJ gameOptionK gameOptionL gameOptionM gameOptionN gameOptionP gameOptionQ gameOptionR gameOptionS gameOptionT gameOptionU lang_English plat_pc

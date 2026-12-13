@@ -151,15 +151,7 @@ jobs:
           done
           test -L "${APP}/Contents/Libs/libSDL3.dylib" || { echo "[ERROR] Missing libSDL3.dylib symlink!" >&2; exit 1; }
           echo "=== Verify sdl2-compat loads bundled libSDL3.dylib ==="
-          DYLD_PRINT_LIBRARIES=1 /usr/bin/python3 -c '
-import ctypes, sys
-class SDL_version(ctypes.Structure):
-    _fields_ = [("major", ctypes.c_uint8), ("minor", ctypes.c_uint8), ("patch", ctypes.c_uint8)]
-lib = ctypes.CDLL(sys.argv[1])
-v = SDL_version()
-lib.SDL_GetVersion(ctypes.byref(v))
-print(f"Loaded {sys.argv[1]} -> SDL {v.major}.{v.minor}.{v.patch}")
-' "${APP}/Contents/Libs/libSDL2-2.0.0.dylib" 2>&1 | tee /tmp/dlopen-check.log
+          DYLD_PRINT_LIBRARIES=1 /usr/bin/python3 -c 'import ctypes, sys; lib = ctypes.CDLL(sys.argv[1]); v = (ctypes.c_uint8 * 3)(); lib.SDL_GetVersion(v); print("Loaded", sys.argv[1], "-> SDL", v[0], v[1], v[2])' "${APP}/Contents/Libs/libSDL2-2.0.0.dylib" 2>&1 | tee /tmp/dlopen-check.log
           if grep -iE "SDL.*(/opt/homebrew/|/usr/local/opt/|/usr/local/Cellar/)" /tmp/dlopen-check.log; then
             echo "[ERROR] sdl2-compat loaded a Homebrew SDL dylib instead of bundled Contents/Libs!" >&2
             exit 1

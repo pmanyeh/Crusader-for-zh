@@ -6,7 +6,7 @@
 #   ./tools/package/make_macos_bundle.sh [--version v1.0.0] [--build] [--scummvm-bin /path/to/scummvm] [--font /path/to/jf-openhuninn-2.1.ttf]
 #
 # Homebrew dependencies:
-#   brew install sdl2 sdl2_net freetype fribidi libpng jpeg-turbo flac libvorbis libogg fluid-synth dylibbundler
+#   brew install pkg-config sdl2 freetype fribidi libpng jpeg-turbo dylibbundler
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"

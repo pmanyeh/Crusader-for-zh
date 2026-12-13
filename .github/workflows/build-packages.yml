@@ -43,6 +43,7 @@ jobs:
   build-linux-x86_64:
     needs: validate-localization
     runs-on: ubuntu-24.04
+    timeout-minutes: 30
     steps:
       - name: Checkout Crusader-for-zh
         uses: actions/checkout@v4
@@ -98,6 +99,7 @@ jobs:
           - runner: macos-15-intel
             arch: x86_64
     runs-on: ${{ matrix.runner }}
+    timeout-minutes: 30
     steps:
       - name: Checkout Crusader-for-zh
         uses: actions/checkout@v4
@@ -134,7 +136,17 @@ jobs:
             --arch "${{ matrix.arch }}" \
             --build \
             --font scratch/jf-openhuninn-2.1.ttf
-          ./dist/Crusader-ZH-TW-"$VERSION"-macOS-"${{ matrix.arch }}"/Crusader-ZH-TW.app/Contents/MacOS/scummvm --version
+          APP="dist/Crusader-ZH-TW-${VERSION}-macOS-${{ matrix.arch }}/Crusader-ZH-TW.app"
+          echo "=== Verify macOS bundle (${{ matrix.arch }}) ==="
+          file "${APP}/Contents/MacOS/scummvm"
+          ls -lh "${APP}/Contents/Libs/"
+          otool -L "${APP}/Contents/MacOS/scummvm"
+          if otool -L "${APP}/Contents/MacOS/scummvm" "${APP}/Contents/Libs/"*.dylib | grep -E "/opt/homebrew/|/usr/local/opt/|/usr/local/Cellar/"; then
+            echo "[ERROR] Unbundled Homebrew dylib reference found!" >&2
+            exit 1
+          fi
+          codesign --verify --deep --strict "${APP}"
+          ls -lh dist/*.zip
 
       - name: Upload macOS ${{ matrix.arch }} package artifact
         uses: actions/upload-artifact@v4

@@ -146,6 +146,17 @@ else
   echo "[WARN] dylibbundler not installed; binary will depend on system/Homebrew dylibs." >&2
 fi
 
+# Homebrew's sdl2 is sdl2-compat, which dlopen()s libSDL3.0.dylib via @rpath
+# instead of linking via LC_LOAD_DYLIB (so dylibbundler does not copy it).
+# Bundle libSDL3.0.dylib explicitly so the .app runs on Macs without Homebrew.
+BREW_PREFIX_CUR="$(brew --prefix 2>/dev/null || true)"
+if [[ -n "$BREW_PREFIX_CUR" && -f "${BREW_PREFIX_CUR}/opt/sdl3/lib/libSDL3.0.dylib" ]]; then
+  echo "  Bundling libSDL3.0.dylib (required by sdl2-compat)..."
+  cp -L "${BREW_PREFIX_CUR}/opt/sdl3/lib/libSDL3.0.dylib" "${APP_DIR}/Contents/Libs/libSDL3.0.dylib"
+  chmod +w "${APP_DIR}/Contents/Libs/libSDL3.0.dylib"
+  install_name_tool -id "@executable_path/../Libs/libSDL3.0.dylib" "${APP_DIR}/Contents/Libs/libSDL3.0.dylib"
+fi
+
 echo "[4/6] Copying extra assets, themes, docs, and licenses..."
 cp "$FONT_PATH" "${OUT_DIR}/extra/jf-openhuninn-2.1.ttf"
 cp "${REPO_ROOT}/package/extra/jf-openhuninn-OFL.txt" "${OUT_DIR}/extra/jf-openhuninn-OFL.txt"

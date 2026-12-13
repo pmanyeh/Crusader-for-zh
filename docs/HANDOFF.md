@@ -1,6 +1,6 @@
 # Crusader 雙作正體中文化 & 現代操控改良 — Session Handoff
 
-**更新日期：** 2026-12-11  
+**更新日期：** 2026-12-13  
 **專案目標：** 於 ScummVM `ultima8` 引擎上完成 *Crusader: No Remorse*（《十字軍：義無反顧》）與 *Crusader: No Regret*（《十字軍：絕不後悔》）雙作完整正體中文化（Presentation-Time Localization，零修改原始遊戲檔案與存檔格式），並提供可開關的現代操控模式（`modern_controls`）、戰術地圖與 16:9 / 16:10 寬螢幕支援，最終封裝 Windows / Linux / macOS 可攜版發布包。
 
 ---
@@ -10,9 +10,10 @@
 | 項目 | 路徑 | 分支 | 最新 Commit | 備註 |
 |---|---|---|---|---|
 | 主專案 Repo | `D:\git\Crusader-for-zh` | `main` | *(已同步推送至 `origin/main`)* | 遠端：`https://github.com/pmanyeh/Crusader-for-zh` |
-| ScummVM 引擎目錄 | `D:\git\Crusader for zh\scummvm-src` | `crusader-zh-tw-dev` | `8d74dff7c3` | 遠端：`pmanyeh/scummvm`（已推送）；含雙作全破驗證與 8 項上游引擎修復（`Xxan` 影片色彩、蜘蛛雷、無底洞卡死、`ASFX` 電梯音效、連續動畫重疊、DataLink HUD 消失、聖誕音樂彩蛋改預設關閉與通關選單防卡死） |
-| 本地測試資料（不入版控） | `D:\git\Crusader for zh\private_test\` | — | — | 內含雙作解包遊戲（MD5 驗證 PASS）、48 筆實戰存檔、`extra/*.mo`、`jf-openhuninn-2.1.ttf`、`ultima8.dat`、`scummvm-dev.ini`、開發版啟動 `.bat` |
-| Windows Release 可攜發布包（不入版控） | `D:\git\Crusader for zh\dist\Crusader-ZH-TW-v1.0.0-Win64.zip` | — | Release v1.0.0 | Release x64（對應 `8d74dff7c3`）+ 全部 DLL（含 VC145 CRT）+ 中文資產／介面 + 純 ASCII CRLF 啟動檔 + 完整 `LICENSES.md` / `LICENSES/` + `prepare_gog_data.py`（通過 13/13 回歸矩陣與 SmokeTest） |
+| ScummVM 引擎目錄 | `D:\git\Crusader for zh\scummvm-src` | `crusader-zh-tw-dev` | `e361b00e4e` | 遠端：`pmanyeh/scummvm`（已推送）；含雙作全破驗證、8 項上游遊戲引擎修復與 `engine.cpp` 無 TTS 平台警告對話框語系初始化修正 |
+| 本地測試資料（不入版控） | `D:\git\Crusader for zh\private_test\` | — | — | 內含雙作解包遊戲（MD5 驗證 PASS）、134 筆實戰存檔（0 CJK）、`extra/*.mo`、`jf-openhuninn-2.1.ttf`、`ultima8.dat`、`scummvm-dev.ini`、開發版啟動 `.bat` |
+| Windows Release 可攜發布包（不入版控） | `D:\git\Crusader for zh\dist\Crusader-ZH-TW-v1.0.0-Win64.zip` | — | 131.58 MB | Release x64（對應 `e361b00e4e`）+ 全部 DLL（含 VC145 CRT）+ 全語系 `fonts.dat`/`fonts-cjk.dat` + 中文資產／介面 + 純 ASCII CRLF 啟動檔 + 完整授權與 `prepare_gog_data.py`（13/13 矩陣 & SmokeTest PASS） |
+| Linux Release 可攜發布包（不入版控） | `D:\git\Crusader for zh\dist\Crusader-ZH-TW-v1.0.0-Linux-x86_64.tar.gz` | — | 57 MB | WSL2 Ubuntu 26.04 GCC 15 編譯（對應 `e361b00e4e`）+ 全語系 `fonts.dat`/`fonts-cjk.dat` + WSLg 自動 Wayland 啟動腳本；已於 WSL2 實機驗證繁中主題、游標隱藏與 Windows 存檔互通 |
 | Ultima VIII 回歸參考來源（只讀） | `G:\GOG Galaxy\Games\Ultima 8\ENGLISH` | — | — | 用於 `--detect` 與啟動零回歸驗證 |
 
 > **Git 推送規則：** 嚴禁推送到官方 `upstream`（`scummvm/scummvm`），也不要未經要求推送到個人 `origin`；僅在使用者明確要求時推送個人遠端。
@@ -49,6 +50,7 @@
     6. **關卡中使用 DataLink 後下方 HUD 消失**（`regret_intrinsics.h`）：將 `0x00B6`（Demo `0x0073`、德文 `0x00B6`）由空實作 `UCMachine::I_true` 改接為 `CruStatusGump::I_showStatusGump`，讓 DataLink 退出時正常恢復底部狀態欄。
     7. **《絕不後悔》聖誕節音樂彩蛋改為預設關閉且可即時切換**（`scummvm-src` @ `8d74dff7c3`：`metaengine.cpp`、`cru_music_process.{h,cpp}`、`ultima8.cpp`、`package/scummvm.ini.template`）：修正上游 `always_christmas` 預設誤為 `true` 導致全年播放聖誕鈴聲的問題，改為預設 `false` 並完全由引擎選項控制，支援遊戲中即時切換且載入舊存檔自動恢復原關卡配樂。
     8. **雙作通關人員清單後主選單防 `ESC` 卡黑畫面**（`scummvm-src` @ `8d74dff7c3`：`menu_gump.{h,cpp}`、`main_menu_process.cpp`、`cru_menu_gump.{h,cpp}`、`ultima8.cpp`、`cru_tactical_map_gump.cpp`）：`MainMenuProcess` 開啟的主選單（通關結局／陣亡／Demo 結束）設為 `allowClose = false`，禁止以 `ESC`／`ACTION_MENU` 關閉並於 `cruStasis` 隱藏小地圖，同時修復 `cru_menu_gump.h` 與 `weasel_gump.h` 重複 header guard。
+    9. **WSL2 Linux 實測與三平台打包補強**（`scummvm-src` @ `e361b00e4e` + 主專案打包腳本）：修復 `engines/engine.cpp` 在無 TTS 平台直接啟動時警告視窗未先初始化 `g_gui` 語系的問題；三平台打包皆補入完整 `fonts.dat` + `fonts-cjk.dat` 讓 `scummremastered` 繁中主題穩定載入；`scummvm.ini.template` 為 `[regret]` 設 `enable_unsupported_game_warning=false`；Linux 啟動腳本於 WSLg 自動啟用 `SDL_VIDEODRIVER=wayland` 解決雙游標問題。
 - **Phase 6C v4.2 密碼鎖原生搖桿與高亮（`scummvm-src` @ `c4f6609adb`，3 檔，已推送至 `pmanyeh/scummvm`）**：
   - `keypad_gump.{h,cpp}`、`ultima8.cpp`：開啟密碼鎖時（`ui_dpad_nav=true`）停用 `VirtualMouse` 攔截並隱藏游標，自動高亮數字 `1` 並繪製金黃色雙層外框與按壓亮綠閃爍；支援左搖桿（含防漂移遲滯死區與長按連發）／十字鍵 3×4 格狀移動、`A` 輸入、`X` 退格、`B` 退格／關閉、`Start` 直接送出、`Y`/`Back` 立即取消，鍵鼠仍可完全共存。
 - **Phase 6C v4.1 實機修正（`scummvm-src` @ `6602a59c85`，13 檔，已推送至 `pmanyeh/scummvm`）**：
@@ -73,8 +75,8 @@
 
 ## 4. 下一步建議
 
-1. **跨平台 v1.0.0（Linux / macOS）建置**：可透過 WSL2 Ubuntu（`./tools/package/make_linux_package.sh --build`）測試 Linux 建置，或於 GitHub Actions 執行 `Build Portable Packages (Linux & macOS)`（或推送 `v1.0.0` tag）自動產出 Linux x86_64 與 macOS arm64 / x86_64 發布包交由夥伴測試。
-2. **正式發布打包**：將 Windows（`dist/Crusader-ZH-TW-v1.0.0-Win64.zip`）、Linux、macOS 三平台可攜包與 SHA256 校驗碼整理至 GitHub Release `v1.0.0`。
+1. **觸發 GitHub Actions 產出 macOS（Apple Silicon `arm64` + Intel `x86_64`）與 Ubuntu 24.04 Linux 包**：至 GitHub Actions 手動執行 `Build Portable Packages (Linux & macOS)`（或推送 `v1.0.0` tag 自動觸發），下載 macOS ZIP 交由夥伴實測。
+2. **正式 GitHub Release `v1.0.0`**：彙整 Windows (`Crusader-ZH-TW-v1.0.0-Win64.zip`)、Linux (`Crusader-ZH-TW-v1.0.0-Linux-x86_64.tar.gz`)、macOS (`arm64` & `x86_64`) 三平台可攜包與 SHA-256 校驗碼發布。
 
 ---
 

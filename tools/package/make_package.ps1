@@ -160,6 +160,14 @@ $u8dat = Join-Path $ScummSrc "dists\engine-data\ultima8.dat"
 if (-not (Test-Path $u8dat)) { $u8dat = Join-Path $RepoRoot "private_test\extra\ultima8.dat" }
 Copy-Item $u8dat "$OutDir\extra\ultima8.dat" -Force
 
+foreach ($fdat in @("fonts.dat", "fonts-cjk.dat")) {
+    $srcFontDat = Join-Path $ScummSrc "dists\engine-data\$fdat"
+    if (-not (Test-Path $srcFontDat)) {
+        throw "Required ScummVM GUI font archive not found: $srcFontDat"
+    }
+    Copy-Item $srcFontDat "$OutDir\extra\$fdat" -Force
+}
+
 $themeFiles = @("scummremastered.zip", "gui-icons.dat", "shaders.dat", "translations.dat")
 foreach ($tf in $themeFiles) {
     $srcTheme = Join-Path $ScummSrc "gui\themes\$tf"

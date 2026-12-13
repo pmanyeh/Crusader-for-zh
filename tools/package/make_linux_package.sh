@@ -112,6 +112,8 @@ chmod +x "${OUT_DIR}/scummvm"
 cp "$FONT_PATH" "${OUT_DIR}/extra/jf-openhuninn-2.1.ttf"
 cp "${REPO_ROOT}/package/extra/jf-openhuninn-OFL.txt" "${OUT_DIR}/extra/jf-openhuninn-OFL.txt"
 cp "${SCUMM_SRC}/dists/engine-data/ultima8.dat" "${OUT_DIR}/extra/ultima8.dat"
+cp "${SCUMM_SRC}/dists/engine-data/fonts.dat" "${OUT_DIR}/extra/fonts.dat"
+cp "${SCUMM_SRC}/dists/engine-data/fonts-cjk.dat" "${OUT_DIR}/extra/fonts-cjk.dat"
 
 for tf in scummremastered.zip gui-icons.dat shaders.dat translations.dat; do
   cp "${SCUMM_SRC}/gui/themes/${tf}" "${OUT_DIR}/themes/${tf}"
@@ -129,7 +131,7 @@ cp "${REPO_ROOT}/tools/setup/prepare_gog_data.py" "${OUT_DIR}/tools/prepare_gog_
 [[ -d "${SCUMM_SRC}/LICENSES" ]] && cp -r "${SCUMM_SRC}/LICENSES/." "${OUT_DIR}/LICENSES/"
 
 echo "[4/5] Writing portable scummvm.ini and launcher scripts..."
-cp "${REPO_ROOT}/package/scummvm.ini.template" "${OUT_DIR}/scummvm.ini"
+sed 's/^window_maximized=true$/window_maximized=false/' "${REPO_ROOT}/package/scummvm.ini.template" > "${OUT_DIR}/scummvm.ini"
 
 cat > "${OUT_DIR}/games/remorse/PUT_REMORSE_GAME_FILES_HERE.txt" <<'EOF'
 Place extracted Crusader: No Remorse (V1.21) files here:
@@ -152,6 +154,10 @@ cat > "${OUT_DIR}/launch-scummvm.sh" <<'EOF'
 set -euo pipefail
 cd "$(dirname "$0")"
 mkdir -p saves/remorse saves/regret
+# On WSLg, prefer native Wayland so SDL_ShowCursor(SDL_DISABLE) hides the host cursor cleanly
+if [[ -z "${SDL_VIDEODRIVER:-}" && -n "${WSL_INTEROP:-}" && -n "${WAYLAND_DISPLAY:-}" ]]; then
+  export SDL_VIDEODRIVER=wayland
+fi
 exec ./scummvm --config=./scummvm.ini --extrapath=./extra --themepath=./themes --savepath=./saves --logfile=./last-run.log "$@"
 EOF
 
@@ -160,6 +166,9 @@ cat > "${OUT_DIR}/launch-remorse.sh" <<'EOF'
 set -euo pipefail
 cd "$(dirname "$0")"
 mkdir -p saves/remorse
+if [[ -z "${SDL_VIDEODRIVER:-}" && -n "${WSL_INTEROP:-}" && -n "${WAYLAND_DISPLAY:-}" ]]; then
+  export SDL_VIDEODRIVER=wayland
+fi
 exec ./scummvm --config=./scummvm.ini --extrapath=./extra --themepath=./themes --logfile=./last-run.log remorse
 EOF
 
@@ -168,6 +177,9 @@ cat > "${OUT_DIR}/launch-regret.sh" <<'EOF'
 set -euo pipefail
 cd "$(dirname "$0")"
 mkdir -p saves/regret
+if [[ -z "${SDL_VIDEODRIVER:-}" && -n "${WSL_INTEROP:-}" && -n "${WAYLAND_DISPLAY:-}" ]]; then
+  export SDL_VIDEODRIVER=wayland
+fi
 exec ./scummvm --config=./scummvm.ini --extrapath=./extra --themepath=./themes --logfile=./last-run.log regret
 EOF
 

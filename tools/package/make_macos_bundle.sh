@@ -150,6 +150,8 @@ echo "[4/6] Copying extra assets, themes, docs, and licenses..."
 cp "$FONT_PATH" "${OUT_DIR}/extra/jf-openhuninn-2.1.ttf"
 cp "${REPO_ROOT}/package/extra/jf-openhuninn-OFL.txt" "${OUT_DIR}/extra/jf-openhuninn-OFL.txt"
 cp "${SCUMM_SRC}/dists/engine-data/ultima8.dat" "${OUT_DIR}/extra/ultima8.dat"
+cp "${SCUMM_SRC}/dists/engine-data/fonts.dat" "${OUT_DIR}/extra/fonts.dat"
+cp "${SCUMM_SRC}/dists/engine-data/fonts-cjk.dat" "${OUT_DIR}/extra/fonts-cjk.dat"
 
 for tf in scummremastered.zip gui-icons.dat shaders.dat translations.dat; do
   cp "${SCUMM_SRC}/gui/themes/${tf}" "${OUT_DIR}/themes/${tf}"

@@ -59,7 +59,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y \
-            build-essential pkg-config python3 \
+            build-essential pkg-config python3 libgl-dev \
             libsdl2-dev libsdl2-net-dev libfreetype-dev libfribidi-dev \
             libpng-dev libjpeg-dev zlib1g-dev libflac-dev libvorbis-dev \
             libogg-dev libfluidsynth-dev libcurl4-openssl-dev libbz2-dev

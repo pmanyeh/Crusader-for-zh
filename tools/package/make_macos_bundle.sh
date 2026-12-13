@@ -146,15 +146,21 @@ else
   echo "[WARN] dylibbundler not installed; binary will depend on system/Homebrew dylibs." >&2
 fi
 
-# Homebrew's sdl2 is sdl2-compat, which dlopen()s libSDL3.0.dylib via @rpath
+# Homebrew's sdl2 is sdl2-compat, which dlopen()s libSDL3.dylib / libSDL3.0.dylib
 # instead of linking via LC_LOAD_DYLIB (so dylibbundler does not copy it).
-# Bundle libSDL3.0.dylib explicitly so the .app runs on Macs without Homebrew.
+# Bundle libSDL3.0.dylib + libSDL3.dylib symlink and ensure LC_RPATH points to Contents/Libs.
 BREW_PREFIX_CUR="$(brew --prefix 2>/dev/null || true)"
 if [[ -n "$BREW_PREFIX_CUR" && -f "${BREW_PREFIX_CUR}/opt/sdl3/lib/libSDL3.0.dylib" ]]; then
-  echo "  Bundling libSDL3.0.dylib (required by sdl2-compat)..."
+  echo "  Bundling libSDL3.0.dylib + libSDL3.dylib symlink (required by sdl2-compat)..."
   cp -L "${BREW_PREFIX_CUR}/opt/sdl3/lib/libSDL3.0.dylib" "${APP_DIR}/Contents/Libs/libSDL3.0.dylib"
   chmod +w "${APP_DIR}/Contents/Libs/libSDL3.0.dylib"
   install_name_tool -id "@executable_path/../Libs/libSDL3.0.dylib" "${APP_DIR}/Contents/Libs/libSDL3.0.dylib"
+  ln -sf "libSDL3.0.dylib" "${APP_DIR}/Contents/Libs/libSDL3.dylib"
+  install_name_tool -add_rpath "@executable_path/../Libs" "${APP_DIR}/Contents/MacOS/scummvm" 2>/dev/null || true
+  if [[ -f "${APP_DIR}/Contents/Libs/libSDL2-2.0.0.dylib" ]]; then
+    chmod +w "${APP_DIR}/Contents/Libs/libSDL2-2.0.0.dylib"
+    install_name_tool -add_rpath "@loader_path" "${APP_DIR}/Contents/Libs/libSDL2-2.0.0.dylib" 2>/dev/null || true
+  fi
 fi
 
 echo "[4/6] Copying extra assets, themes, docs, and licenses..."
@@ -227,8 +233,15 @@ EOF
 
 chmod +x "${OUT_DIR}/Launch-ScummVM.command" "${OUT_DIR}/Launch-NoRemorse.command" "${OUT_DIR}/Launch-NoRegret.command"
 
-# Ad-hoc sign the bundle so Apple Silicon macOS allows local execution after xattr -cr
-codesign -s - --deep --force "${APP_DIR}"
+# Ad-hoc sign every bundled dylib in Contents/Libs/ explicitly (codesign --deep skips Contents/Libs/),
+# then sign the main binary and the .app bundle so Apple Silicon allows loading every library after xattr -cr.
+for lib in "${APP_DIR}/Contents/Libs/"*.dylib; do
+  if [[ -f "$lib" && ! -L "$lib" ]]; then
+    codesign --force --sign - "$lib"
+  fi
+done
+codesign --force --sign - "${APP_DIR}/Contents/MacOS/scummvm"
+codesign --force --deep --sign - "${APP_DIR}"
 
 echo "[6/6] Creating ZIP archive: ${ZIP_PATH}"
 (cd "${REPO_ROOT}/dist" && ditto -c -k --sequesterRsrc --keepParent "${PKG_NAME}" "${ZIP_PATH}")

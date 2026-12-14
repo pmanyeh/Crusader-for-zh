@@ -5,8 +5,7 @@
 
 > ⚠️ **版權聲明**：本發布包僅包含改進版 ScummVM 執行檔、正體中文翻譯檔與開源字型，**不包含任何原版遊戲檔案**。玩家須自行準備合法持有之原版 CD 或 GOG 版遊戲資料（內附 `tools/prepare_gog_data.py` 可協助安全解包 `GAME.GOG`）。
 
-<!-- TODO: 補齊截圖後取消註解 -->
-<!-- ![16:9 真寬螢幕戰鬥畫面、高解析中文字 HUD 與右上角雷達小地圖](images/01-widescreen-hud.png) -->
+![《十字軍：義無反顧》16:9 真寬螢幕實機畫面、中文 HUD 與右上角 45° 雷達小地圖](https://raw.githubusercontent.com/pmanyeh/Crusader-for-zh/main/docs/images/01-widescreen-hud.png)
 
 ---
 
@@ -19,7 +18,7 @@
 - **高解析度中文字層（`hd_text`）**：搭配開源「jf open 粉圓字型」，於視窗原生解析度繪製清晰中文字，縮放視窗或切換全螢幕自動重建字型，完全不破壞原版像素畫風。
 - **存檔 100% 原版互通**：翻譯僅於顯示層生效，不寫入任何中文字元至存檔，隨時可於中／英文之間自由切換載入同一進度。
 
-<!-- ![電腦終端機與 DataLink 正體中文劇情文本](images/03-terminal-zh.png) -->
+![《十字軍：絕不後悔》16:9 真寬螢幕、高解析中文字 HUD 與雷達小地圖](https://raw.githubusercontent.com/pmanyeh/Crusader-for-zh/main/docs/images/03-regret-widescreen.png)
 
 ### 2. 即時過場影片畫質增強（`hq_movies`，預設開啟）
 - 針對 1995～1996 年 258 支過場與 DataLink 通訊影片，於播放時即時處理（零額外容量、不改動原始 `.AVI`）：
@@ -28,7 +27,7 @@
   - 修正開高解析度模式（`usehighres=true`）時全螢幕過場縮水的問題，自動等比例撐滿高度。
   - 支援影片播放中按 `Ctrl + F5 → 選項 → 引擎` 即時開關對比原版畫質。
 
-<!-- ![原版掃描線 vs v1.0.0 即時畫質增強與高清中文字幕對比](images/02-fmv-compare.png) -->
+![一、二代過場影片原版掃描線 vs v1.0.0 即時畫質增強（hq_movies）同格對比](https://raw.githubusercontent.com/pmanyeh/Crusader-for-zh/main/docs/images/02-fmv-compare.png)
 
 ### 3. 現代鍵鼠、雙搖桿與掌機體驗（皆可即時開關）
 - **鍵鼠現代操控**：`WASD` 自由移動、滑鼠 16 向瞄準、左鍵連發、右鍵舉槍橫移、`E` 一鍵互動／拾取／NPC 對話、防中文輸入法（IME）攔截。
@@ -37,9 +36,11 @@
 - **45° 科幻戰術地圖與小地圖雷達（`tactical_map`）**：右上角半透明藍圖雷達＋獨立戰術大地圖，具真視線探索迷霧，進度另存於獨立 sidecar 檔（不汙染存檔）。
 - **貼心改良**：30Hz 平滑鏡頭（`smooth_camera`）、狀態列顯示武器／物件名稱（`hud_item_name`）、可跨過敵方屍體（`passable_corpses`），並內附四項預設關閉之純執行期密技（無敵、無限彈藥與能量、軍火商免費購物、道具無限使用）。
 
-<!-- ![45° 科幻戰術大地圖介面](images/04-tactical-map.png) -->
-<!-- ![Weasel 軍火商中文介面與密碼鎖搖桿導航](images/05-ui-shop-keypad.png) -->
-<!-- ![ScummVM 引擎選項總覽（全功能與密技皆可即時開關）](images/06-engine-options.png) -->
+![45° 科幻戰術大地圖介面（含圖例、雷達與搖桿快捷列）](https://raw.githubusercontent.com/pmanyeh/Crusader-for-zh/main/docs/images/04-tactical-map.png)
+
+![正體中文遊戲主選單按鈕覆蓋](https://raw.githubusercontent.com/pmanyeh/Crusader-for-zh/main/docs/images/05-chinese-menu.png)
+
+![ScummVM 繁中引擎選項總覽（全改良功能與密技皆可即時開關）](https://raw.githubusercontent.com/pmanyeh/Crusader-for-zh/main/docs/images/06-engine-options.png)
 
 ### 4. 雙作實機通關過程修復之關鍵引擎 Bug
 - 修復《絕不後悔》`Xxan` 過場影片色偏異常（全 97 支 AVI 色彩恢復正常）。

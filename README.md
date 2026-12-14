@@ -6,6 +6,20 @@
 > 配套 ScummVM 引擎原始碼分支：[`pmanyeh/scummvm` (`crusader-zh-tw-dev`)](https://github.com/pmanyeh/scummvm/tree/crusader-zh-tw-dev)（維持 100%《創世紀 8：異教徒》相容、不改動任何存檔二進位格式）。  
 > **測試夥伴請先閱讀：** [**詳細安裝、GOG 遊戲檔準備、操作教學與常見問題指南 (`docs/TESTER_GUIDE_ZH.md`)**](docs/TESTER_GUIDE_ZH.md)
 
+## 實機畫面預覽
+
+| 《十字軍：義無反顧》16:9 寬螢幕＋小地圖 | 《十字軍：絕不後悔》16:9 寬螢幕＋中文 HUD |
+|---|---|
+| ![No Remorse 寬螢幕實機](docs/images/01-widescreen-hud.png) | ![No Regret 寬螢幕實機](docs/images/03-regret-widescreen.png) |
+
+| 45° 科幻戰術大地圖 | 正體中文選單與 ScummVM 即時引擎設定 |
+|---|---|
+| ![45° 科幻戰術大地圖](docs/images/04-tactical-map.png) | ![正體中文主選單](docs/images/05-chinese-menu.png) |
+
+**即時過場影片畫質增強（`hq_movies`，原版 50% 黑色掃描線 vs v1.0.0 實機同格對比）：**
+
+![過場影片畫質增強同格對比](docs/images/02-fmv-compare.png)
+
 ---
 
 ## 專案特色

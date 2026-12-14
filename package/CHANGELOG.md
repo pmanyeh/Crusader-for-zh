@@ -2,7 +2,7 @@
 
 ## v1.0.0（2026-12-13）
 
-- **引擎對應提交**：`pmanyeh/scummvm` (`crusader-zh-tw-dev`) @ `e361b00e4e`
+- **引擎對應提交**：`pmanyeh/scummvm` (`crusader-zh-tw-dev`) @ `c48c0b11c8`
 - **雙作實機完整通關驗證與 ScummVM 上游引擎修復**：
   - *Crusader: No Remorse*（《十字軍：義無反顧》）與 *Crusader: No Regret*（《十字軍：絕不後悔》）皆已實機從頭完整打通。
   - **修復《絕不後悔》過場影片色彩異常**（`Xxan` 編解碼器自動偵測 WC4 16-bit / 8-bit 色度表並將色度緩衝初始化為中性 `0x80`，全 97 支 AVI 驗證通過）。
@@ -14,7 +14,8 @@
   - **《絕不後悔》聖誕節音樂彩蛋改為預設關閉且可即時開關**（修正上游 `always_christmas` 預設誤開導致全年播放聖誕鈴聲的問題，讀檔自動還原原關卡配樂，並支援遊戲中於引擎選項即時切換）。
   - **修復雙作通關播完人員清單後按 `ESC` 關閉選單卡死黑畫面**（通關／陣亡／Demo 結束彈出的主選單禁止以 `ESC` 關閉，且 `cruStasis` 期間隱藏小地圖）。
   - **修復無 TTS 平台（Linux / macOS）直接啟動遊戲時警告對話框未套用繁中語系**（`engines/engine.cpp` 先初始化 `g_gui` 再求值翻譯字串），並於預設 `scummvm.ini` 為《絕不後悔》設 `enable_unsupported_game_warning=false` 免重複點擊確認。
-  - **三平台打包補齊 ScummVM 全語系介面字型檔**（`extra/fonts.dat` + `extra/fonts-cjk.dat`），確保 Windows / Linux / macOS 皆穩定載入現代繁中 `scummremastered` 主題；Linux 啟動腳本於偵測到 WSLg 時自動切換 `SDL_VIDEODRIVER=wayland` 解決 XWayland 雙游標問題。
+  - **即時過場影片畫質增強（`hq_movies`，預設開啟）**：針對 258 支過場與 DataLink 影片於播放時即時去 50% 黑色掃描線、動作感知時域降噪、4×4 去方塊、亮度導向 YCoCg 色度濾波、2× 斜線邊緣平滑與無光暈純亮度 CAS 銳化，並以 SWAR 雙線性拉伸至視窗高清解析度（支援遊戲中按 `Ctrl+F5` 即時開關對比；`usehighres=true` 時亦自動等比例撐滿全螢幕過場高度）。
+  - **三平台打包補齊 ScummVM 全語系介面字型檔與 macOS SDL3 簽章修正**（`extra/fonts.dat` + `extra/fonts-cjk.dat`），確保 Windows / Linux / macOS 皆穩定載入現代繁中 `scummremastered` 主題；macOS Bundle 補齊 `libSDL3.dylib -> libSDL3.0.dylib` 軟連結、`LC_RPATH` 與 `Contents/Libs/*.dylib` 逐檔 ad-hoc 重簽並通過 Apple Silicon 實機驗證；Linux 啟動腳本於偵測到 WSLg 時自動切換 `SDL_VIDEODRIVER=wayland` 解決 XWayland 雙游標問題。
 - **實機體驗修正（v4.1 ～ v4.2）**：
   - 密碼鎖介面原生搖桿操作與金黃色高亮框（停用 `VirtualMouse` 攔截、支援左搖桿含抗漂移死區與長按連發／十字鍵移動高亮、`A` 輸入、`X` 退格、`B` 退格／離開、`Start` 直接送出、`Y`/`Back` 立即關閉）。
   - 抗漂移搖桿自動隱藏游標（切換 Keymap／選單時自動歸零 `VirtualMouse` 殘留速度，偵測到搖桿即隱藏游標、僅實體滑鼠移動或點擊時顯示且免疫搖桿原地漂移）。
